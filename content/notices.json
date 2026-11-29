@@ -1,61 +1,5 @@
 [
   {
-    "id": "college-d610877c725f",
-    "title": "【研招】北京大学材料科学与工程学院2027年面向香港、澳门、台湾地区招收硕士研究生、博士研究生招生说明",
-    "school": "北京大学",
-    "department": "材料科学与工程学院",
-    "majors": [
-      "材料科学与工程"
-    ],
-    "type": "推免",
-    "year": 2027,
-    "region": "北京",
-    "deadline": "",
-    "publishedAt": "2027-01-01",
-    "sourceName": "北京大学材料科学与工程学院官方站点",
-    "sourceUrl": "https://www.mse.pku.edu.cn/info/1013/7654.htm",
-    "sourceHost": "www.mse.pku.edu.cn",
-    "sourceHomepage": "https://www.mse.pku.edu.cn/",
-    "departmentHomepage": "https://www.mse.pku.edu.cn/",
-    "summary": "材料科学与工程学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-be14dcbc0e21"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "【研招】北京大学材料科学与工程学院2027年面向香港、澳门、台湾地区招收硕士研究生、博士研究生招生说明。材料科学与工程学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "材料科学与工程学院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求"
-    ],
-    "materials": [
-      "【研招】北京大学材料科学与工程学院2027年面向香港",
-      "澳门",
-      "台湾地区招收硕士研究生",
-      "博士研究生招生说明",
-      "材料科学与工程学院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求"
-    ],
-    "applicationMethod": "",
-    "targetStudents": "",
-    "degreeTypes": [
-      "博士",
-      "硕士"
-    ],
-    "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-11-28",
-    "noticeStage": "推免报名",
-    "classifiedAt": "2026-11-28"
-  },
-  {
     "id": "college-ccb7d86138cb",
     "title": "2027年各学院专业学位博士研究生招生简章网址链接",
     "school": "中国人民大学",
@@ -11160,6 +11104,62 @@
     "structuredAt": "2026-10-18",
     "noticeStage": "推免报名",
     "classifiedAt": "2026-10-18"
+  },
+  {
+    "id": "college-d610877c725f",
+    "title": "【研招】北京大学材料科学与工程学院2027年面向香港、澳门、台湾地区招收硕士研究生、博士研究生招生说明",
+    "school": "北京大学",
+    "department": "材料科学与工程学院",
+    "majors": [
+      "材料科学与工程"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "北京",
+    "deadline": "",
+    "publishedAt": "2027-01-01",
+    "sourceName": "北京大学材料科学与工程学院官方站点",
+    "sourceUrl": "https://www.mse.pku.edu.cn/info/1013/7654.htm",
+    "sourceHost": "www.mse.pku.edu.cn",
+    "sourceHomepage": "https://www.mse.pku.edu.cn/",
+    "departmentHomepage": "https://www.mse.pku.edu.cn/",
+    "summary": "材料科学与工程学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-be14dcbc0e21"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "【研招】北京大学材料科学与工程学院2027年面向香港、澳门、台湾地区招收硕士研究生、博士研究生招生说明。材料科学与工程学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "材料科学与工程学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [
+      "【研招】北京大学材料科学与工程学院2027年面向香港",
+      "澳门",
+      "台湾地区招收硕士研究生",
+      "博士研究生招生说明",
+      "材料科学与工程学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士",
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-11-28",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-11-28"
   },
   {
     "id": "college-b4c68da5b1d1",
