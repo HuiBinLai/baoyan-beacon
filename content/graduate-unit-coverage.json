@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:16:47.717Z",
+  "generatedAt": "2026-12-01T15:38:22.464Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -7520,8 +7520,8 @@
       "department": "数学科学中心",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "https://ymsc.tsinghua.edu.cn/",
-      "total": 19,
-      "recentFiveYears": 19,
+      "total": 20,
+      "recentFiveYears": 20,
       "currentSeason": 0,
       "years": [
         2026,
@@ -8369,8 +8369,8 @@
       "department": "数学科学系",
       "sourceName": "当前通知库自动归并",
       "sourceUrl": "https://math.tsinghua.edu.cn/info/1118/2492.htm",
-      "total": 28,
-      "recentFiveYears": 28,
+      "total": 29,
+      "recentFiveYears": 29,
       "currentSeason": 0,
       "years": [
         2026,
@@ -9220,16 +9220,16 @@
       "department": "凯原法学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "http://law.sjtu.edu.cn/",
-      "total": 24,
+      "total": 25,
       "recentFiveYears": 23,
-      "currentSeason": 1,
+      "currentSeason": 2,
       "years": [
         2027,
         2026,
         2025,
         2024
       ],
-      "latestDate": "2026-09-18",
+      "latestDate": "2026-11-25",
       "status": "covered"
     },
     {
@@ -9350,9 +9350,9 @@
       "department": "文化创意产业学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "http://icci.sjtu.edu.cn/",
-      "total": 17,
+      "total": 18,
       "recentFiveYears": 14,
-      "currentSeason": 2,
+      "currentSeason": 3,
       "years": [
         2041,
         2027,
