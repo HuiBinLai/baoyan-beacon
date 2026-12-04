@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T22:19:46.214Z",
+  "generatedAt": "2026-12-04T02:19:12.044Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2586,
+    "notices": 2589,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 253,
+      "total": 256,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -3210,7 +3210,7 @@
       "id": "auto-ed425466a896",
       "school": "中国科学技术大学",
       "department": "地球化学与行星科学系",
-      "total": 7,
+      "total": 8,
       "years": [
         2026,
         2025,
@@ -3715,7 +3715,7 @@
       "id": "auto-d70adc3312c0",
       "school": "中国科学技术大学",
       "department": "纳米技术与纳米仿生学院",
-      "total": 6,
+      "total": 8,
       "years": [
         2027,
         2026,
@@ -3729,7 +3729,7 @@
       "id": "auto-34aac3c8b044",
       "school": "中国科学技术大学",
       "department": "纳米技术与纳米仿生学院科教融合学院",
-      "total": 3,
+      "total": 5,
       "years": [
         2027,
         2024

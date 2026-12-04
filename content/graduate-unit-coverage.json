@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:19:47.725Z",
+  "generatedAt": "2026-12-04T02:19:13.529Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -14922,8 +14922,8 @@
       "department": "地球和空间科学学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://ess.ustc.edu.cn/",
-      "total": 23,
-      "recentFiveYears": 18,
+      "total": 24,
+      "recentFiveYears": 19,
       "currentSeason": 0,
       "years": [
         2026,
@@ -14959,8 +14959,8 @@
       "department": "地球化学与行星科学系",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://ess.ustc.edu.cn/",
-      "total": 7,
-      "recentFiveYears": 7,
+      "total": 8,
+      "recentFiveYears": 8,
       "currentSeason": 0,
       "years": [
         2026,
@@ -15403,9 +15403,9 @@
       "department": "纳米技术与纳米仿生学院科教融合学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://www.ustc.edu.cn/yxjs.htm",
-      "total": 3,
+      "total": 5,
       "recentFiveYears": 1,
-      "currentSeason": 2,
+      "currentSeason": 4,
       "years": [
         2027,
         2024
@@ -15727,9 +15727,9 @@
       "department": "纳米技术与纳米仿生学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://www.ustc.edu.cn/yxjs.htm",
-      "total": 11,
+      "total": 13,
       "recentFiveYears": 9,
-      "currentSeason": 2,
+      "currentSeason": 4,
       "years": [
         2027,
         2026,
@@ -15823,9 +15823,9 @@
       "department": "中国科学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://www.ustc.edu.cn/yxjs.htm",
-      "total": 9,
+      "total": 10,
       "recentFiveYears": 3,
-      "currentSeason": 6,
+      "currentSeason": 7,
       "years": [
         2027,
         2026,
@@ -15866,9 +15866,9 @@
       "department": "环境科学与光电技术学院",
       "sourceName": "当前通知库自动归并",
       "sourceUrl": "http://env.ustc.edu.cn/2025/0826/c9571a697495/page.htm",
-      "total": 7,
+      "total": 9,
       "recentFiveYears": 1,
-      "currentSeason": 6,
+      "currentSeason": 8,
       "years": [
         2027,
         2026
