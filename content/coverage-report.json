@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T02:19:12.044Z",
+  "generatedAt": "2026-12-04T15:51:24.197Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2589,
+    "notices": 2590,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -38,7 +38,7 @@
     {
       "school": "清华大学",
       "region": "北京",
-      "total": 262,
+      "total": 263,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 54,
@@ -2009,7 +2009,7 @@
       "id": "auto-97f712ec9331",
       "school": "清华大学",
       "department": "校地合作研究院",
-      "total": 8,
+      "total": 9,
       "years": [
         2026,
         2025

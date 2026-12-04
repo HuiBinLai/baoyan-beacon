@@ -40526,6 +40526,219 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-adb47c1494f1",
+    "school": "清华大学",
+    "department": "校地合作研究院",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "清华大学 · 校地合作研究院",
+    "tracks": [
+      "法学",
+      "经管金融",
+      "理工基础"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 3,
+        "stages": [
+          "推免报名",
+          "推免"
+        ],
+        "degreeTypes": [
+          "专业型硕士",
+          "博士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "2022-08-31",
+        "notices": [
+          {
+            "id": "college-9cad61b5108b",
+            "title": "社会科学学院国际事务硕士（全球治理）项目第三批国际研究生招生公告-清华大学社会科学学院",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "专业型硕士"
+            ],
+            "sourceUrl": "https://www.sss.tsinghua.edu.cn/info/1025/7985.htm",
+            "sourceHost": "www.sss.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.sss.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-1e37847000ac",
+            "title": "8月31日截至 | 求真书院博士研究生招生",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2022-08-31",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://qzc.tsinghua.edu.cn/info/1162/2291.htm",
+            "sourceHost": "qzc.tsinghua.edu.cn",
+            "sourceHomepage": "https://qzc.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-bbce3be19213",
+            "title": "求真书院数学国际博士研究生招生公告-清华大学求真书院",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2022-08-31",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://qzc.tsinghua.edu.cn/info/1162/7146.htm",
+            "sourceHost": "qzc.tsinghua.edu.cn",
+            "sourceHomepage": "https://qzc.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "count": 4,
+        "stages": [
+          "推免"
+        ],
+        "degreeTypes": [
+          "待确认",
+          "博士",
+          "专业型硕士"
+        ],
+        "firstPublishedAt": "2025-01-01",
+        "lastPublishedAt": "2025-01-01",
+        "firstApplicationStart": "2024-10-07",
+        "lastApplicationEnd": "2026-02-27",
+        "notices": [
+          {
+            "id": "college-e896256b2668",
+            "title": "09 2025.04 公共管理学院MID项目第二批次国际研究生招生公告",
+            "stage": "推免",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://www.sppm.tsinghua.edu.cn/english/Admissions/MID/MID_Admission/About_MID.htm",
+            "sourceHost": "www.sppm.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.sppm.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-a853aec545c2",
+            "title": "10 2025.03 法学院LL.M.项目第三批次国际研究生招生公告",
+            "stage": "推免",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2026-01-05",
+            "applicationEnd": "2026-02-27",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://llm.law.tsinghua.edu.cn/ApplyNow/list.htm",
+            "sourceHost": "llm.law.tsinghua.edu.cn",
+            "sourceHomepage": "http://llm.law.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-6fc510bc8b8d",
+            "title": "17 2025.04 经管学院MBA项目第5批次国际研究生招生公告",
+            "stage": "推免",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2024-10-07",
+            "applicationEnd": "2025-05-06",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://gmba.sem.tsinghua.edu.cn/info/1080/2850.htm",
+            "sourceHost": "gmba.sem.tsinghua.edu.cn",
+            "sourceHomepage": "https://gmba.sem.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-0201f6a027ce",
+            "title": "31 2025.03 社会科学学院国际事务硕士（全球治理）项目第三批国际研究生招生公告",
+            "stage": "推免",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2024-10-31",
+            "applicationEnd": "2025-04-30",
+            "degreeTypes": [
+              "专业型硕士"
+            ],
+            "sourceUrl": "https://www.sss.tsinghua.edu.cn/info/1025/7985.htm",
+            "sourceHost": "www.sss.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.sss.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 7,
+    "llmStructuredCount": 5,
+    "years": [
+      2026,
+      2025
+    ],
+    "stages": [
+      "推免报名",
+      "推免"
+    ],
+    "degreeTypes": [
+      "专业型硕士",
+      "博士",
+      "待确认"
+    ],
+    "majors": [
+      "法律",
+      "政治学",
+      "社会学",
+      "数学",
+      "LL.M. in Chinese Law",
+      "LL.M. in International Arbitration and Dispute Settlement",
+      "LL.M. in Intellectual Property and Innovation Policy",
+      "MBA",
+      "国际事务硕士（全球治理）"
+    ],
+    "sourceHosts": [
+      "www.sss.tsinghua.edu.cn",
+      "qzc.tsinghua.edu.cn",
+      "www.sppm.tsinghua.edu.cn",
+      "llm.law.tsinghua.edu.cn",
+      "gmba.sem.tsinghua.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://www.sss.tsinghua.edu.cn/",
+      "https://qzc.tsinghua.edu.cn/",
+      "https://www.sppm.tsinghua.edu.cn/",
+      "http://llm.law.tsinghua.edu.cn/",
+      "https://gmba.sem.tsinghua.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://yz.tsinghua.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-04abd30cd56c",
     "school": "上海交通大学",
     "department": "航空发动机研究院",
@@ -43113,199 +43326,6 @@
     ],
     "sourceHomepages": [
       "https://www.hy.tsinghua.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://yz.tsinghua.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-adb47c1494f1",
-    "school": "清华大学",
-    "department": "校地合作研究院",
-    "region": "北京",
-    "levels": [
-      "985"
-    ],
-    "title": "清华大学 · 校地合作研究院",
-    "tracks": [
-      "经管金融",
-      "法学",
-      "理工基础"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 2,
-        "stages": [
-          "推免",
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "博士"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "2022-08-31",
-        "notices": [
-          {
-            "id": "college-1e37847000ac",
-            "title": "8月31日截至 | 求真书院博士研究生招生",
-            "stage": "推免",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2022-08-31",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "https://qzc.tsinghua.edu.cn/info/1162/2291.htm",
-            "sourceHost": "qzc.tsinghua.edu.cn",
-            "sourceHomepage": "https://qzc.tsinghua.edu.cn/",
-            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-bbce3be19213",
-            "title": "求真书院数学国际博士研究生招生公告-清华大学求真书院",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2022-08-31",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "https://qzc.tsinghua.edu.cn/info/1162/7146.htm",
-            "sourceHost": "qzc.tsinghua.edu.cn",
-            "sourceHomepage": "https://qzc.tsinghua.edu.cn/",
-            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2025,
-        "count": 4,
-        "stages": [
-          "推免"
-        ],
-        "degreeTypes": [
-          "待确认",
-          "博士",
-          "专业型硕士"
-        ],
-        "firstPublishedAt": "2025-01-01",
-        "lastPublishedAt": "2025-01-01",
-        "firstApplicationStart": "2024-10-07",
-        "lastApplicationEnd": "2026-02-27",
-        "notices": [
-          {
-            "id": "college-e896256b2668",
-            "title": "09 2025.04 公共管理学院MID项目第二批次国际研究生招生公告",
-            "stage": "推免",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://www.sppm.tsinghua.edu.cn/english/Admissions/MID/MID_Admission/About_MID.htm",
-            "sourceHost": "www.sppm.tsinghua.edu.cn",
-            "sourceHomepage": "https://www.sppm.tsinghua.edu.cn/",
-            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-a853aec545c2",
-            "title": "10 2025.03 法学院LL.M.项目第三批次国际研究生招生公告",
-            "stage": "推免",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2026-01-05",
-            "applicationEnd": "2026-02-27",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://llm.law.tsinghua.edu.cn/ApplyNow/list.htm",
-            "sourceHost": "llm.law.tsinghua.edu.cn",
-            "sourceHomepage": "http://llm.law.tsinghua.edu.cn/",
-            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-6fc510bc8b8d",
-            "title": "17 2025.04 经管学院MBA项目第5批次国际研究生招生公告",
-            "stage": "推免",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2024-10-07",
-            "applicationEnd": "2025-05-06",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "https://gmba.sem.tsinghua.edu.cn/info/1080/2850.htm",
-            "sourceHost": "gmba.sem.tsinghua.edu.cn",
-            "sourceHomepage": "https://gmba.sem.tsinghua.edu.cn/",
-            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-0201f6a027ce",
-            "title": "31 2025.03 社会科学学院国际事务硕士（全球治理）项目第三批国际研究生招生公告",
-            "stage": "推免",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2024-10-31",
-            "applicationEnd": "2025-04-30",
-            "degreeTypes": [
-              "专业型硕士"
-            ],
-            "sourceUrl": "https://www.sss.tsinghua.edu.cn/info/1025/7985.htm",
-            "sourceHost": "www.sss.tsinghua.edu.cn",
-            "sourceHomepage": "https://www.sss.tsinghua.edu.cn/",
-            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 6,
-    "llmStructuredCount": 5,
-    "years": [
-      2026,
-      2025
-    ],
-    "stages": [
-      "推免",
-      "推免报名"
-    ],
-    "degreeTypes": [
-      "博士",
-      "待确认",
-      "专业型硕士"
-    ],
-    "majors": [
-      "数学",
-      "LL.M. in Chinese Law",
-      "LL.M. in International Arbitration and Dispute Settlement",
-      "LL.M. in Intellectual Property and Innovation Policy",
-      "MBA",
-      "国际事务硕士（全球治理）"
-    ],
-    "sourceHosts": [
-      "qzc.tsinghua.edu.cn",
-      "www.sppm.tsinghua.edu.cn",
-      "llm.law.tsinghua.edu.cn",
-      "gmba.sem.tsinghua.edu.cn",
-      "www.sss.tsinghua.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://qzc.tsinghua.edu.cn/",
-      "https://www.sppm.tsinghua.edu.cn/",
-      "http://llm.law.tsinghua.edu.cn/",
-      "https://gmba.sem.tsinghua.edu.cn/",
-      "https://www.sss.tsinghua.edu.cn/"
     ],
     "departmentHomepages": [
       "https://yz.tsinghua.edu.cn/"

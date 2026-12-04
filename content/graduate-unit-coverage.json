@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:19:13.529Z",
+  "generatedAt": "2026-12-04T15:51:25.689Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -6675,8 +6675,8 @@
       "department": "校地合作研究院",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "https://www.tsinghua.edu.cn/hzjl/gnhz/xdhzyjy.htm",
-      "total": 8,
-      "recentFiveYears": 8,
+      "total": 9,
+      "recentFiveYears": 9,
       "currentSeason": 0,
       "years": [
         2026,
@@ -7843,8 +7843,8 @@
       "department": "社会科学学院",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "http://www.sss.tsinghua.edu.cn/",
-      "total": 13,
-      "recentFiveYears": 13,
+      "total": 14,
+      "recentFiveYears": 14,
       "currentSeason": 0,
       "years": [
         2026,
