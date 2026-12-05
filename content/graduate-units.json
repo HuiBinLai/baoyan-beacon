@@ -1,5 +1,627 @@
 [
   {
+    "id": "ruc-gaoling-ai",
+    "school": "中国人民大学",
+    "department": "高瓴人工智能学院",
+    "aliases": [
+      "高瓴人工智能学院",
+      "人工智能学院"
+    ],
+    "sourceName": "中国人民大学高瓴人工智能学院官方站点",
+    "sourceUrl": "https://ai.ruc.edu.cn/newslist/notice/index1.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 1
+  },
+  {
+    "id": "ruc-philosophy",
+    "school": "中国人民大学",
+    "department": "哲学院",
+    "aliases": [
+      "哲学院",
+      "哲学系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 2
+  },
+  {
+    "id": "ruc-guoxue",
+    "school": "中国人民大学",
+    "department": "国学院",
+    "aliases": [
+      "国学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 3
+  },
+  {
+    "id": "ruc-applied-economics",
+    "school": "中国人民大学",
+    "department": "应用经济学院",
+    "aliases": [
+      "应用经济学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 4
+  },
+  {
+    "id": "ruc-economics",
+    "school": "中国人民大学",
+    "department": "经济学院",
+    "aliases": [
+      "经济学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 5
+  },
+  {
+    "id": "ruc-finance",
+    "school": "中国人民大学",
+    "department": "财政金融学院",
+    "aliases": [
+      "财政金融学院",
+      "财金学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 6
+  },
+  {
+    "id": "ruc-labor",
+    "school": "中国人民大学",
+    "department": "劳动人事学院",
+    "aliases": [
+      "劳动人事学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 7
+  },
+  {
+    "id": "ruc-statistics",
+    "school": "中国人民大学",
+    "department": "统计学院",
+    "aliases": [
+      "统计学院",
+      "统计学系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 8
+  },
+  {
+    "id": "ruc-statistics-big-data",
+    "school": "中国人民大学",
+    "department": "统计与大数据研究院",
+    "aliases": [
+      "统计与大数据研究院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 9
+  },
+  {
+    "id": "ruc-law",
+    "school": "中国人民大学",
+    "department": "法学院",
+    "aliases": [
+      "法学院",
+      "法律硕士专业学位"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 10
+  },
+  {
+    "id": "ruc-international-relations",
+    "school": "中国人民大学",
+    "department": "国际关系学院",
+    "aliases": [
+      "国际关系学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 11
+  },
+  {
+    "id": "ruc-literature",
+    "school": "中国人民大学",
+    "department": "文学院",
+    "aliases": [
+      "文学院",
+      "中国语言文学系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 12
+  },
+  {
+    "id": "ruc-international-culture",
+    "school": "中国人民大学",
+    "department": "国际文化交流学院",
+    "aliases": [
+      "国际文化交流学院",
+      "对外语言学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 13
+  },
+  {
+    "id": "ruc-foreign-languages",
+    "school": "中国人民大学",
+    "department": "外国语学院",
+    "aliases": [
+      "外国语学院",
+      "外语系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 14
+  },
+  {
+    "id": "ruc-history",
+    "school": "中国人民大学",
+    "department": "历史学院",
+    "aliases": [
+      "历史学院",
+      "历史系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 16
+  },
+  {
+    "id": "ruc-art",
+    "school": "中国人民大学",
+    "department": "艺术学院",
+    "aliases": [
+      "艺术学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 17
+  },
+  {
+    "id": "ruc-math",
+    "school": "中国人民大学",
+    "department": "数学学院",
+    "aliases": [
+      "数学学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 18
+  },
+  {
+    "id": "ruc-information",
+    "school": "中国人民大学",
+    "department": "信息学院",
+    "aliases": [
+      "信息学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 19
+  },
+  {
+    "id": "ruc-ecology-environment",
+    "school": "中国人民大学",
+    "department": "生态环境学院",
+    "aliases": [
+      "生态环境学院",
+      "环境学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 20
+  },
+  {
+    "id": "ruc-chemistry-life",
+    "school": "中国人民大学",
+    "department": "化学与生命资源学院",
+    "aliases": [
+      "化学与生命资源学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 21
+  },
+  {
+    "id": "ruc-physics",
+    "school": "中国人民大学",
+    "department": "物理学院",
+    "aliases": [
+      "物理学院",
+      "理学院物理学系",
+      "物理学系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 22
+  },
+  {
+    "id": "ruc-psychology",
+    "school": "中国人民大学",
+    "department": "心理学系",
+    "aliases": [
+      "心理学系",
+      "心理学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 23
+  },
+  {
+    "id": "ruc-business",
+    "school": "中国人民大学",
+    "department": "商学院",
+    "aliases": [
+      "商学院",
+      "工商管理学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 24
+  },
+  {
+    "id": "ruc-rural-development",
+    "school": "中国人民大学",
+    "department": "农业与农村发展学院",
+    "aliases": [
+      "农业与农村发展学院",
+      "农业经济系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 25
+  },
+  {
+    "id": "ruc-information-resource",
+    "school": "中国人民大学",
+    "department": "信息资源管理学院",
+    "aliases": [
+      "信息资源管理学院",
+      "档案学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 26
+  },
+  {
+    "id": "ruc-marxism",
+    "school": "中国人民大学",
+    "department": "马克思主义学院",
+    "aliases": [
+      "马克思主义学院",
+      "马列主义学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 27
+  },
+  {
+    "id": "ruc-party-history",
+    "school": "中国人民大学",
+    "department": "中共党史党建学院",
+    "aliases": [
+      "中共党史党建学院",
+      "中共党史系"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 28
+  },
+  {
+    "id": "ruc-sociology",
+    "school": "中国人民大学",
+    "department": "社会学院",
+    "aliases": [
+      "社会学院",
+      "社会与人口学院",
+      "社会学所"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 29
+  },
+  {
+    "id": "ruc-population-health",
+    "school": "中国人民大学",
+    "department": "人口与健康学院",
+    "aliases": [
+      "人口与健康学院",
+      "人口学所"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 30
+  },
+  {
+    "id": "ruc-disciplinary-inspection",
+    "school": "中国人民大学",
+    "department": "纪检监察学院",
+    "aliases": [
+      "纪检监察学院",
+      "监察学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 31
+  },
+  {
+    "id": "281de0cd64",
+    "school": "中国人民大学",
+    "department": "国际金融学院",
+    "aliases": [
+      "国际金融学院"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 32
+  },
+  {
+    "id": "ruc-peace-development",
+    "school": "中国人民大学",
+    "department": "和平与发展学院",
+    "aliases": [
+      "和平与发展学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 32
+  },
+  {
+    "id": "ruc-public-administration",
+    "school": "中国人民大学",
+    "department": "公共管理学院",
+    "aliases": [
+      "公共管理学院",
+      "行政学所"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 33
+  },
+  {
+    "id": "ruc-education",
+    "school": "中国人民大学",
+    "department": "教育学院",
+    "aliases": [
+      "教育学院",
+      "教科所"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 34
+  },
+  {
+    "id": "ruc-sports",
+    "school": "中国人民大学",
+    "department": "体育部",
+    "aliases": [
+      "体育部"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 35
+  },
+  {
+    "id": "ruc-shenzhen",
+    "school": "中国人民大学",
+    "department": "深圳研究院",
+    "aliases": [
+      "深圳研究院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 36
+  },
+  {
+    "id": "ruc-international-college",
+    "school": "中国人民大学",
+    "department": "国际学院",
+    "aliases": [
+      "国际学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 37
+  },
+  {
+    "id": "ruc-smart-governance",
+    "school": "中国人民大学",
+    "department": "智慧治理学院",
+    "aliases": [
+      "智慧治理学院"
+    ],
+    "sourceName": "人大研招网学院联系电话",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 38
+  },
+  {
+    "id": "6f31dcf26f",
+    "school": "中国人民大学",
+    "department": "区域国别学院",
+    "aliases": [
+      "区域国别学院"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 39
+  },
+  {
+    "id": "d484b6cecb",
+    "school": "中国人民大学",
+    "department": "我们学院",
+    "aliases": [
+      "我们学院"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 41
+  },
+  {
+    "id": "74f0343eb0",
+    "school": "中国人民大学",
+    "department": "联系电话举报联系",
+    "aliases": [
+      "联系电话举报联系"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 42
+  },
+  {
+    "id": "4ca19c1114",
+    "school": "中国人民大学",
+    "department": "方式联系",
+    "aliases": [
+      "方式联系"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 43
+  },
+  {
+    "id": "307702a784",
+    "school": "中国人民大学",
+    "department": "电话学院",
+    "aliases": [
+      "电话学院"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 44
+  },
+  {
+    "id": "a7fdb3809e",
+    "school": "中国人民大学",
+    "department": "院系码院系",
+    "aliases": [
+      "院系码院系"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 45
+  },
+  {
+    "id": "9030a6fe0a",
+    "school": "中国人民大学",
+    "department": "国际关系",
+    "aliases": [
+      "国际关系"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 46
+  },
+  {
+    "id": "a778c68ca5",
+    "school": "中国人民大学",
+    "department": "举报联系",
+    "aliases": [
+      "举报联系"
+    ],
+    "sourceName": "中国人民大学官方院系页面自动发现",
+    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/jblxfs.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 1,
+    "priority": 47
+  },
+  {
     "id": "3f147b61b9",
     "school": "北京大学",
     "department": "医学部",
@@ -4695,6 +5317,1098 @@
     "priority": 9072
   },
   {
+    "id": "5a408540f3",
+    "school": "南京大学",
+    "department": "心理健康教育与研究中心",
+    "aliases": [
+      "心理健康教育与研究中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://njuxlzx.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 1
+  },
+  {
+    "id": "8181671957",
+    "school": "南京大学",
+    "department": "党委组织部",
+    "aliases": [
+      "党委组织部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://zzb.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 2
+  },
+  {
+    "id": "1655dfb8c8",
+    "school": "南京大学",
+    "department": "校报编辑部",
+    "aliases": [
+      "校报编辑部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 3
+  },
+  {
+    "id": "bd37ae80d8",
+    "school": "南京大学",
+    "department": "党委统战部",
+    "aliases": [
+      "党委统战部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://tzb.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 4
+  },
+  {
+    "id": "9b00648c28",
+    "school": "南京大学",
+    "department": "党委教师工作部",
+    "aliases": [
+      "党委教师工作部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://xcb.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 5
+  },
+  {
+    "id": "e70493aae6",
+    "school": "南京大学",
+    "department": "党委学生工作部",
+    "aliases": [
+      "党委学生工作部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://xgb.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 6
+  },
+  {
+    "id": "16ecd68dd9",
+    "school": "南京大学",
+    "department": "党委人民武装部",
+    "aliases": [
+      "党委人民武装部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://xgb.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 7
+  },
+  {
+    "id": "ae2bfd60e1",
+    "school": "南京大学",
+    "department": "党委保卫部",
+    "aliases": [
+      "党委保卫部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://bwc.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 8
+  },
+  {
+    "id": "a2428e5eac",
+    "school": "南京大学",
+    "department": "人才培训交流中心",
+    "aliases": [
+      "人才培训交流中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://hr.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 9
+  },
+  {
+    "id": "8628b2afaa",
+    "school": "南京大学",
+    "department": "科学技术研究院",
+    "aliases": [
+      "科学技术研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://scit.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 10
+  },
+  {
+    "id": "e341e73c4c",
+    "school": "南京大学",
+    "department": "学生思想政治教育中心",
+    "aliases": [
+      "学生思想政治教育中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://xgc.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 11
+  },
+  {
+    "id": "93f9f6431f",
+    "school": "南京大学",
+    "department": "学生发展支持中心",
+    "aliases": [
+      "学生发展支持中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 12
+  },
+  {
+    "id": "ddd8bfcbf7",
+    "school": "南京大学",
+    "department": "教学运行服务中心",
+    "aliases": [
+      "教学运行服务中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://jw.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 13
+  },
+  {
+    "id": "73b035ca2c",
+    "school": "南京大学",
+    "department": "教育教学发展与评估中心",
+    "aliases": [
+      "教育教学发展与评估中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 14
+  },
+  {
+    "id": "fea38b5095",
+    "school": "南京大学",
+    "department": "教师教学发展中心",
+    "aliases": [
+      "教师教学发展中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://ctl.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 15
+  },
+  {
+    "id": "69aa71ed63",
+    "school": "南京大学",
+    "department": "导师发展中心",
+    "aliases": [
+      "导师发展中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 16
+  },
+  {
+    "id": "cb4cbc760e",
+    "school": "南京大学",
+    "department": "学生就业指导中心",
+    "aliases": [
+      "学生就业指导中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://job.nju.edu.cn/#!/home",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 17
+  },
+  {
+    "id": "57607bffd5",
+    "school": "南京大学",
+    "department": "新生学院",
+    "aliases": [
+      "新生学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://xsxy.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 19
+  },
+  {
+    "id": "0876d118d9",
+    "school": "南京大学",
+    "department": "文学院",
+    "aliases": [
+      "文学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://chin.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 20
+  },
+  {
+    "id": "d540e48f35",
+    "school": "南京大学",
+    "department": "历史学院",
+    "aliases": [
+      "历史学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://history.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 21
+  },
+  {
+    "id": "1df38727f4",
+    "school": "南京大学",
+    "department": "哲学学院",
+    "aliases": [
+      "哲学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://philo.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 22
+  },
+  {
+    "id": "7a4e1ffa24",
+    "school": "南京大学",
+    "department": "经济学院",
+    "aliases": [
+      "经济学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://njubs.nju.edu.cn/intro.php/a",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 25
+  },
+  {
+    "id": "06f4f81afb",
+    "school": "南京大学",
+    "department": "管理学院",
+    "aliases": [
+      "管理学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://njubs.nju.edu.cn/intro.php/e",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 26
+  },
+  {
+    "id": "88824fafd2",
+    "school": "南京大学",
+    "department": "外国语学院",
+    "aliases": [
+      "外国语学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://sfs.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 27
+  },
+  {
+    "id": "9bd7317cff",
+    "school": "南京大学",
+    "department": "政府管理学院",
+    "aliases": [
+      "政府管理学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://public.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 28
+  },
+  {
+    "id": "40c7e63888",
+    "school": "南京大学",
+    "department": "国际关系学院",
+    "aliases": [
+      "国际关系学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://sis.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 29
+  },
+  {
+    "id": "ee24478389",
+    "school": "南京大学",
+    "department": "社会学院",
+    "aliases": [
+      "社会学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://sociology.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 31
+  },
+  {
+    "id": "ed5db30925",
+    "school": "南京大学",
+    "department": "物理学院",
+    "aliases": [
+      "物理学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://physics.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 33
+  },
+  {
+    "id": "4da2dd7749",
+    "school": "南京大学",
+    "department": "天文与空间科学学院",
+    "aliases": [
+      "天文与空间科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://astronomy.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 34
+  },
+  {
+    "id": "516a40d9a9",
+    "school": "南京大学",
+    "department": "化学学院",
+    "aliases": [
+      "化学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://chem.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 35
+  },
+  {
+    "id": "c0038568ab",
+    "school": "南京大学",
+    "department": "化工学院",
+    "aliases": [
+      "化工学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 36
+  },
+  {
+    "id": "a660ba9dfc",
+    "school": "南京大学",
+    "department": "计算机学院",
+    "aliases": [
+      "计算机学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://cs.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 37
+  },
+  {
+    "id": "a33ab36a2b",
+    "school": "南京大学",
+    "department": "软件学院",
+    "aliases": [
+      "软件学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://software.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 38
+  },
+  {
+    "id": "c3287d82f2",
+    "school": "南京大学",
+    "department": "人工智能学院",
+    "aliases": [
+      "人工智能学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://ai.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 39
+  },
+  {
+    "id": "134dec87d5",
+    "school": "南京大学",
+    "department": "电子科学与工程学院",
+    "aliases": [
+      "电子科学与工程学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://ese.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 40
+  },
+  {
+    "id": "9cb95f6026",
+    "school": "南京大学",
+    "department": "现代工程与应用科学学院",
+    "aliases": [
+      "现代工程与应用科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://eng.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 41
+  },
+  {
+    "id": "235ac7710e",
+    "school": "南京大学",
+    "department": "地球科学与工程学院",
+    "aliases": [
+      "地球科学与工程学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://es.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 43
+  },
+  {
+    "id": "d08b9a826d",
+    "school": "南京大学",
+    "department": "大气科学学院",
+    "aliases": [
+      "大气科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://as.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 45
+  },
+  {
+    "id": "79bda4c783",
+    "school": "南京大学",
+    "department": "南京赫尔辛基大气与地球系统科学学院",
+    "aliases": [
+      "南京赫尔辛基大气与地球系统科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://nh.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 46
+  },
+  {
+    "id": "d123d8ca52",
+    "school": "南京大学",
+    "department": "生命科学学院",
+    "aliases": [
+      "生命科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://life.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 48
+  },
+  {
+    "id": "d3db6e119e",
+    "school": "南京大学",
+    "department": "医学院",
+    "aliases": [
+      "医学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://med.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 49
+  },
+  {
+    "id": "395c90c1f6",
+    "school": "南京大学",
+    "department": "匡亚明学院",
+    "aliases": [
+      "匡亚明学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://dii.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 51
+  },
+  {
+    "id": "85a0b39dea",
+    "school": "南京大学",
+    "department": "马克思主义学院",
+    "aliases": [
+      "马克思主义学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://marxism.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 54
+  },
+  {
+    "id": "6e88505690",
+    "school": "南京大学",
+    "department": "智能软件与工程学院",
+    "aliases": [
+      "智能软件与工程学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://ise.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 57
+  },
+  {
+    "id": "1be0b05bbf",
+    "school": "南京大学",
+    "department": "集成电路学院",
+    "aliases": [
+      "集成电路学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://ic.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 58
+  },
+  {
+    "id": "7e0c2518d9",
+    "school": "南京大学",
+    "department": "数字经济与管理学院",
+    "aliases": [
+      "数字经济与管理学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://sdem.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 59
+  },
+  {
+    "id": "bc4f142198",
+    "school": "南京大学",
+    "department": "能源与资源学院",
+    "aliases": [
+      "能源与资源学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://sser.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 60
+  },
+  {
+    "id": "c489aa257f",
+    "school": "南京大学",
+    "department": "国家卓越工程师学院",
+    "aliases": [
+      "国家卓越工程师学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://gcee.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 61
+  },
+  {
+    "id": "c7b4f06ba0",
+    "school": "南京大学",
+    "department": "机器人与自动化学院",
+    "aliases": [
+      "机器人与自动化学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://ra.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 62
+  },
+  {
+    "id": "a92224a189",
+    "school": "南京大学",
+    "department": "未来技术学院",
+    "aliases": [
+      "未来技术学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://futuretech.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 63
+  },
+  {
+    "id": "45ab7960b7",
+    "school": "南京大学",
+    "department": "前沿科学学院",
+    "aliases": [
+      "前沿科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://frontier.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 64
+  },
+  {
+    "id": "6a5e2fe914",
+    "school": "南京大学",
+    "department": "先进制造学院",
+    "aliases": [
+      "先进制造学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://same.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 65
+  },
+  {
+    "id": "8b08fa99c3",
+    "school": "南京大学",
+    "department": "生物医学工程学院",
+    "aliases": [
+      "生物医学工程学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://bme.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 66
+  },
+  {
+    "id": "8c6edd23c8",
+    "school": "南京大学",
+    "department": "药学院",
+    "aliases": [
+      "药学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 67
+  },
+  {
+    "id": "3d852c215b",
+    "school": "南京大学",
+    "department": "基础教学科研单位与高等研究院",
+    "aliases": [
+      "基础教学科研单位与高等研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 68
+  },
+  {
+    "id": "a0fabbff04",
+    "school": "南京大学",
+    "department": "教育研究院·陶行知教师教育学院",
+    "aliases": [
+      "教育研究院·陶行知教师教育学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://edu.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 69
+  },
+  {
+    "id": "642c07e9ee",
+    "school": "南京大学",
+    "department": "外语部",
+    "aliases": [
+      "外语部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://dafls.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 70
+  },
+  {
+    "id": "5942230e7d",
+    "school": "南京大学",
+    "department": "体育部",
+    "aliases": [
+      "体育部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://tyb.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 71
+  },
+  {
+    "id": "50d9de5ba3",
+    "school": "南京大学",
+    "department": "中美文化研究中心",
+    "aliases": [
+      "中美文化研究中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://hnc.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 72
+  },
+  {
+    "id": "5c7225ebff",
+    "school": "南京大学",
+    "department": "中国思想家研究中心",
+    "aliases": [
+      "中国思想家研究中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://sxsyj.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 73
+  },
+  {
+    "id": "2c2903486e",
+    "school": "南京大学",
+    "department": "人文社会科学高级研究院",
+    "aliases": [
+      "人文社会科学高级研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://ias.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 74
+  },
+  {
+    "id": "365f185f4c",
+    "school": "南京大学",
+    "department": "长江产业发展研究院",
+    "aliases": [
+      "长江产业发展研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://iddi.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 76
+  },
+  {
+    "id": "b0e0092db6",
+    "school": "南京大学",
+    "department": "化学和生物医药创新研究院",
+    "aliases": [
+      "化学和生物医药创新研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 77
+  },
+  {
+    "id": "19b3aac95f",
+    "school": "南京大学",
+    "department": "前沿交叉科学研究院",
+    "aliases": [
+      "前沿交叉科学研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 78
+  },
+  {
+    "id": "01523f5f27",
+    "school": "南京大学",
+    "department": "原子制造研究院",
+    "aliases": [
+      "原子制造研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://atommanufac.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 79
+  },
+  {
+    "id": "27771b8b2b",
+    "school": "南京大学",
+    "department": "信息化建设管理服务中心",
+    "aliases": [
+      "信息化建设管理服务中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://itsc.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 80
+  },
+  {
+    "id": "ae22a2c061",
+    "school": "南京大学",
+    "department": "中国社会科学研究评价中心",
+    "aliases": [
+      "中国社会科学研究评价中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://cssrac.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 81
+  },
+  {
+    "id": "25ee0470b4",
+    "school": "南京大学",
+    "department": "学报编辑部",
+    "aliases": [
+      "学报编辑部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://jnju.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 82
+  },
+  {
+    "id": "eea113c18c",
+    "school": "南京大学",
+    "department": "科研设施共享中心",
+    "aliases": [
+      "科研设施共享中心"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://cssrf.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 83
+  },
+  {
+    "id": "61836c3513",
+    "school": "南京大学",
+    "department": "终身教育学院",
+    "aliases": [
+      "终身教育学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://slle.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 84
+  },
+  {
+    "id": "445fc717c9",
+    "school": "南京大学",
+    "department": "党校党委宣传部",
+    "aliases": [
+      "党校党委宣传部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 86
+  },
+  {
+    "id": "4b9032d6d8",
+    "school": "南京大学",
+    "department": "文学院历史学院",
+    "aliases": [
+      "文学院历史学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 87
+  },
+  {
+    "id": "c82b7fe530",
+    "school": "南京大学",
+    "department": "法学院商学院",
+    "aliases": [
+      "法学院商学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 88
+  },
+  {
+    "id": "34d8d49a6f",
+    "school": "南京大学",
+    "department": "国际关系",
+    "aliases": [
+      "国际关系"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://sis.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 89
+  },
+  {
+    "id": "d280a26294",
+    "school": "南京大学",
+    "department": "南京赫尔辛基大气与地球系",
+    "aliases": [
+      "南京赫尔辛基大气与地球系"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://nh.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 91
+  },
+  {
+    "id": "dc1ad5ed5d",
+    "school": "南京大学",
+    "department": "统科学学院",
+    "aliases": [
+      "统科学学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://nh.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 92
+  },
+  {
+    "id": "64a79cc912",
+    "school": "南京大学",
+    "department": "医学院工程管理学院",
+    "aliases": [
+      "医学院工程管理学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 93
+  },
+  {
+    "id": "dabfb3f733",
+    "school": "南京大学",
+    "department": "药学院基础教学科研单位与高等研究院",
+    "aliases": [
+      "药学院基础教学科研单位与高等研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 94
+  },
+  {
+    "id": "f1eb9bf755",
+    "school": "南京大学",
+    "department": "教育研究院",
+    "aliases": [
+      "教育研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://edu.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 95
+  },
+  {
+    "id": "5c49fe29ae",
+    "school": "南京大学",
+    "department": "·陶行知教师教育学院",
+    "aliases": [
+      "·陶行知教师教育学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "http://edu.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 96
+  },
+  {
+    "id": "501ab0853c",
+    "school": "南京大学",
+    "department": "国际地球系",
+    "aliases": [
+      "国际地球系"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://essi.nju.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 97
+  },
+  {
+    "id": "c1998f678f",
+    "school": "南京大学",
+    "department": "统科学研究所人文社会科学高级研究院",
+    "aliases": [
+      "统科学研究所人文社会科学高级研究院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 98
+  },
+  {
+    "id": "970d2aa4e7",
+    "school": "南京大学",
+    "department": "资本运营有限公司校医院终身教育学院",
+    "aliases": [
+      "资本运营有限公司校医院终身教育学院"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://www.nju.edu.cn/xybm.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 99
+  },
+  {
+    "id": "d0bb9f2054",
+    "school": "南京大学",
+    "department": "党委宣传部",
+    "aliases": [
+      "党委宣传部"
+    ],
+    "sourceName": "南京大学官方院系页面自动发现",
+    "sourceUrl": "https://xcb.nju.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 7,
+    "priority": 100
+  },
+  {
     "id": "930d0b410a",
     "school": "南京大学",
     "department": "关于2027年教育部系",
@@ -7048,6 +8762,19 @@
     "priority": 8
   },
   {
+    "id": "b8be97db7e",
+    "school": "哈尔滨工业大学",
+    "department": "里昂数据科学学院",
+    "aliases": [
+      "里昂数据科学学院"
+    ],
+    "sourceName": "哈尔滨工业大学官方院系页面自动发现",
+    "sourceUrl": "https://www.hit.edu.cn/11589/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 10,
+    "priority": 11
+  },
+  {
     "id": "f453381e25",
     "school": "哈尔滨工业大学",
     "department": "商学院",
@@ -7282,6 +9009,19 @@
     "priority": 36
   },
   {
+    "id": "8955624b04",
+    "school": "哈尔滨工业大学",
+    "department": "圣大联合学院",
+    "aliases": [
+      "圣大联合学院"
+    ],
+    "sourceName": "哈尔滨工业大学官方院系页面自动发现",
+    "sourceUrl": "https://www.hit.edu.cn/11589/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 10,
+    "priority": 36
+  },
+  {
     "id": "4da3dd4245",
     "school": "哈尔滨工业大学",
     "department": "办公系",
@@ -7290,6 +9030,19 @@
     ],
     "sourceName": "哈尔滨工业大学官方院系页面自动发现",
     "sourceUrl": "http://oa.hit.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 10,
+    "priority": 37
+  },
+  {
+    "id": "df7a31ad52",
+    "school": "哈尔滨工业大学",
+    "department": "中俄卓越工程师学院",
+    "aliases": [
+      "中俄卓越工程师学院"
+    ],
+    "sourceName": "哈尔滨工业大学官方院系页面自动发现",
+    "sourceUrl": "https://www.hit.edu.cn/11589/list.htm",
     "sourceStatus": "auto_discovered",
     "schoolPriority": 10,
     "priority": 37
@@ -10584,6 +12337,19 @@
     "priority": 41
   },
   {
+    "id": "19c544507a",
+    "school": "东南大学",
+    "department": "药学院",
+    "aliases": [
+      "药学院"
+    ],
+    "sourceName": "东南大学官方院系页面自动发现",
+    "sourceUrl": "https://www.seu.edu.cn/yxsz/#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 23,
+    "priority": 41
+  },
+  {
     "id": "62af6a9d7a",
     "school": "东南大学",
     "department": "设置建筑学院",
@@ -10621,6 +12387,19 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 23,
     "priority": 44
+  },
+  {
+    "id": "c277968136",
+    "school": "东南大学",
+    "department": "国际学院",
+    "aliases": [
+      "国际学院"
+    ],
+    "sourceName": "东南大学官方院系页面自动发现",
+    "sourceUrl": "http://smjgs.seu.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 23,
+    "priority": 45
   },
   {
     "id": "21b681bb12",
@@ -11780,6 +13559,32 @@
     "priority": 49
   },
   {
+    "id": "8624b3d421",
+    "school": "中国海洋大学",
+    "department": "学校党委理论学习中心",
+    "aliases": [
+      "学校党委理论学习中心"
+    ],
+    "sourceName": "中国海洋大学官方院系页面自动发现",
+    "sourceUrl": "http://news.ouc.edu.cn/2026/1204/c554a123365/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 26,
+    "priority": 49
+  },
+  {
+    "id": "465f704488",
+    "school": "中国海洋大学",
+    "department": "海洋环境与资源战略研究中心",
+    "aliases": [
+      "海洋环境与资源战略研究中心"
+    ],
+    "sourceName": "中国海洋大学官方院系页面自动发现",
+    "sourceUrl": "http://news.ouc.edu.cn/2026/1204/c554a123366/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 26,
+    "priority": 50
+  },
+  {
     "id": "7bd7bbb5bd",
     "school": "中国海洋大学",
     "department": "青岛海洋工程联合创新研究院",
@@ -12092,6 +13897,19 @@
     "priority": 8
   },
   {
+    "id": "077e3f84a5",
+    "school": "武汉大学",
+    "department": "党委理论学习中心",
+    "aliases": [
+      "党委理论学习中心"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1002/508897.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 9
+  },
+  {
     "id": "c2878949c7",
     "school": "武汉大学",
     "department": "统办公系",
@@ -12103,6 +13921,19 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 27,
     "priority": 9
+  },
+  {
+    "id": "37496daf64",
+    "school": "武汉大学",
+    "department": "和科学中心",
+    "aliases": [
+      "和科学中心"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1002/508717.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 10
   },
   {
     "id": "9671e51f90",
@@ -12118,6 +13949,19 @@
     "priority": 10
   },
   {
+    "id": "bddaabc8d7",
+    "school": "武汉大学",
+    "department": "本次展览由城市设计学院",
+    "aliases": [
+      "本次展览由城市设计学院"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/2351/508657.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 11
+  },
+  {
     "id": "6f51152568",
     "school": "武汉大学",
     "department": "中国科学院",
@@ -12131,6 +13975,19 @@
     "priority": 12
   },
   {
+    "id": "ed3bbd9093",
+    "school": "武汉大学",
+    "department": "中国南极测绘研究中心",
+    "aliases": [
+      "中国南极测绘研究中心"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1015/508627.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 12
+  },
+  {
     "id": "aff2fc6be4",
     "school": "武汉大学",
     "department": "美国国家科学院",
@@ -12139,6 +13996,19 @@
     ],
     "sourceName": "武汉大学官方院系页面自动发现",
     "sourceUrl": "http://news.whu.edu.cn/info/1015/495977.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 14
+  },
+  {
+    "id": "f23e35c055",
+    "school": "武汉大学",
+    "department": "我校两部",
+    "aliases": [
+      "我校两部"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/2301/508517.htm",
     "sourceStatus": "auto_discovered",
     "schoolPriority": 27,
     "priority": 14
@@ -13041,6 +14911,19 @@
     "priority": 8
   },
   {
+    "id": "e41609de4f",
+    "school": "中山大学",
+    "department": "中国科学院",
+    "aliases": [
+      "中国科学院"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/department.html",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 8
+  },
+  {
     "id": "76645b7741",
     "school": "中山大学",
     "department": "对今年校内巡视进行动员部",
@@ -13054,6 +14937,45 @@
     "priority": 9
   },
   {
+    "id": "b423a60877",
+    "school": "中山大学",
+    "department": "散裂中子源科学中心",
+    "aliases": [
+      "散裂中子源科学中心"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/department.html",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 9
+  },
+  {
+    "id": "6ece9fed81",
+    "school": "中山大学",
+    "department": "是学校联合散裂中子源科学中心",
+    "aliases": [
+      "是学校联合散裂中子源科学中心"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/department.html",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 10
+  },
+  {
+    "id": "b8a962242c",
+    "school": "中山大学",
+    "department": "光华口腔医学院",
+    "aliases": [
+      "光华口腔医学院"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/department.html",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 11
+  },
+  {
     "id": "27cbf9735f",
     "school": "中山大学",
     "department": "呼叫中心",
@@ -13065,6 +14987,19 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 31,
     "priority": 11
+  },
+  {
+    "id": "1bb6c3d54b",
+    "school": "中山大学",
+    "department": "物理学院",
+    "aliases": [
+      "物理学院"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/info/2011/61842.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 12
   },
   {
     "id": "6387c1c844",
@@ -13091,6 +15026,32 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 31,
     "priority": 13
+  },
+  {
+    "id": "7b0f228d61",
+    "school": "中山大学",
+    "department": "医学部",
+    "aliases": [
+      "医学部"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/department.html",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 13
+  },
+  {
+    "id": "e70ce6dd90",
+    "school": "中山大学",
+    "department": "党委理论学习中心",
+    "aliases": [
+      "党委理论学习中心"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "http://www.sysu.edu.cn/news/info/1881/1475041.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 14
   },
   {
     "id": "594e7743da",
@@ -13130,6 +15091,32 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 31,
     "priority": 16
+  },
+  {
+    "id": "5ce37f24a9",
+    "school": "中山大学",
+    "department": "中山眼科中心",
+    "aliases": [
+      "中山眼科中心"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/info/2011/61822.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 16
+  },
+  {
+    "id": "b125def540",
+    "school": "中山大学",
+    "department": "肖鹏团队开发FOCUS系",
+    "aliases": [
+      "肖鹏团队开发FOCUS系"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/info/2011/61822.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 17
   },
   {
     "id": "3defa01405",
@@ -14484,168 +16471,6 @@
     "priority": 9467
   },
   {
-    "id": "ruc-gaoling-ai",
-    "school": "中国人民大学",
-    "department": "高瓴人工智能学院",
-    "aliases": [
-      "高瓴人工智能学院",
-      "人工智能学院"
-    ],
-    "sourceName": "中国人民大学高瓴人工智能学院官方站点",
-    "sourceUrl": "https://ai.ruc.edu.cn/newslist/notice/index1.htm",
-    "priority": 1
-  },
-  {
-    "id": "ruc-philosophy",
-    "school": "中国人民大学",
-    "department": "哲学院",
-    "aliases": [
-      "哲学院",
-      "哲学系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 2
-  },
-  {
-    "id": "ruc-guoxue",
-    "school": "中国人民大学",
-    "department": "国学院",
-    "aliases": [
-      "国学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 3
-  },
-  {
-    "id": "ruc-applied-economics",
-    "school": "中国人民大学",
-    "department": "应用经济学院",
-    "aliases": [
-      "应用经济学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 4
-  },
-  {
-    "id": "ruc-economics",
-    "school": "中国人民大学",
-    "department": "经济学院",
-    "aliases": [
-      "经济学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 5
-  },
-  {
-    "id": "ruc-finance",
-    "school": "中国人民大学",
-    "department": "财政金融学院",
-    "aliases": [
-      "财政金融学院",
-      "财金学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 6
-  },
-  {
-    "id": "ruc-labor",
-    "school": "中国人民大学",
-    "department": "劳动人事学院",
-    "aliases": [
-      "劳动人事学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 7
-  },
-  {
-    "id": "ruc-statistics",
-    "school": "中国人民大学",
-    "department": "统计学院",
-    "aliases": [
-      "统计学院",
-      "统计学系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 8
-  },
-  {
-    "id": "ruc-statistics-big-data",
-    "school": "中国人民大学",
-    "department": "统计与大数据研究院",
-    "aliases": [
-      "统计与大数据研究院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 9
-  },
-  {
-    "id": "ruc-law",
-    "school": "中国人民大学",
-    "department": "法学院",
-    "aliases": [
-      "法学院",
-      "法律硕士专业学位"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 10
-  },
-  {
-    "id": "ruc-international-relations",
-    "school": "中国人民大学",
-    "department": "国际关系学院",
-    "aliases": [
-      "国际关系学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 11
-  },
-  {
-    "id": "ruc-literature",
-    "school": "中国人民大学",
-    "department": "文学院",
-    "aliases": [
-      "文学院",
-      "中国语言文学系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 12
-  },
-  {
-    "id": "ruc-international-culture",
-    "school": "中国人民大学",
-    "department": "国际文化交流学院",
-    "aliases": [
-      "国际文化交流学院",
-      "对外语言学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 13
-  },
-  {
-    "id": "ruc-foreign-languages",
-    "school": "中国人民大学",
-    "department": "外国语学院",
-    "aliases": [
-      "外国语学院",
-      "外语系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 14
-  },
-  {
     "id": "ruc-journalism",
     "school": "中国人民大学",
     "department": "新闻学院",
@@ -14656,274 +16481,5 @@
     "sourceName": "人大研招网学院联系电话",
     "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
     "priority": 15
-  },
-  {
-    "id": "ruc-history",
-    "school": "中国人民大学",
-    "department": "历史学院",
-    "aliases": [
-      "历史学院",
-      "历史系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 16
-  },
-  {
-    "id": "ruc-art",
-    "school": "中国人民大学",
-    "department": "艺术学院",
-    "aliases": [
-      "艺术学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 17
-  },
-  {
-    "id": "ruc-math",
-    "school": "中国人民大学",
-    "department": "数学学院",
-    "aliases": [
-      "数学学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 18
-  },
-  {
-    "id": "ruc-information",
-    "school": "中国人民大学",
-    "department": "信息学院",
-    "aliases": [
-      "信息学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 19
-  },
-  {
-    "id": "ruc-ecology-environment",
-    "school": "中国人民大学",
-    "department": "生态环境学院",
-    "aliases": [
-      "生态环境学院",
-      "环境学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 20
-  },
-  {
-    "id": "ruc-chemistry-life",
-    "school": "中国人民大学",
-    "department": "化学与生命资源学院",
-    "aliases": [
-      "化学与生命资源学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 21
-  },
-  {
-    "id": "ruc-physics",
-    "school": "中国人民大学",
-    "department": "物理学院",
-    "aliases": [
-      "物理学院",
-      "理学院物理学系",
-      "物理学系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 22
-  },
-  {
-    "id": "ruc-psychology",
-    "school": "中国人民大学",
-    "department": "心理学系",
-    "aliases": [
-      "心理学系",
-      "心理学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 23
-  },
-  {
-    "id": "ruc-business",
-    "school": "中国人民大学",
-    "department": "商学院",
-    "aliases": [
-      "商学院",
-      "工商管理学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 24
-  },
-  {
-    "id": "ruc-rural-development",
-    "school": "中国人民大学",
-    "department": "农业与农村发展学院",
-    "aliases": [
-      "农业与农村发展学院",
-      "农业经济系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 25
-  },
-  {
-    "id": "ruc-information-resource",
-    "school": "中国人民大学",
-    "department": "信息资源管理学院",
-    "aliases": [
-      "信息资源管理学院",
-      "档案学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 26
-  },
-  {
-    "id": "ruc-marxism",
-    "school": "中国人民大学",
-    "department": "马克思主义学院",
-    "aliases": [
-      "马克思主义学院",
-      "马列主义学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 27
-  },
-  {
-    "id": "ruc-party-history",
-    "school": "中国人民大学",
-    "department": "中共党史党建学院",
-    "aliases": [
-      "中共党史党建学院",
-      "中共党史系"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 28
-  },
-  {
-    "id": "ruc-sociology",
-    "school": "中国人民大学",
-    "department": "社会学院",
-    "aliases": [
-      "社会学院",
-      "社会与人口学院",
-      "社会学所"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 29
-  },
-  {
-    "id": "ruc-population-health",
-    "school": "中国人民大学",
-    "department": "人口与健康学院",
-    "aliases": [
-      "人口与健康学院",
-      "人口学所"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 30
-  },
-  {
-    "id": "ruc-disciplinary-inspection",
-    "school": "中国人民大学",
-    "department": "纪检监察学院",
-    "aliases": [
-      "纪检监察学院",
-      "监察学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 31
-  },
-  {
-    "id": "ruc-peace-development",
-    "school": "中国人民大学",
-    "department": "和平与发展学院",
-    "aliases": [
-      "和平与发展学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 32
-  },
-  {
-    "id": "ruc-public-administration",
-    "school": "中国人民大学",
-    "department": "公共管理学院",
-    "aliases": [
-      "公共管理学院",
-      "行政学所"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 33
-  },
-  {
-    "id": "ruc-education",
-    "school": "中国人民大学",
-    "department": "教育学院",
-    "aliases": [
-      "教育学院",
-      "教科所"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 34
-  },
-  {
-    "id": "ruc-sports",
-    "school": "中国人民大学",
-    "department": "体育部",
-    "aliases": [
-      "体育部"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 35
-  },
-  {
-    "id": "ruc-shenzhen",
-    "school": "中国人民大学",
-    "department": "深圳研究院",
-    "aliases": [
-      "深圳研究院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 36
-  },
-  {
-    "id": "ruc-international-college",
-    "school": "中国人民大学",
-    "department": "国际学院",
-    "aliases": [
-      "国际学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 37
-  },
-  {
-    "id": "ruc-smart-governance",
-    "school": "中国人民大学",
-    "department": "智慧治理学院",
-    "aliases": [
-      "智慧治理学院"
-    ],
-    "sourceName": "人大研招网学院联系电话",
-    "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-    "priority": 38
   }
 ]

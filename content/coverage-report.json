@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T15:51:24.197Z",
+  "generatedAt": "2026-12-05T08:24:21.154Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2590,
+    "notices": 2601,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
-    "collegeSources": 327,
-    "missingCollegeSources": 84,
+    "collegeSources": 332,
+    "missingCollegeSources": 89,
     "llmStructured": 1528,
     "unstructured": 0
   },
@@ -60,7 +60,7 @@
     {
       "school": "上海交通大学",
       "region": "上海",
-      "total": 398,
+      "total": 408,
       "currentYear": 1,
       "recentFiveYears": 1,
       "departments": 55,
@@ -85,7 +85,7 @@
       "total": 44,
       "currentYear": 0,
       "recentFiveYears": 0,
-      "departments": 17,
+      "departments": 16,
       "llmStructured": 37,
       "latestDate": "2026-09-26",
       "status": "stale"
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 256,
+      "total": 257,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -2294,7 +2294,7 @@
       "id": "auto-85bf429b6613",
       "school": "上海交通大学",
       "department": "海洋学院",
-      "total": 12,
+      "total": 13,
       "years": [
         2026,
         2025
@@ -2306,7 +2306,7 @@
       "id": "auto-a6176ddbcf96",
       "school": "上海交通大学",
       "department": "海洋研究院",
-      "total": 42,
+      "total": 44,
       "years": [
         2026,
         2025,
@@ -2652,7 +2652,7 @@
       "id": "auto-4c3c7749c1d7",
       "school": "上海交通大学",
       "department": "文化创意产业学院",
-      "total": 19,
+      "total": 20,
       "years": [
         2041,
         2027,
@@ -2785,7 +2785,7 @@
       "id": "auto-ad03aed45d06",
       "school": "上海交通大学",
       "department": "张江高等研究院",
-      "total": 10,
+      "total": 16,
       "years": [
         2027,
         2026
@@ -3411,7 +3411,7 @@
       "id": "auto-e8dba074bded",
       "school": "中国科学技术大学",
       "department": "合肥微尺度物质科学国家研究中心",
-      "total": 17,
+      "total": 18,
       "years": [
         2025,
         2023,
@@ -4164,6 +4164,24 @@
       "status": "covered"
     },
     {
+      "id": "auto-307702a784d0",
+      "school": "中国人民大学",
+      "department": "电话学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-4ca19c11149e",
+      "school": "中国人民大学",
+      "department": "方式联系",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "ruc-gaoling-ai",
       "school": "中国人民大学",
       "department": "高瓴人工智能学院",
@@ -4210,6 +4228,15 @@
       ],
       "latestDate": "2026-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-281de0cd6475",
+      "school": "中国人民大学",
+      "department": "国际金融学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-c7e8cc62ef3f",
@@ -4268,6 +4295,15 @@
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-6f31dcf26fc0",
+      "school": "中国人民大学",
+      "department": "区域国别学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-fda347d6e715",
@@ -4361,6 +4397,15 @@
       ],
       "latestDate": "2026-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-a7fdb3809e19",
+      "school": "中国人民大学",
+      "department": "院系码院系",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-f9c70ac74498",
@@ -4517,8 +4562,13 @@
     "中国科学技术大学天文与空间科学学院科教融合学院 已登记源但暂无候选，需要检查公告页。",
     "中国科学技术大学应用化学与工程学院科教融合学院 已登记源但暂无候选，需要检查公告页。",
     "中国科学技术大学语音及语言信息处理国家工程研究中心 已登记源但暂无候选，需要检查公告页。",
+    "中国人民大学电话学院 已登记源但暂无候选，需要检查公告页。",
+    "中国人民大学方式联系 已登记源但暂无候选，需要检查公告页。",
+    "中国人民大学国际金融学院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学国际学院 已登记源但暂无候选，需要检查公告页。",
+    "中国人民大学区域国别学院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学深圳研究院 已登记源但暂无候选，需要检查公告页。",
+    "中国人民大学院系码院系 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学中共党史党建学院 已登记源但暂无候选，需要检查公告页。"
   ]
 }
