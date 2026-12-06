@@ -6994,6 +6994,19 @@
     "priority": 31
   },
   {
+    "id": "ff200aea25",
+    "school": "中国科学技术大学",
+    "department": "国家示范性微电子学院",
+    "aliases": [
+      "国家示范性微电子学院"
+    ],
+    "sourceName": "中国科学技术大学官方院系页面自动发现",
+    "sourceUrl": "https://sme.ustc.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 8,
+    "priority": 32
+  },
+  {
     "id": "9c8e542909",
     "school": "中国科学技术大学",
     "department": "软件学院",
@@ -7306,6 +7319,19 @@
     "priority": 57
   },
   {
+    "id": "47e78bdb45",
+    "school": "中国科学技术大学",
+    "department": "环境学院",
+    "aliases": [
+      "环境学院"
+    ],
+    "sourceName": "中国科学技术大学官方院系页面自动发现",
+    "sourceUrl": "https://soe.ustc.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 8,
+    "priority": 57
+  },
+  {
     "id": "d99461bfb8",
     "school": "中国科学技术大学",
     "department": "核科学与工程系",
@@ -7384,6 +7410,19 @@
     "priority": 63
   },
   {
+    "id": "73ad978833",
+    "school": "中国科学技术大学",
+    "department": "公共教学部",
+    "aliases": [
+      "公共教学部"
+    ],
+    "sourceName": "中国科学技术大学官方院系页面自动发现",
+    "sourceUrl": "https://www.dgs.ustc.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 8,
+    "priority": 64
+  },
+  {
     "id": "5ab2a2dfc5",
     "school": "中国科学技术大学",
     "department": "天文与空间科学学院科教融合学院",
@@ -7405,6 +7444,19 @@
     ],
     "sourceName": "中国科学技术大学官方院系页面自动发现",
     "sourceUrl": "https://www.ustc.edu.cn/yxjs.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 8,
+    "priority": 65
+  },
+  {
+    "id": "52df51097c",
+    "school": "中国科学技术大学",
+    "department": "通识教育中心",
+    "aliases": [
+      "通识教育中心"
+    ],
+    "sourceName": "中国科学技术大学官方院系页面自动发现",
+    "sourceUrl": "https://ge.ustc.edu.cn/",
     "sourceStatus": "auto_discovered",
     "schoolPriority": 8,
     "priority": 65

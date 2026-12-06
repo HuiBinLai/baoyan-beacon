@@ -1,37 +1,37 @@
 [
   {
-    "id": "college-c9cf0a2f618f",
-    "title": "上海交通大学2027年博士研究生招生专业目录 11.18/2026",
+    "id": "college-723751d1706f",
+    "title": "资讯公告 - 上海交通大学研究生院",
     "school": "上海交通大学",
-    "department": "张江高等研究院",
+    "department": "航空发动机研究院",
     "majors": [
       "待确认"
     ],
     "type": "推免",
-    "year": 2027,
+    "year": 2026,
     "region": "上海",
     "deadline": "",
-    "publishedAt": "2027-01-01",
-    "sourceName": "上海交通大学张江高等研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3832",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://zias.sjtu.edu.cn/",
-    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学航空发动机研究院官方站点",
+    "sourceUrl": "https://gs.sjtu.edu.cn/news",
+    "sourceHost": "gs.sjtu.edu.cn",
+    "sourceHomepage": "https://gs.sjtu.edu.cn/",
+    "departmentHomepage": "https://me.sjtu.edu.cn/",
+    "summary": "航空发动机研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
     "tags": [
       "985",
       "官方域名",
       "学院官网",
       "补漏",
-      "auto-ad03aed45d06"
+      "auto-67ef1cef2c0a"
     ],
     "confidence": "auto",
-    "sourceExcerpt": "上海交通大学2027年博士研究生招生专业目录 11.18/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "sourceExcerpt": "资讯公告 - 上海交通大学研究生院。航空发动机研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
     "applicationStart": "",
     "applicationEnd": "",
     "registrationTime": "",
     "requirements": [
-      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "航空发动机研究院学院官网补漏发现的推免相关官方信息",
       "请复核报名时间",
       "项目类型和申请要求"
     ],
@@ -39,65 +39,18 @@
     "applicationMethod": "",
     "targetStudents": "",
     "degreeTypes": [
-      "博士"
+      "待确认"
     ],
     "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
+    "structuredAt": "2026-12-06",
     "noticeStage": "推免报名",
-    "classifiedAt": "2026-12-05"
+    "classifiedAt": "2026-12-06"
   },
   {
-    "id": "college-4010db7b7252",
-    "title": "上海交通大学2027年博士研究生招生简章 （校本部） 11.16/2026",
+    "id": "college-cab69ff3fc8f",
+    "title": "资讯公告 - 上海交通大学研究生院",
     "school": "上海交通大学",
-    "department": "张江高等研究院",
-    "majors": [
-      "待确认"
-    ],
-    "type": "推免",
-    "year": 2027,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2027-01-01",
-    "sourceName": "上海交通大学张江高等研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3826",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://zias.sjtu.edu.cn/",
-    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-ad03aed45d06"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "上海交通大学2027年博士研究生招生简章 （校本部） 11.16/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "张江高等研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求"
-    ],
-    "materials": [],
-    "applicationMethod": "",
-    "targetStudents": "",
-    "degreeTypes": [
-      "博士"
-    ],
-    "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "招生简章",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-51084d62f223",
-    "title": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）",
-    "school": "上海交通大学",
-    "department": "海洋学院",
+    "department": "航空发动机研究院",
     "majors": [
       "待确认"
     ],
@@ -106,26 +59,26 @@
     "region": "上海",
     "deadline": "",
     "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学海洋学院官方站点",
-    "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3846.html",
-    "sourceHost": "soo.sjtu.edu.cn",
-    "sourceHomepage": "https://soo.sjtu.edu.cn/",
-    "departmentHomepage": "https://soo.sjtu.edu.cn/",
-    "summary": "海洋学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "sourceName": "上海交通大学航空发动机研究院官方站点",
+    "sourceUrl": "https://gs.sjtu.edu.cn/announcement",
+    "sourceHost": "gs.sjtu.edu.cn",
+    "sourceHomepage": "https://gs.sjtu.edu.cn/",
+    "departmentHomepage": "https://me.sjtu.edu.cn/",
+    "summary": "航空发动机研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
     "tags": [
       "985",
       "官方域名",
       "学院官网",
       "补漏",
-      "auto-85bf429b6613"
+      "auto-67ef1cef2c0a"
     ],
     "confidence": "auto",
-    "sourceExcerpt": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）。海洋学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "sourceExcerpt": "资讯公告 - 上海交通大学研究生院。航空发动机研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
     "applicationStart": "",
     "applicationEnd": "",
-    "registrationTime": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）",
+    "registrationTime": "",
     "requirements": [
-      "海洋学院学院官网补漏发现的推免相关官方信息",
+      "航空发动机研究院学院官网补漏发现的推免相关官方信息",
       "请复核报名时间",
       "项目类型和申请要求"
     ],
@@ -133,479 +86,12 @@
     "applicationMethod": "",
     "targetStudents": "",
     "degreeTypes": [
-      "直博"
-    ],
-    "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "复试/考核",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-f0265db8aa8d",
-    "title": "04 2026.12 上海交通大学2027年研究生招生考试举报电话和邮箱",
-    "school": "上海交通大学",
-    "department": "海洋研究院",
-    "majors": [
-      "待确认"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学海洋研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3851",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://yzb.sjtu.edu.cn/",
-    "summary": "海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-a6176ddbcf96"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "04 2026.12 上海交通大学2027年研究生招生考试举报电话和邮箱。海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "海洋研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求"
-    ],
-    "materials": [],
-    "applicationMethod": "04 2026.12 上海交通大学2027年研究生招生考试举报电话和邮箱",
-    "targetStudents": "",
-    "degreeTypes": [
       "待确认"
     ],
     "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
+    "structuredAt": "2026-12-06",
     "noticeStage": "推免报名",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-34a7328b13bf",
-    "title": "04 2026.12 2027年面向香港、澳门、台湾地区研究生招生考试《综合能力（一）考试指南》 《综合能力（二）考试指南》正式公布",
-    "school": "上海交通大学",
-    "department": "海洋研究院",
-    "majors": [
-      "待确认"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学海洋研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3850",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://yzb.sjtu.edu.cn/",
-    "summary": "海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-a6176ddbcf96"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "04 2026.12 2027年面向香港、澳门、台湾地区研究生招生考试《综合能力（一）考试指南》 《综合能力（二）考试指南》正式公布。海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "海洋研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求"
-    ],
-    "materials": [],
-    "applicationMethod": "",
-    "targetStudents": "",
-    "degreeTypes": [
-      "待确认"
-    ],
-    "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "推免报名",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-d3a0c781c7f6",
-    "title": "通知公告 ｜ 上海交通大学国际文化创意产业学院",
-    "school": "上海交通大学",
-    "department": "文化创意产业学院",
-    "majors": [
-      "法律"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学文化创意产业学院官方站点",
-    "sourceUrl": "https://icci.sjtu.edu.cn/announcement/view/2280",
-    "sourceHost": "icci.sjtu.edu.cn",
-    "sourceHomepage": "https://icci.sjtu.edu.cn/",
-    "departmentHomepage": "https://icci.sjtu.edu.cn/",
-    "summary": "文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-4c3c7749c1d7"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "通知公告 ｜ 上海交通大学国际文化创意产业学院。文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。通知公告 ｜ 上海交通大学国际文化创意产业学院 加入我们 媒体中心 校友会 教室预约中心 实验室开放共享平台 Canvas 学术事务管理系统 学术事务管理信息系统-学生端 学术事务管理信息系统-教师端 学术事务管理信息系统-管理端 EN 首页 人才培养 全日制项目 数字文创与管理硕士项目 设计硕士项目（原艺术硕士项目） 微专业 AI+数字内容创作微专业（第二期） 合作交流项目 上海交大-法国凯致商学院国际在职MBA项目 国际暑期学校 台湾学子“文创之旅”夏令营 高层管理教育 “新文创”企业家研修班（第十期） 文创赋能 - 商业IP化运营研修班（二十一期） 定制课程 教育咨询/教学支持服务项目 创新人才培训 MPA-ICCI国际影视大师训练营 出海企业营销新星实战训练营 学生风采 学在文创 文创学子 学生活动 游学足迹 教学教务 管理规定 学生事务 团学工作 奖助补贷 办事指南 职业发展 职业发展规划 全球师资 学术导师 全职 校内双聘 兼职 访问 产",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "四、申请方式及注意事项 1.请符合申请条件的同学务必于北京时间12月6日（周日）23:59前将电子版材料（附件1申请表、附件2汇总表、证明材料打包）提交至学生工作办公室邮箱icci-students@sjtu.edu.cn ，邮件主题为“2027届优毕申请+姓名”",
-    "requirements": [
-      "文化创意产业学院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求",
-      "3.学习勤奋",
-      "成绩优秀",
-      "德智体美劳全面发展",
-      "硕士生要求平均学分绩点（GPA）原则上在3.3以上(含3.3)",
-      "非学位课程成绩优秀",
-      "所有课程无不及格记录",
-      "5.评选校优秀毕业生",
-      "在校期间原则上应获得过 “三好学生”",
-      "“优秀学生干部”",
-      "“优秀团员”",
-      "“优秀团干部”",
-      "“社会实践先进个人”",
-      "奖学金等各类校级及以上荣誉",
-      "或在某一方面表现突出",
-      "成绩显著或做出突出贡献",
-      "对于符合符合学校及院系人才培养目标及服务国家战略需求（赴西部地区",
-      "国防科技单位及其他重点引导单位就业",
-      "国内外一流大学或研究机构攻读博士学位以及博士生继续从事科研或教职岗位）的毕业生",
-      "优先推荐评选"
-    ],
-    "materials": [
-      "8.凡被评为优秀毕业生的学生",
-      "在毕业前如有下列情况发生者",
-      "其荣誉称号将按照相关规定予以撤销",
-      "相应荣誉证书将被回收： 1)申请材料弄虚作假者",
-      "四、申请方式及注意事项 1.请符合申请条件的同学务必于北京时间12月6日（周日）23:59前将电子版材料（附件1申请表、附件2汇总表、证明材料打包）提交至学生工作办公室邮箱icci-students@sjtu.edu.cn ，邮件主题为“2027届优毕申请+姓名”",
-      "2.附件1申请表纸质版材料（需本人",
-      "导师签字）务必于北京时间12月7日（周一）17:00前交至紫竹教研基地A8-305办公室叶子多老师处",
-      "3.电子/纸质任一种材料逾期将被视为自动放弃申请",
-      "2.评审工作组将按时发布学校官方通知并接受申请",
-      "按要求对所有申请材料进行严格审核"
-    ],
-    "applicationMethod": "四、申请方式及注意事项 1.请符合申请条件的同学务必于北京时间12月6日（周日）23:59前将电子版材料（附件1申请表、附件2汇总表、证明材料打包）提交至学生工作办公室邮箱icci-students@sjtu.edu.cn ，邮件主题为“2027届优毕申请+姓名”",
-    "targetStudents": "二、评选名额 市优秀毕业生各院系推荐比例原则上不超过应届毕业生总人数的5%，校优秀毕业生各院系推荐比例原则上不超过应届毕业生（含港澳台、不含来华留学生）总人数的15%",
-    "degreeTypes": [
-      "博士"
-    ],
-    "structuredStatus": "heuristic_page",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "推免报名",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-25a296b8b534",
-    "title": "医学院博士生招生简章",
-    "school": "上海交通大学",
-    "department": "张江高等研究院",
-    "majors": [
-      "待确认"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学张江高等研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/zsjz/bsszs?c=209",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://zias.sjtu.edu.cn/",
-    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-ad03aed45d06"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "医学院博士生招生简章。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "张江高等研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求"
-    ],
-    "materials": [],
-    "applicationMethod": "",
-    "targetStudents": "",
-    "degreeTypes": [
-      "待确认"
-    ],
-    "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "招生简章",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-afba26c7a7bf",
-    "title": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位研究生招生报名通知（第二批） 06.26/2026",
-    "school": "上海交通大学",
-    "department": "张江高等研究院",
-    "majors": [
-      "人工智能",
-      "电子信息",
-      "教育学"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "2026-07-06",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学张江高等研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3713",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://zias.sjtu.edu.cn/",
-    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-ad03aed45d06"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位研究生招生报名通知（第二批） 06.26/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。上海交通大学2026年高校思想政治工作骨干在职攻读博士学位研究生招生报名通知（第二批） - 上海交通大学研究生招生网 --> 联系我们 选择身份 博士 硕士 港澳台 夏令营 预推免 管理人员 信息系统登录 考生登录 管理人员登录 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 热门搜索 --> 招生办公室 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数",
-    "applicationStart": "",
-    "applicationEnd": "2026-07-06",
-    "registrationTime": "报名截止时间：2026年 7月6日10：00前",
-    "requirements": [
-      "张江高等研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求",
-      "2.身体和心理健康状况符合国家和学校的要求",
-      "4.英语水平为全国大学英语六级成绩&ge",
-      "6.0分（不含IELTS Online）或在英语为母语的国家参加全英文授课学位项目并获得学位或曾就读英语专业并获学位",
-      "5.学术研究兴趣浓厚",
-      "具有较强的科研能力",
-      "撰写过重要的调研报告或公开发表的论文"
-    ],
-    "materials": [
-      "考生应将所有报考材料于报名截止时间 （ 7月6日10:00） 前寄送至学院（以收到材料时间为准",
-      "逾期不再受理）",
-      "材料内容如下： （ 1）《2026年高校思想政治工作骨干在职攻读博士学位报考资格审查表》（下载： https://yzb.sjtu.edu.cn/post/3671 ）",
-      "（ 4）硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
-      "（ 5）第二代居民身份证复印件",
-      "须将身份证正反面复印在一页A4纸上",
-      "（ 6）获奖证书复印件"
-    ],
-    "applicationMethod": "四、报考程序 1.网上报名 登录上海交通大学研究生招生网，点选 &ldquo",
-    "targetStudents": "",
-    "degreeTypes": [
-      "博士"
-    ],
-    "structuredStatus": "heuristic_page",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "推免报名",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-48b9fad7ebe7",
-    "title": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位招生简章 05.11/2026",
-    "school": "上海交通大学",
-    "department": "张江高等研究院",
-    "majors": [
-      "人工智能",
-      "电子信息",
-      "马克思主义理论",
-      "教育学",
-      "心理学",
-      "公共管理"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学张江高等研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3671",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://zias.sjtu.edu.cn/",
-    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-ad03aed45d06"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位招生简章 05.11/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。上海交通大学2026年高校思想政治工作骨干在职攻读博士学位招生简章 - 上海交通大学研究生招生网 --> 联系我们 选择身份 博士 硕士 港澳台 夏令营 预推免 管理人员 信息系统登录 考生登录 管理人员登录 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 热门搜索 --> 招生办公室 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "张江高等研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求",
-      "2. 身体和心理健康状况符合国家和学校的要求",
-      "4. 英语水平为全国大学英语六级成绩&ge",
-      "6.0分（不含IELTS Online）或在英语为母语的国家参加全英文授课学位项目并获得学位或曾就读英语专业并获学位",
-      "5. 学术研究兴趣浓厚",
-      "具有较强的科研能力",
-      "撰写过重要的调研报告或公开发表的论文"
-    ],
-    "materials": [
-      "2. 提交材料 凡符合报考条件的考生均须按我校的相关规定和要求办理报名手续",
-      "考生应将所有报考材料于报名截止时间前寄送至学院（以收到材料时间为准",
-      "逾期不再受理）",
-      "提交材料内容如下： （ 1）《2026年高校思想政治工作骨干在职攻读博士学位报考资格审查表》（文章下方附件下载）",
-      "（ 4）硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
-      "（ 5）第二代居民身份证复印件",
-      "须将身份证正反面复印在一页A4纸上"
-    ],
-    "applicationMethod": "四、 报考程序 1. 网上报名 登录上海交通大学研究生招生网，点选 &ldquo",
-    "targetStudents": "",
-    "degreeTypes": [
-      "博士"
-    ],
-    "structuredStatus": "heuristic_page",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "招生简章",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-6893512a2d95",
-    "title": "上海交通大学2026年“思政课博士培养计划”招生简章 05.11/2026",
-    "school": "上海交通大学",
-    "department": "张江高等研究院",
-    "majors": [
-      "哲学",
-      "法学",
-      "法律",
-      "政治学",
-      "社会学",
-      "马克思主义理论"
-    ],
-    "type": "推免",
-    "year": 2026,
-    "region": "上海",
-    "deadline": "",
-    "publishedAt": "2026-01-01",
-    "sourceName": "上海交通大学张江高等研究院官方站点",
-    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3672",
-    "sourceHost": "yzb.sjtu.edu.cn",
-    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-    "departmentHomepage": "https://zias.sjtu.edu.cn/",
-    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-ad03aed45d06"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "上海交通大学2026年“思政课博士培养计划”招生简章 05.11/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。上海交通大学2026年“思政课博士培养计划”招生简章 - 上海交通大学研究生招生网 --> 联系我们 选择身份 博士 硕士 港澳台 夏令营 预推免 管理人员 信息系统登录 考生登录 管理人员登录 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 热门搜索 --> 招生办公室 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 选择身份 ",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "报名时间： 即日起 至 5月25日17:00，根据系统提示进行报名操作",
-    "requirements": [
-      "张江高等研究院学院官网补漏发现的推免相关官方信息",
-      "请复核报名时间",
-      "项目类型和申请要求",
-      "2.鼓励高校思想政治理论课业务骨干教师报考",
-      "要求与原单位签订协议书",
-      "取得所在单位（组织部门或人事部门）就本人政治素养",
-      "学术能力",
-      "工作能力等方面的全面鉴定",
-      "以及作为优秀骨干人才的推荐意见",
-      "（ 3 ） 硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
-      "（ 5 ） 报考 非 全日制定向的 考生 需提交推荐表（模板请在该通知附件中下载",
-      "按要求填写并加盖申请人所在单位人事组织部门公章后扫描上传报考系统）",
-      "（ 7 ） 在学或工作期间的科研成果（含已取得的专利）",
-      "公开发表的学术性论文或专著等复印件（学术性论文需提交期刊封面 +目录+正文+封背的复印件",
-      "专著提交著作的封面",
-      "前言（或序言）及后记的复印件）"
-    ],
-    "materials": [
-      "2.提交材料 具体提交材料内容如下： （ 1 ） 第二代居民身份证（正反面）",
-      "（ 3 ） 硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
-      "（ 6 ） 获奖证书复印件",
-      "（ 8 ） 两封推荐信（系统自动发送推荐信",
-      "不需要下载打印）",
-      "（ 9 ） 外语水平成绩证明"
-    ],
-    "applicationMethod": "四、 申请流程 1.网上报名 登录上海交通大学研究生招生网，点选 &ldquo",
-    "targetStudents": "",
-    "degreeTypes": [
-      "待确认"
-    ],
-    "structuredStatus": "heuristic_page",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "招生简章",
-    "classifiedAt": "2026-12-05"
-  },
-  {
-    "id": "college-93cc4c23843f",
-    "title": "关于调整2022年硕士研究生招生考试初试科目的公告",
-    "school": "中国科学技术大学",
-    "department": "合肥微尺度物质科学国家研究中心",
-    "majors": [
-      "待确认"
-    ],
-    "type": "推免",
-    "year": 2022,
-    "region": "安徽",
-    "deadline": "",
-    "publishedAt": "2022-01-01",
-    "sourceName": "中国科学技术大学合肥微尺度物质科学国家研究中心官方站点",
-    "sourceUrl": "https://www.hfnl.ustc.edu.cn/2021/0915/c26138a673463/page.htm",
-    "sourceHost": "www.hfnl.ustc.edu.cn",
-    "sourceHomepage": "https://www.hfnl.ustc.edu.cn/",
-    "departmentHomepage": "https://yz1.ustc.edu.cn/",
-    "summary": "15 2021-09  各位考生： 按照近日国家关于硕士研究生招生考试科目设置的新要求，我中心对招生专业的考试科目做了修订，请拟报考我单位有关专业的考生按照新的科目备考，招生简章及参考书目见https://yz.u...",
-    "tags": [
-      "985",
-      "官方域名",
-      "学院官网",
-      "补漏",
-      "auto-e8dba074bded"
-    ],
-    "confidence": "auto",
-    "sourceExcerpt": "关于调整2022年硕士研究生招生考试初试科目的公告。15 2021-09  各位考生： 按照近日国家关于硕士研究生招生考试科目设置的新要求，我中心对招生专业的考试科目做了修订，请拟报考我单位有关专业的考生按照新的科目备考，招生简章及参考书目见https://yz.u...。",
-    "applicationStart": "",
-    "applicationEnd": "",
-    "registrationTime": "",
-    "requirements": [
-      "15 2021-09 各位考生： 按照近日国家关于硕士研究生招生考试科目设置的新要求",
-      "我中心对招生专业的考试科目做了修订",
-      "请拟报考我单位有关专业的考生按照新的科目备考",
-      "招生简章及参考书目见https://yz.u..."
-    ],
-    "materials": [],
-    "applicationMethod": "",
-    "targetStudents": "",
-    "degreeTypes": [
-      "硕士"
-    ],
-    "structuredStatus": "heuristic_title",
-    "structuredAt": "2026-12-05",
-    "noticeStage": "推免",
-    "classifiedAt": "2026-12-05"
+    "classifiedAt": "2026-12-06"
   },
   {
     "id": "college-1b798d013a2c",
@@ -21295,6 +20781,100 @@
     "structuredAt": "2026-07-19",
     "noticeStage": "招生简章",
     "classifiedAt": "2026-07-19"
+  },
+  {
+    "id": "college-c9cf0a2f618f",
+    "title": "上海交通大学2027年博士研究生招生专业目录 11.18/2026",
+    "school": "上海交通大学",
+    "department": "张江高等研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2027-01-01",
+    "sourceName": "上海交通大学张江高等研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3832",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://zias.sjtu.edu.cn/",
+    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ad03aed45d06"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交通大学2027年博士研究生招生专业目录 11.18/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-4010db7b7252",
+    "title": "上海交通大学2027年博士研究生招生简章 （校本部） 11.16/2026",
+    "school": "上海交通大学",
+    "department": "张江高等研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2027-01-01",
+    "sourceName": "上海交通大学张江高等研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3826",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://zias.sjtu.edu.cn/",
+    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ad03aed45d06"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交通大学2027年博士研究生招生简章 （校本部） 11.16/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-05"
   },
   {
     "id": "college-49ac0629a62c",
@@ -52079,6 +51659,472 @@
     "sourceHost": "www.yz.sdu.edu.cn",
     "sourceHomepage": "https://www.yz.sdu.edu.cn/",
     "departmentHomepage": "https://www.yz.sdu.edu.cn/"
+  },
+  {
+    "id": "college-51084d62f223",
+    "title": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）",
+    "school": "上海交通大学",
+    "department": "海洋学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学海洋学院官方站点",
+    "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3846.html",
+    "sourceHost": "soo.sjtu.edu.cn",
+    "sourceHomepage": "https://soo.sjtu.edu.cn/",
+    "departmentHomepage": "https://soo.sjtu.edu.cn/",
+    "summary": "海洋学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-85bf429b6613"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）。海洋学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）",
+    "requirements": [
+      "海洋学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "复试/考核",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-f0265db8aa8d",
+    "title": "04 2026.12 上海交通大学2027年研究生招生考试举报电话和邮箱",
+    "school": "上海交通大学",
+    "department": "海洋研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学海洋研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3851",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://yzb.sjtu.edu.cn/",
+    "summary": "海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-a6176ddbcf96"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "04 2026.12 上海交通大学2027年研究生招生考试举报电话和邮箱。海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "海洋研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "04 2026.12 上海交通大学2027年研究生招生考试举报电话和邮箱",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-34a7328b13bf",
+    "title": "04 2026.12 2027年面向香港、澳门、台湾地区研究生招生考试《综合能力（一）考试指南》 《综合能力（二）考试指南》正式公布",
+    "school": "上海交通大学",
+    "department": "海洋研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学海洋研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3850",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://yzb.sjtu.edu.cn/",
+    "summary": "海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-a6176ddbcf96"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "04 2026.12 2027年面向香港、澳门、台湾地区研究生招生考试《综合能力（一）考试指南》 《综合能力（二）考试指南》正式公布。海洋研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "海洋研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-d3a0c781c7f6",
+    "title": "通知公告 ｜ 上海交通大学国际文化创意产业学院",
+    "school": "上海交通大学",
+    "department": "文化创意产业学院",
+    "majors": [
+      "法律"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学文化创意产业学院官方站点",
+    "sourceUrl": "https://icci.sjtu.edu.cn/announcement/view/2280",
+    "sourceHost": "icci.sjtu.edu.cn",
+    "sourceHomepage": "https://icci.sjtu.edu.cn/",
+    "departmentHomepage": "https://icci.sjtu.edu.cn/",
+    "summary": "文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-4c3c7749c1d7"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "通知公告 ｜ 上海交通大学国际文化创意产业学院。文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。通知公告 ｜ 上海交通大学国际文化创意产业学院 加入我们 媒体中心 校友会 教室预约中心 实验室开放共享平台 Canvas 学术事务管理系统 学术事务管理信息系统-学生端 学术事务管理信息系统-教师端 学术事务管理信息系统-管理端 EN 首页 人才培养 全日制项目 数字文创与管理硕士项目 设计硕士项目（原艺术硕士项目） 微专业 AI+数字内容创作微专业（第二期） 合作交流项目 上海交大-法国凯致商学院国际在职MBA项目 国际暑期学校 台湾学子“文创之旅”夏令营 高层管理教育 “新文创”企业家研修班（第十期） 文创赋能 - 商业IP化运营研修班（二十一期） 定制课程 教育咨询/教学支持服务项目 创新人才培训 MPA-ICCI国际影视大师训练营 出海企业营销新星实战训练营 学生风采 学在文创 文创学子 学生活动 游学足迹 教学教务 管理规定 学生事务 团学工作 奖助补贷 办事指南 职业发展 职业发展规划 全球师资 学术导师 全职 校内双聘 兼职 访问 产",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "四、申请方式及注意事项 1.请符合申请条件的同学务必于北京时间12月6日（周日）23:59前将电子版材料（附件1申请表、附件2汇总表、证明材料打包）提交至学生工作办公室邮箱icci-students@sjtu.edu.cn ，邮件主题为“2027届优毕申请+姓名”",
+    "requirements": [
+      "文化创意产业学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求",
+      "3.学习勤奋",
+      "成绩优秀",
+      "德智体美劳全面发展",
+      "硕士生要求平均学分绩点（GPA）原则上在3.3以上(含3.3)",
+      "非学位课程成绩优秀",
+      "所有课程无不及格记录",
+      "5.评选校优秀毕业生",
+      "在校期间原则上应获得过 “三好学生”",
+      "“优秀学生干部”",
+      "“优秀团员”",
+      "“优秀团干部”",
+      "“社会实践先进个人”",
+      "奖学金等各类校级及以上荣誉",
+      "或在某一方面表现突出",
+      "成绩显著或做出突出贡献",
+      "对于符合符合学校及院系人才培养目标及服务国家战略需求（赴西部地区",
+      "国防科技单位及其他重点引导单位就业",
+      "国内外一流大学或研究机构攻读博士学位以及博士生继续从事科研或教职岗位）的毕业生",
+      "优先推荐评选"
+    ],
+    "materials": [
+      "8.凡被评为优秀毕业生的学生",
+      "在毕业前如有下列情况发生者",
+      "其荣誉称号将按照相关规定予以撤销",
+      "相应荣誉证书将被回收： 1)申请材料弄虚作假者",
+      "四、申请方式及注意事项 1.请符合申请条件的同学务必于北京时间12月6日（周日）23:59前将电子版材料（附件1申请表、附件2汇总表、证明材料打包）提交至学生工作办公室邮箱icci-students@sjtu.edu.cn ，邮件主题为“2027届优毕申请+姓名”",
+      "2.附件1申请表纸质版材料（需本人",
+      "导师签字）务必于北京时间12月7日（周一）17:00前交至紫竹教研基地A8-305办公室叶子多老师处",
+      "3.电子/纸质任一种材料逾期将被视为自动放弃申请",
+      "2.评审工作组将按时发布学校官方通知并接受申请",
+      "按要求对所有申请材料进行严格审核"
+    ],
+    "applicationMethod": "四、申请方式及注意事项 1.请符合申请条件的同学务必于北京时间12月6日（周日）23:59前将电子版材料（附件1申请表、附件2汇总表、证明材料打包）提交至学生工作办公室邮箱icci-students@sjtu.edu.cn ，邮件主题为“2027届优毕申请+姓名”",
+    "targetStudents": "二、评选名额 市优秀毕业生各院系推荐比例原则上不超过应届毕业生总人数的5%，校优秀毕业生各院系推荐比例原则上不超过应届毕业生（含港澳台、不含来华留学生）总人数的15%",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-25a296b8b534",
+    "title": "医学院博士生招生简章",
+    "school": "上海交通大学",
+    "department": "张江高等研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学张江高等研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/zsjz/bsszs?c=209",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://zias.sjtu.edu.cn/",
+    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ad03aed45d06"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "医学院博士生招生简章。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-afba26c7a7bf",
+    "title": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位研究生招生报名通知（第二批） 06.26/2026",
+    "school": "上海交通大学",
+    "department": "张江高等研究院",
+    "majors": [
+      "人工智能",
+      "电子信息",
+      "教育学"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "2026-07-06",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学张江高等研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3713",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://zias.sjtu.edu.cn/",
+    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ad03aed45d06"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位研究生招生报名通知（第二批） 06.26/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。上海交通大学2026年高校思想政治工作骨干在职攻读博士学位研究生招生报名通知（第二批） - 上海交通大学研究生招生网 --> 联系我们 选择身份 博士 硕士 港澳台 夏令营 预推免 管理人员 信息系统登录 考生登录 管理人员登录 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 热门搜索 --> 招生办公室 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数",
+    "applicationStart": "",
+    "applicationEnd": "2026-07-06",
+    "registrationTime": "报名截止时间：2026年 7月6日10：00前",
+    "requirements": [
+      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求",
+      "2.身体和心理健康状况符合国家和学校的要求",
+      "4.英语水平为全国大学英语六级成绩&ge",
+      "6.0分（不含IELTS Online）或在英语为母语的国家参加全英文授课学位项目并获得学位或曾就读英语专业并获学位",
+      "5.学术研究兴趣浓厚",
+      "具有较强的科研能力",
+      "撰写过重要的调研报告或公开发表的论文"
+    ],
+    "materials": [
+      "考生应将所有报考材料于报名截止时间 （ 7月6日10:00） 前寄送至学院（以收到材料时间为准",
+      "逾期不再受理）",
+      "材料内容如下： （ 1）《2026年高校思想政治工作骨干在职攻读博士学位报考资格审查表》（下载： https://yzb.sjtu.edu.cn/post/3671 ）",
+      "（ 4）硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
+      "（ 5）第二代居民身份证复印件",
+      "须将身份证正反面复印在一页A4纸上",
+      "（ 6）获奖证书复印件"
+    ],
+    "applicationMethod": "四、报考程序 1.网上报名 登录上海交通大学研究生招生网，点选 &ldquo",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-48b9fad7ebe7",
+    "title": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位招生简章 05.11/2026",
+    "school": "上海交通大学",
+    "department": "张江高等研究院",
+    "majors": [
+      "人工智能",
+      "电子信息",
+      "马克思主义理论",
+      "教育学",
+      "心理学",
+      "公共管理"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学张江高等研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3671",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://zias.sjtu.edu.cn/",
+    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ad03aed45d06"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交通大学2026年高校思想政治工作骨干在职攻读博士学位招生简章 05.11/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。上海交通大学2026年高校思想政治工作骨干在职攻读博士学位招生简章 - 上海交通大学研究生招生网 --> 联系我们 选择身份 博士 硕士 港澳台 夏令营 预推免 管理人员 信息系统登录 考生登录 管理人员登录 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 热门搜索 --> 招生办公室 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求",
+      "2. 身体和心理健康状况符合国家和学校的要求",
+      "4. 英语水平为全国大学英语六级成绩&ge",
+      "6.0分（不含IELTS Online）或在英语为母语的国家参加全英文授课学位项目并获得学位或曾就读英语专业并获学位",
+      "5. 学术研究兴趣浓厚",
+      "具有较强的科研能力",
+      "撰写过重要的调研报告或公开发表的论文"
+    ],
+    "materials": [
+      "2. 提交材料 凡符合报考条件的考生均须按我校的相关规定和要求办理报名手续",
+      "考生应将所有报考材料于报名截止时间前寄送至学院（以收到材料时间为准",
+      "逾期不再受理）",
+      "提交材料内容如下： （ 1）《2026年高校思想政治工作骨干在职攻读博士学位报考资格审查表》（文章下方附件下载）",
+      "（ 4）硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
+      "（ 5）第二代居民身份证复印件",
+      "须将身份证正反面复印在一页A4纸上"
+    ],
+    "applicationMethod": "四、 报考程序 1. 网上报名 登录上海交通大学研究生招生网，点选 &ldquo",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-05"
+  },
+  {
+    "id": "college-6893512a2d95",
+    "title": "上海交通大学2026年“思政课博士培养计划”招生简章 05.11/2026",
+    "school": "上海交通大学",
+    "department": "张江高等研究院",
+    "majors": [
+      "哲学",
+      "法学",
+      "法律",
+      "政治学",
+      "社会学",
+      "马克思主义理论"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学张江高等研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3672",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://zias.sjtu.edu.cn/",
+    "summary": "张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ad03aed45d06"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交通大学2026年“思政课博士培养计划”招生简章 05.11/2026。张江高等研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。上海交通大学2026年“思政课博士培养计划”招生简章 - 上海交通大学研究生招生网 --> 联系我们 选择身份 博士 硕士 港澳台 夏令营 预推免 管理人员 信息系统登录 考生登录 管理人员登录 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 热门搜索 --> 招生办公室 首页 招考信息 博士招生 硕士招生 港澳台招生 考点信息 院系动态 招生简章 博士生招生 硕士生招生 港澳台招生 网上报名 硕士报名 博士报名 港澳台报名 监考报名与培训 夏令营报名 预推免报名 信息公示 招生办法 复试信息 录取信息 历史数据 夏令营公示 预推免公示 招考政策 院校政策 国家政策 选择身份 ",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "报名时间： 即日起 至 5月25日17:00，根据系统提示进行报名操作",
+    "requirements": [
+      "张江高等研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求",
+      "2.鼓励高校思想政治理论课业务骨干教师报考",
+      "要求与原单位签订协议书",
+      "取得所在单位（组织部门或人事部门）就本人政治素养",
+      "学术能力",
+      "工作能力等方面的全面鉴定",
+      "以及作为优秀骨干人才的推荐意见",
+      "（ 3 ） 硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
+      "（ 5 ） 报考 非 全日制定向的 考生 需提交推荐表（模板请在该通知附件中下载",
+      "按要求填写并加盖申请人所在单位人事组织部门公章后扫描上传报考系统）",
+      "（ 7 ） 在学或工作期间的科研成果（含已取得的专利）",
+      "公开发表的学术性论文或专著等复印件（学术性论文需提交期刊封面 +目录+正文+封背的复印件",
+      "专著提交著作的封面",
+      "前言（或序言）及后记的复印件）"
+    ],
+    "materials": [
+      "2.提交材料 具体提交材料内容如下： （ 1 ） 第二代居民身份证（正反面）",
+      "（ 3 ） 硕士生课程成绩单原件（复印件加盖研究生管理部门成绩公章或考生档案所在管理部门公章）",
+      "（ 6 ） 获奖证书复印件",
+      "（ 8 ） 两封推荐信（系统自动发送推荐信",
+      "不需要下载打印）",
+      "（ 9 ） 外语水平成绩证明"
+    ],
+    "applicationMethod": "四、 申请流程 1.网上报名 登录上海交通大学研究生招生网，点选 &ldquo",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-05"
   },
   {
     "id": "college-bd77cde55ece",
@@ -144130,6 +144176,54 @@
     "sourceHost": "jwc.ouc.edu.cn",
     "sourceHomepage": "http://jwc.ouc.edu.cn/",
     "departmentHomepage": "http://jwc.ouc.edu.cn/"
+  },
+  {
+    "id": "college-93cc4c23843f",
+    "title": "关于调整2022年硕士研究生招生考试初试科目的公告",
+    "school": "中国科学技术大学",
+    "department": "合肥微尺度物质科学国家研究中心",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2022,
+    "region": "安徽",
+    "deadline": "",
+    "publishedAt": "2022-01-01",
+    "sourceName": "中国科学技术大学合肥微尺度物质科学国家研究中心官方站点",
+    "sourceUrl": "https://www.hfnl.ustc.edu.cn/2021/0915/c26138a673463/page.htm",
+    "sourceHost": "www.hfnl.ustc.edu.cn",
+    "sourceHomepage": "https://www.hfnl.ustc.edu.cn/",
+    "departmentHomepage": "https://yz1.ustc.edu.cn/",
+    "summary": "15 2021-09  各位考生： 按照近日国家关于硕士研究生招生考试科目设置的新要求，我中心对招生专业的考试科目做了修订，请拟报考我单位有关专业的考生按照新的科目备考，招生简章及参考书目见https://yz.u...",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e8dba074bded"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "关于调整2022年硕士研究生招生考试初试科目的公告。15 2021-09  各位考生： 按照近日国家关于硕士研究生招生考试科目设置的新要求，我中心对招生专业的考试科目做了修订，请拟报考我单位有关专业的考生按照新的科目备考，招生简章及参考书目见https://yz.u...。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "15 2021-09 各位考生： 按照近日国家关于硕士研究生招生考试科目设置的新要求",
+      "我中心对招生专业的考试科目做了修订",
+      "请拟报考我单位有关专业的考生按照新的科目备考",
+      "招生简章及参考书目见https://yz.u..."
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-05",
+    "noticeStage": "推免",
+    "classifiedAt": "2026-12-05"
   },
   {
     "id": "college-84ccdf6ec910",
