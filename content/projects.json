@@ -90340,6 +90340,81 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-39a2fdda23ae",
+    "school": "清华大学",
+    "department": "染织服装艺术设计系",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "清华大学 · 染织服装艺术设计系",
+    "tracks": [
+      "艺术设计"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "硕士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-f80f123c8fab",
+            "title": "硕士招生 2026.12.07 2027 年美术学院硕士研究生招生考试（初试）第四科考试用具说明",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://www.ad.tsinghua.edu.cn/info/1569/32984.htm",
+            "sourceHost": "www.ad.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.ad.tsinghua.edu.cn/",
+            "departmentHomepage": "https://yz.tsinghua.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 1,
+    "llmStructuredCount": 0,
+    "years": [
+      2026
+    ],
+    "stages": [
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "硕士"
+    ],
+    "majors": [
+      "人工智能"
+    ],
+    "sourceHosts": [
+      "www.ad.tsinghua.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://www.ad.tsinghua.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://yz.tsinghua.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-e356bc9b52b2",
     "school": "清华大学",
     "department": "数学科学系",

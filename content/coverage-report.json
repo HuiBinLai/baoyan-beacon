@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T08:08:26.781Z",
+  "generatedAt": "2026-12-07T07:29:01.918Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2603,
+    "notices": 2604,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
     "collegeSources": 332,
-    "missingCollegeSources": 89,
+    "missingCollegeSources": 88,
     "llmStructured": 1528,
     "unstructured": 0
   },
@@ -38,10 +38,10 @@
     {
       "school": "清华大学",
       "region": "北京",
-      "total": 263,
+      "total": 264,
       "currentYear": 0,
       "recentFiveYears": 0,
-      "departments": 54,
+      "departments": 55,
       "llmStructured": 109,
       "latestDate": "2027-01-01",
       "status": "stale"
@@ -1391,7 +1391,7 @@
       "id": "auto-b89fb33adbdd",
       "school": "清华大学",
       "department": "雕塑系",
-      "total": 25,
+      "total": 26,
       "years": [
         2026,
         2025,
@@ -1882,10 +1882,12 @@
       "id": "auto-9ef33db479b5",
       "school": "清华大学",
       "department": "染织服装艺术设计系",
-      "total": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "total": 1,
+      "years": [
+        2026
+      ],
+      "latestDate": "2026-01-01",
+      "status": "covered"
     },
     {
       "id": "auto-1ac063963b25",
@@ -4495,7 +4497,6 @@
     "清华大学机械工程学院 已登记源但暂无候选，需要检查公告页。",
     "清华大学建设管理系 已登记源但暂无候选，需要检查公告页。",
     "清华大学精密仪器系 已登记源但暂无候选，需要检查公告页。",
-    "清华大学染织服装艺术设计系 已登记源但暂无候选，需要检查公告页。",
     "清华大学视觉传达设计系 已登记源但暂无候选，需要检查公告页。",
     "清华大学水利水电工程系 已登记源但暂无候选，需要检查公告页。",
     "清华大学碳中和研究院 已登记源但暂无候选，需要检查公告页。",

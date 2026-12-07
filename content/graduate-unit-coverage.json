@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:08:27.972Z",
+  "generatedAt": "2026-12-07T07:29:03.545Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -10,9 +10,9 @@
   ],
   "totals": {
     "units": 1270,
-    "covered": 795,
+    "covered": 796,
     "stale": 11,
-    "missing": 464,
+    "missing": 463,
     "currentSeasonCovered": 152
   },
   "units": [
@@ -9098,8 +9098,8 @@
       "department": "美术学院",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "http://www.ad.tsinghua.edu.cn/",
-      "total": 23,
-      "recentFiveYears": 17,
+      "total": 24,
+      "recentFiveYears": 18,
       "currentSeason": 0,
       "years": [
         2026,
@@ -9186,12 +9186,14 @@
       "department": "染织服装艺术设计系",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "https://www.tsinghua.edu.cn/yxsz.htm?s=103",
-      "total": 0,
-      "recentFiveYears": 0,
+      "total": 1,
+      "recentFiveYears": 1,
       "currentSeason": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "years": [
+        2026
+      ],
+      "latestDate": "2026-01-01",
+      "status": "covered"
     },
     {
       "id": "6e523fba3b",
@@ -19463,7 +19465,6 @@
     "清华大学工业设计系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "清华大学环境艺术设计系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "清华大学视觉传达设计系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
-    "清华大学染织服装艺术设计系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "清华大学信息艺术设计系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "清华大学工艺美术系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "清华大学绘画系 最近五年暂无招生项目候选，需要补官网/公众号来源。",

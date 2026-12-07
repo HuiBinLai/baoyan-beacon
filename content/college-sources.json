@@ -10071,7 +10071,8 @@
     "sourceHost": "www.sjtu.edu.cn",
     "baseUrl": "https://www.sjtu.edu.cn/yxsz/",
     "listUrls": [
-      "https://www.sjtu.edu.cn/yxsz/"
+      "https://www.sjtu.edu.cn/yxsz/",
+      "https://ga.sjtu.edu.cn/"
     ],
     "includeKeywords": [
       "推免",
