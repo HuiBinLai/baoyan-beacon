@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T07:29:01.918Z",
+  "generatedAt": "2026-12-08T12:25:45.908Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2604,
+    "notices": 2610,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
     "collegeSources": 332,
-    "missingCollegeSources": 88,
+    "missingCollegeSources": 87,
     "llmStructured": 1528,
     "unstructured": 0
   },
@@ -16,10 +16,10 @@
     {
       "school": "中国人民大学",
       "region": "北京",
-      "total": 161,
+      "total": 163,
       "currentYear": 0,
       "recentFiveYears": 0,
-      "departments": 35,
+      "departments": 36,
       "llmStructured": 120,
       "latestDate": "2027-01-01",
       "status": "stale"
@@ -27,7 +27,7 @@
     {
       "school": "北京大学",
       "region": "北京",
-      "total": 528,
+      "total": 531,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 65,
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 257,
+      "total": 258,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -850,7 +850,7 @@
       "id": "auto-809c9df6fb79",
       "school": "北京大学",
       "department": "前沿交叉学科研究院",
-      "total": 11,
+      "total": 12,
       "years": [
         2027,
         2026,
@@ -929,7 +929,7 @@
       "id": "auto-6f38e9dc8bb7",
       "school": "北京大学",
       "department": "软件工程国家工程研究中心",
-      "total": 13,
+      "total": 15,
       "years": [
         2027,
         2026,
@@ -3500,9 +3500,10 @@
       "id": "auto-7e46ccd4068e",
       "school": "中国科学技术大学",
       "department": "环境科学与光电技术学院科教融合学院",
-      "total": 4,
+      "total": 5,
       "years": [
-        2027
+        2027,
+        2026
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
@@ -4311,10 +4312,13 @@
       "id": "auto-fda347d6e715",
       "school": "中国人民大学",
       "department": "深圳研究院",
-      "total": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "total": 2,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
     },
     {
       "id": "auto-fae0a0637375",
@@ -4568,7 +4572,6 @@
     "中国人民大学国际金融学院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学国际学院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学区域国别学院 已登记源但暂无候选，需要检查公告页。",
-    "中国人民大学深圳研究院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学院系码院系 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学中共党史党建学院 已登记源但暂无候选，需要检查公告页。"
   ]

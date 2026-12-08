@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:29:03.545Z",
+  "generatedAt": "2026-12-08T12:25:47.565Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -10,10 +10,10 @@
   ],
   "totals": {
     "units": 1270,
-    "covered": 796,
-    "stale": 11,
-    "missing": 463,
-    "currentSeasonCovered": 152
+    "covered": 798,
+    "stale": 10,
+    "missing": 462,
+    "currentSeasonCovered": 153
   },
   "units": [
     {
@@ -340,9 +340,9 @@
       "department": "软件工程国家工程研究中心",
       "sourceName": "北京大学官方院系页面自动发现",
       "sourceUrl": "https://se.pku.edu.cn/",
-      "total": 13,
-      "recentFiveYears": 12,
-      "currentSeason": 1,
+      "total": 15,
+      "recentFiveYears": 13,
+      "currentSeason": 2,
       "years": [
         2027,
         2026,
@@ -940,9 +940,9 @@
       "department": "前沿交叉学科研究院",
       "sourceName": "北京大学官方院系页面自动发现",
       "sourceUrl": "http://www.aais.pku.edu.cn/",
-      "total": 22,
+      "total": 23,
       "recentFiveYears": 15,
-      "currentSeason": 7,
+      "currentSeason": 8,
       "years": [
         2027,
         2026,
@@ -1334,9 +1334,9 @@
       "department": "计算机学院",
       "sourceName": "当前通知库自动归并",
       "sourceUrl": "https://cs.pku.edu.cn/info/1022/3813.htm",
-      "total": 46,
-      "recentFiveYears": 30,
-      "currentSeason": 16,
+      "total": 48,
+      "recentFiveYears": 31,
+      "currentSeason": 17,
       "years": [
         2027,
         2026,
@@ -16653,14 +16653,15 @@
       "department": "环境科学与光电技术学院科教融合学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://env.ustc.edu.cn/",
-      "total": 4,
-      "recentFiveYears": 0,
+      "total": 5,
+      "recentFiveYears": 1,
       "currentSeason": 4,
       "years": [
-        2027
+        2027,
+        2026
       ],
       "latestDate": "2027-01-01",
-      "status": "stale"
+      "status": "covered"
     },
     {
       "id": "0d2dd6269d",
@@ -17140,8 +17141,8 @@
       "department": "中国科学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://www.ustc.edu.cn/yxjs.htm",
-      "total": 10,
-      "recentFiveYears": 3,
+      "total": 11,
+      "recentFiveYears": 4,
       "currentSeason": 7,
       "years": [
         2027,
@@ -17183,8 +17184,8 @@
       "department": "环境科学与光电技术学院",
       "sourceName": "当前通知库自动归并",
       "sourceUrl": "http://env.ustc.edu.cn/2025/0826/c9571a697495/page.htm",
-      "total": 9,
-      "recentFiveYears": 1,
+      "total": 10,
+      "recentFiveYears": 2,
       "currentSeason": 8,
       "years": [
         2027,
@@ -18019,12 +18020,15 @@
       "department": "深圳研究院",
       "sourceName": "人大研招网学院联系电话",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-      "total": 0,
-      "recentFiveYears": 0,
-      "currentSeason": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "total": 2,
+      "recentFiveYears": 1,
+      "currentSeason": 1,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
     },
     {
       "id": "ruc-international-college",
@@ -19671,7 +19675,6 @@
     "中国科学技术大学等离子体物理与聚变工程系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国科学技术大学环境学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国科学技术大学核科学与工程系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
-    "中国科学技术大学环境科学与光电技术学院科教融合学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国科学技术大学材料科学与工程学院科教融合学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国科学技术大学公共教学部 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国科学技术大学天文与空间科学学院科教融合学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
@@ -19689,7 +19692,6 @@
     "中国科学技术大学国家高性能计算中心 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国人民大学中共党史党建学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国人民大学国际金融学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
-    "中国人民大学深圳研究院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国人民大学国际学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国人民大学区域国别学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中国人民大学方式联系 最近五年暂无招生项目候选，需要补官网/公众号来源。",

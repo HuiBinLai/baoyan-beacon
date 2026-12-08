@@ -4719,6 +4719,116 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-59562ddd0d94",
+    "school": "中国人民大学",
+    "department": "深圳研究院",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "中国人民大学 · 深圳研究院",
+    "tracks": [
+      "法学"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "博士"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-6294698d1591",
+            "title": "2027年非全日制专业学位博士研究生招生启动",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://sz.ruc.edu.cn/sylbt/8008156973f54ba29a0453c9dd8d63a2.htm",
+            "sourceHost": "sz.ruc.edu.cn",
+            "sourceHomepage": "http://sz.ruc.edu.cn/",
+            "departmentHomepage": "http://sz.ruc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "博士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-65be3595ab40",
+            "title": "2026-12-03 2027年非全日制专业学位博士研究生招生启动",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://sz.ruc.edu.cn/xwzx/1d1a35b9e22444d6bed184160b7d1362.htm",
+            "sourceHost": "sz.ruc.edu.cn",
+            "sourceHomepage": "http://sz.ruc.edu.cn/",
+            "departmentHomepage": "http://sz.ruc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 1,
+    "latestPastYear": 2026,
+    "noticeCount": 2,
+    "llmStructuredCount": 0,
+    "years": [
+      2027,
+      2026
+    ],
+    "stages": [
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "博士"
+    ],
+    "majors": [
+      "法学",
+      "法律",
+      "社会学"
+    ],
+    "sourceHosts": [
+      "sz.ruc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "http://sz.ruc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://sz.ruc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-c8f1b1263613",
     "school": "中国人民大学",
     "department": "统计学院",
@@ -24597,6 +24707,319 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-1067dd497d57",
+    "school": "北京大学",
+    "department": "前沿交叉学科研究院",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "北京大学 · 前沿交叉学科研究院",
+    "tracks": [
+      "计算机/AI",
+      "理工基础",
+      "医学药学"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 5,
+        "stages": [
+          "招生简章",
+          "复试/考核",
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "博士",
+          "直博"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "2026-09-08",
+        "notices": [
+          {
+            "id": "college-827986d580e0",
+            "title": "生命科学联合中心（北大方面）与PTN项目（北大方面）2027级博士研究生第二批联合招生简章",
+            "stage": "招生简章",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/21551.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-a6979733ca2e",
+            "title": "北京大学前沿交叉学科研究院2027年“申请-考核制”博士研究生招生说明",
+            "stage": "复试/考核",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20761.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-562770b32c15",
+            "title": "北京大学前沿交叉学科研究院2027年医学+X项目“申请-考核制”博士研究生招生说明",
+            "stage": "复试/考核",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20771.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-7b1679681573",
+            "title": "北京大学前沿交叉学科研究院与北京脑科学与类脑研究所联合培养项目关于接收2027年推荐免试（直博）研究生的说明",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2026-09-08",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20051.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-7610f172b024",
+            "title": "北京大学区域与国别研究院关于接收2027年推荐免试（直博）研究生的说明",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2026-09-08",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20041.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 6,
+        "stages": [
+          "复试/考核",
+          "夏令营/研学营"
+        ],
+        "degreeTypes": [
+          "博士",
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2026-06-01",
+        "lastApplicationEnd": "2026-06-14",
+        "notices": [
+          {
+            "id": "college-67684f80765f",
+            "title": "北京大学区域与国别研究院2026年“申请-考核制”博士研究生招生复试面试名单",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/18881.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-23b68d52c2f5",
+            "title": "北京大学前沿交叉学科研究院（含定量生物学中心、PTN项目、CLS项目）与北京大学生命科学学院（含BIOPIC项目）关于联合举办2026年“大生命科学交叉”夏令营的通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-06-01",
+            "applicationEnd": "2026-06-14",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1058/19661.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-567df90aafa5",
+            "title": "北京大学前沿交叉学科研究院关于举办2026年交叉学科优秀大学生夏令营的通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-06-01",
+            "applicationEnd": "2026-06-14",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1058/19671.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-50c7f8becb72",
+            "title": "附件二：夏令营个人陈述.doc",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/virtual_attach_file.vsb?afc=7MlrVRolW2MlVVM24GsU4nVL7Q7MRLdbLRC8LRTkLRM2L770gihFp2hmCIa0UYyYokysUShfMRGDUzCZLm6fMmL4U4UYLmMkUNU8Uzv8LR6Foz62UNn7M7nFnRGaLkbNpDLeo878LRQfMm9YM87DL4MRMR-YL8WknRnfM4UaMiybM8Qkn7U8nVh7LRGagtn0C4Oev5T/CsAKgDTJQty0LzGioky4M4GsgtA8pU-cc&oid=2135844624&tid=1058&nid=3707&e=.doc",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-de1c418f2b82",
+            "title": "附件三：夏令营专家推荐信.doc",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/virtual_attach_file.vsb?afc=7MRlV8ozQVLm9bn2z7YMRNaUNCaoR-dbnzrRLmNPnl-8oR70gihFp2hmCIa0oky8LSy8oSysL4NiU8C4UmTknN7DL4CYo7UZUmMkLl-4LR6FL4MRozV2M8WFLzffLRGJQ2hmo4OsL4NiU8C4UmTknN7DL4CYo7UZUmMkLl-4LR6FL4MRozV2M8WFLzffLRGJQ2hmo4xP_IXm_2O0qIbtpYyPLRlZg4LsLRvJqd-nx&oid=2135844624&tid=1058&nid=3707&e=.doc",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          },
+          {
+            "id": "college-5faf081acb09",
+            "title": "附件一：夏令营申请表.doc",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/virtual_attach_file.vsb?afc=7oRNVDM8V2Lmn7M2mGPnlUYnmTRL77dPUzvsUNVfnmLbLzl0gihFp2hmCIa0okyZn1yiU1h2nmlDLRN4Mm6VLN-8UmlDMRvbLmMfnRQVM7WFLm9iMm7bM4nFLzGZLRGJQ2hmo4x2nmlDLRN4Mm6VLN-8UmlDMRvbLmMfnRQVM7WFLm9iMm7bM4nFLzGZLRGJQ2hmo4xP_IXm_2O0qIbtpYyPLRlZg4LsLRvJqd-nx&oid=2135844624&tid=1058&nid=3707&e=.doc",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "http://www.aais.pku.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "stages": [
+          "夏令营/研学营"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2025-01-01",
+        "lastPublishedAt": "2025-01-01",
+        "firstApplicationStart": "2025-04-09",
+        "lastApplicationEnd": "2025-06-12",
+        "notices": [
+          {
+            "id": "college-1ff5c8b2870b",
+            "title": "北京大学前沿交叉学科研究院2025年全国交叉学科优秀大学生夏令营",
+            "stage": "夏令营/研学营",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2025-04-09",
+            "applicationEnd": "2025-06-12",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.aais.pku.edu.cn/info/1058/3707.htm",
+            "sourceHost": "www.aais.pku.edu.cn",
+            "sourceHomepage": "http://www.aais.pku.edu.cn/",
+            "departmentHomepage": "https://carbon.pku.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 5,
+    "latestPastYear": 2026,
+    "noticeCount": 12,
+    "llmStructuredCount": 1,
+    "years": [
+      2027,
+      2026,
+      2025
+    ],
+    "stages": [
+      "招生简章",
+      "复试/考核",
+      "推免报名",
+      "夏令营/研学营"
+    ],
+    "degreeTypes": [
+      "博士",
+      "直博",
+      "待确认"
+    ],
+    "majors": [
+      "人工智能",
+      "计算机科学与技术",
+      "电子信息",
+      "心理学",
+      "生物学",
+      "生物医学工程",
+      "基础医学",
+      "数学",
+      "物理学",
+      "化学",
+      "定量生物学",
+      "生命科学",
+      "纳米科学与技术",
+      "生物医学",
+      "大数据科学",
+      "国际机器学习"
+    ],
+    "sourceHosts": [
+      "www.aais.pku.edu.cn"
+    ],
+    "sourceHomepages": [
+      "http://www.aais.pku.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://www.aais.pku.edu.cn/",
+      "https://carbon.pku.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-ca3f43b6159f",
     "school": "北京大学",
     "department": "人工智能研究院",
@@ -27338,301 +27761,6 @@
     ],
     "departmentHomepages": [
       "https://mech.pku.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-1067dd497d57",
-    "school": "北京大学",
-    "department": "前沿交叉学科研究院",
-    "region": "北京",
-    "levels": [
-      "985"
-    ],
-    "title": "北京大学 · 前沿交叉学科研究院",
-    "tracks": [
-      "计算机/AI",
-      "理工基础",
-      "医学药学"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2027,
-        "count": 4,
-        "stages": [
-          "复试/考核",
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "博士",
-          "直博"
-        ],
-        "firstPublishedAt": "2027-01-01",
-        "lastPublishedAt": "2027-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "2026-09-08",
-        "notices": [
-          {
-            "id": "college-a6979733ca2e",
-            "title": "北京大学前沿交叉学科研究院2027年“申请-考核制”博士研究生招生说明",
-            "stage": "复试/考核",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20761.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-562770b32c15",
-            "title": "北京大学前沿交叉学科研究院2027年医学+X项目“申请-考核制”博士研究生招生说明",
-            "stage": "复试/考核",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20771.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-7b1679681573",
-            "title": "北京大学前沿交叉学科研究院与北京脑科学与类脑研究所联合培养项目关于接收2027年推荐免试（直博）研究生的说明",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2026-09-08",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20051.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-7610f172b024",
-            "title": "北京大学区域与国别研究院关于接收2027年推荐免试（直博）研究生的说明",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2026-09-08",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/20041.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2026,
-        "count": 6,
-        "stages": [
-          "复试/考核",
-          "夏令营/研学营"
-        ],
-        "degreeTypes": [
-          "博士",
-          "待确认"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "2026-06-01",
-        "lastApplicationEnd": "2026-06-14",
-        "notices": [
-          {
-            "id": "college-67684f80765f",
-            "title": "北京大学区域与国别研究院2026年“申请-考核制”博士研究生招生复试面试名单",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1350/18881.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-23b68d52c2f5",
-            "title": "北京大学前沿交叉学科研究院（含定量生物学中心、PTN项目、CLS项目）与北京大学生命科学学院（含BIOPIC项目）关于联合举办2026年“大生命科学交叉”夏令营的通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-06-01",
-            "applicationEnd": "2026-06-14",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1058/19661.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-567df90aafa5",
-            "title": "北京大学前沿交叉学科研究院关于举办2026年交叉学科优秀大学生夏令营的通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-06-01",
-            "applicationEnd": "2026-06-14",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1058/19671.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-50c7f8becb72",
-            "title": "附件二：夏令营个人陈述.doc",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/virtual_attach_file.vsb?afc=7MlrVRolW2MlVVM24GsU4nVL7Q7MRLdbLRC8LRTkLRM2L770gihFp2hmCIa0UYyYokysUShfMRGDUzCZLm6fMmL4U4UYLmMkUNU8Uzv8LR6Foz62UNn7M7nFnRGaLkbNpDLeo878LRQfMm9YM87DL4MRMR-YL8WknRnfM4UaMiybM8Qkn7U8nVh7LRGagtn0C4Oev5T/CsAKgDTJQty0LzGioky4M4GsgtA8pU-cc&oid=2135844624&tid=1058&nid=3707&e=.doc",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-de1c418f2b82",
-            "title": "附件三：夏令营专家推荐信.doc",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/virtual_attach_file.vsb?afc=7MRlV8ozQVLm9bn2z7YMRNaUNCaoR-dbnzrRLmNPnl-8oR70gihFp2hmCIa0oky8LSy8oSysL4NiU8C4UmTknN7DL4CYo7UZUmMkLl-4LR6FL4MRozV2M8WFLzffLRGJQ2hmo4OsL4NiU8C4UmTknN7DL4CYo7UZUmMkLl-4LR6FL4MRozV2M8WFLzffLRGJQ2hmo4xP_IXm_2O0qIbtpYyPLRlZg4LsLRvJqd-nx&oid=2135844624&tid=1058&nid=3707&e=.doc",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          },
-          {
-            "id": "college-5faf081acb09",
-            "title": "附件一：夏令营申请表.doc",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/virtual_attach_file.vsb?afc=7oRNVDM8V2Lmn7M2mGPnlUYnmTRL77dPUzvsUNVfnmLbLzl0gihFp2hmCIa0okyZn1yiU1h2nmlDLRN4Mm6VLN-8UmlDMRvbLmMfnRQVM7WFLm9iMm7bM4nFLzGZLRGJQ2hmo4x2nmlDLRN4Mm6VLN-8UmlDMRvbLmMfnRQVM7WFLm9iMm7bM4nFLzGZLRGJQ2hmo4xP_IXm_2O0qIbtpYyPLRlZg4LsLRvJqd-nx&oid=2135844624&tid=1058&nid=3707&e=.doc",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "http://www.aais.pku.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "stages": [
-          "夏令营/研学营"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2025-01-01",
-        "lastPublishedAt": "2025-01-01",
-        "firstApplicationStart": "2025-04-09",
-        "lastApplicationEnd": "2025-06-12",
-        "notices": [
-          {
-            "id": "college-1ff5c8b2870b",
-            "title": "北京大学前沿交叉学科研究院2025年全国交叉学科优秀大学生夏令营",
-            "stage": "夏令营/研学营",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2025-04-09",
-            "applicationEnd": "2025-06-12",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.aais.pku.edu.cn/info/1058/3707.htm",
-            "sourceHost": "www.aais.pku.edu.cn",
-            "sourceHomepage": "http://www.aais.pku.edu.cn/",
-            "departmentHomepage": "https://carbon.pku.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "已发现",
-    "currentSeasonCount": 4,
-    "latestPastYear": 2026,
-    "noticeCount": 11,
-    "llmStructuredCount": 1,
-    "years": [
-      2027,
-      2026,
-      2025
-    ],
-    "stages": [
-      "复试/考核",
-      "推免报名",
-      "夏令营/研学营"
-    ],
-    "degreeTypes": [
-      "博士",
-      "直博",
-      "待确认"
-    ],
-    "majors": [
-      "人工智能",
-      "计算机科学与技术",
-      "电子信息",
-      "心理学",
-      "生物学",
-      "生物医学工程",
-      "基础医学",
-      "数学",
-      "物理学",
-      "化学",
-      "定量生物学",
-      "生命科学",
-      "纳米科学与技术",
-      "生物医学",
-      "大数据科学",
-      "国际机器学习"
-    ],
-    "sourceHosts": [
-      "www.aais.pku.edu.cn"
-    ],
-    "sourceHomepages": [
-      "http://www.aais.pku.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "http://www.aais.pku.edu.cn/",
-      "https://carbon.pku.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -33467,6 +33595,235 @@
     ],
     "departmentHomepages": [
       "https://fem.pku.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
+    "id": "project-6628650d15d7",
+    "school": "北京大学",
+    "department": "软件工程国家工程研究中心",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "北京大学 · 软件工程国家工程研究中心",
+    "tracks": [
+      "计算机/AI"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 1,
+        "stages": [
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "博士"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-45ff0d083d7d",
+            "title": "北京大学计算机学院2027年“申请-考核制”博士研究生招生复试工作安排",
+            "stage": "复试/考核",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1051/6960.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 8,
+        "stages": [
+          "推免",
+          "复试/考核",
+          "夏令营/研学营"
+        ],
+        "degreeTypes": [
+          "博士",
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2026-06-01",
+        "lastApplicationEnd": "2026-06-15",
+        "notices": [
+          {
+            "id": "college-77cd66066874",
+            "title": "—— 2026.12.07 ——",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1022/6970.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          },
+          {
+            "id": "college-50f9372fea5a",
+            "title": "—— 2026.05.29 ——",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-06-01",
+            "applicationEnd": "2026-06-15",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1022/5820.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          },
+          {
+            "id": "college-66dc8d0fe8e0",
+            "title": "—— 2026.06.24 ——",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1022/5880.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          },
+          {
+            "id": "college-a6fac21a63b1",
+            "title": "—— 2026.10.26 ——",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1022/6710.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          },
+          {
+            "id": "college-969cd98827ab",
+            "title": "北京大学计算机学院2026年“申请-考核制”博士研究生招生复试工作安排",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1051/4290.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://cs.pku.edu.cn/"
+          },
+          {
+            "id": "college-38a86ea4ba8b",
+            "title": "北京大学计算机学院成功举办2026年校友子女夏令营",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1263/6150.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          },
+          {
+            "id": "college-530e1f13e05d",
+            "title": "北京大学计算机学院关于举办2026年优秀大学生夏令营的通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1051/5810.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          },
+          {
+            "id": "college-aeea7e63a8f9",
+            "title": "计算机学院2026年优秀大学生夏令营入营通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://cs.pku.edu.cn/info/1051/5870.htm",
+            "sourceHost": "cs.pku.edu.cn",
+            "sourceHomepage": "https://cs.pku.edu.cn/",
+            "departmentHomepage": "https://se.pku.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 1,
+    "latestPastYear": 2026,
+    "noticeCount": 9,
+    "llmStructuredCount": 1,
+    "years": [
+      2027,
+      2026
+    ],
+    "stages": [
+      "复试/考核",
+      "推免",
+      "夏令营/研学营"
+    ],
+    "degreeTypes": [
+      "博士",
+      "待确认"
+    ],
+    "majors": [
+      "计算机科学与技术",
+      "数学",
+      "人工智能"
+    ],
+    "sourceHosts": [
+      "cs.pku.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://cs.pku.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://se.pku.edu.cn/",
+      "https://cs.pku.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -39489,186 +39846,6 @@
       "https://www.sis.pku.edu.cn/",
       "https://news.pku.edu.cn/",
       "https://bbs.pku.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-6628650d15d7",
-    "school": "北京大学",
-    "department": "软件工程国家工程研究中心",
-    "region": "北京",
-    "levels": [
-      "985"
-    ],
-    "title": "北京大学 · 软件工程国家工程研究中心",
-    "tracks": [
-      "计算机/AI"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 7,
-        "stages": [
-          "推免",
-          "复试/考核",
-          "夏令营/研学营"
-        ],
-        "degreeTypes": [
-          "待确认",
-          "博士"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "2026-06-01",
-        "lastApplicationEnd": "2026-06-15",
-        "notices": [
-          {
-            "id": "college-50f9372fea5a",
-            "title": "—— 2026.05.29 ——",
-            "stage": "推免",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-06-01",
-            "applicationEnd": "2026-06-15",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1022/5820.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://se.pku.edu.cn/"
-          },
-          {
-            "id": "college-66dc8d0fe8e0",
-            "title": "—— 2026.06.24 ——",
-            "stage": "推免",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1022/5880.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://se.pku.edu.cn/"
-          },
-          {
-            "id": "college-a6fac21a63b1",
-            "title": "—— 2026.10.26 ——",
-            "stage": "推免",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1022/6710.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://se.pku.edu.cn/"
-          },
-          {
-            "id": "college-969cd98827ab",
-            "title": "北京大学计算机学院2026年“申请-考核制”博士研究生招生复试工作安排",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1051/4290.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://cs.pku.edu.cn/"
-          },
-          {
-            "id": "college-38a86ea4ba8b",
-            "title": "北京大学计算机学院成功举办2026年校友子女夏令营",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1263/6150.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://se.pku.edu.cn/"
-          },
-          {
-            "id": "college-530e1f13e05d",
-            "title": "北京大学计算机学院关于举办2026年优秀大学生夏令营的通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1051/5810.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://se.pku.edu.cn/"
-          },
-          {
-            "id": "college-aeea7e63a8f9",
-            "title": "计算机学院2026年优秀大学生夏令营入营通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://cs.pku.edu.cn/info/1051/5870.htm",
-            "sourceHost": "cs.pku.edu.cn",
-            "sourceHomepage": "https://cs.pku.edu.cn/",
-            "departmentHomepage": "https://se.pku.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 7,
-    "llmStructuredCount": 1,
-    "years": [
-      2026
-    ],
-    "stages": [
-      "推免",
-      "复试/考核",
-      "夏令营/研学营"
-    ],
-    "degreeTypes": [
-      "待确认",
-      "博士"
-    ],
-    "majors": [
-      "计算机科学与技术",
-      "数学",
-      "人工智能"
-    ],
-    "sourceHosts": [
-      "cs.pku.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://cs.pku.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://se.pku.edu.cn/",
-      "https://cs.pku.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -50315,6 +50492,169 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-11bfb0099f91",
+    "school": "中国科学技术大学",
+    "department": "环境科学与光电技术学院科教融合学院",
+    "region": "安徽",
+    "levels": [
+      "985"
+    ],
+    "title": "中国科学技术大学 · 环境科学与光电技术学院科教融合学院",
+    "tracks": [
+      "计算机/AI",
+      "理工基础",
+      "材料能源化工"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 4,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认",
+          "硕士"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "2026-09-10",
+        "notices": [
+          {
+            "id": "college-c35372c38a98",
+            "title": "关于中国科学技术大学环境科学与光电技术学院2027年接收推免生的通知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2026-09-10",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://env.ustc.edu.cn/2026/0902/c9558a751847/page.htm",
+            "sourceHost": "env.ustc.edu.cn",
+            "sourceHomepage": "https://env.ustc.edu.cn/",
+            "departmentHomepage": "https://qybx.ustc.edu.cn/"
+          },
+          {
+            "id": "college-04c3d0459802",
+            "title": "环境科学与光电技术学院 2027年硕士研究生招生考试初试科目调整通知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://env.ustc.edu.cn/2026/0603/c9571a742465/page.htm",
+            "sourceHost": "env.ustc.edu.cn",
+            "sourceHomepage": "https://env.ustc.edu.cn/",
+            "departmentHomepage": "https://qybx.ustc.edu.cn/"
+          },
+          {
+            "id": "college-faf2bee5b5e3",
+            "title": "关于中国科学技术大学环境科学与光电技术学院2027年接收推免生的通知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2026-09-10",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://env.ustc.edu.cn/2026/0902/c9571a751849/page.htm",
+            "sourceHost": "env.ustc.edu.cn",
+            "sourceHomepage": "https://env.ustc.edu.cn/",
+            "departmentHomepage": "https://qybx.ustc.edu.cn/"
+          },
+          {
+            "id": "college-b509a611055d",
+            "title": "环境科学与光电技术学院 2027年硕士研究生招生考试初试科目调整通知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://env.ustc.edu.cn/2026/0603/c9558a742464/page.htm",
+            "sourceHost": "env.ustc.edu.cn",
+            "sourceHomepage": "https://env.ustc.edu.cn/",
+            "departmentHomepage": "https://qybx.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2026-12-07",
+        "lastApplicationEnd": "2027-01-11",
+        "notices": [
+          {
+            "id": "college-4bfc4a6dd3d3",
+            "title": "中国科学技术大学环境科学与光电技术学院第一届优秀大学生冬季科研训练营报名通知",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-12-07",
+            "applicationEnd": "2027-01-11",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://env.ustc.edu.cn/2026/1208/c9571a762000/page.htm",
+            "sourceHost": "env.ustc.edu.cn",
+            "sourceHomepage": "https://env.ustc.edu.cn/",
+            "departmentHomepage": "https://qybx.ustc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 4,
+    "latestPastYear": 2026,
+    "noticeCount": 5,
+    "llmStructuredCount": 0,
+    "years": [
+      2027,
+      2026
+    ],
+    "stages": [
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "待确认",
+      "硕士"
+    ],
+    "majors": [
+      "人工智能",
+      "电子信息",
+      "数学",
+      "化学"
+    ],
+    "sourceHosts": [
+      "env.ustc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://env.ustc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://qybx.ustc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-42cc765cbf72",
     "school": "中国科学技术大学",
     "department": "纳米技术与纳米仿生学院科教融合学院",
@@ -54637,134 +54977,6 @@
     ],
     "departmentHomepages": [
       "http://mf.ustc.edu.cn/",
-      "https://qybx.ustc.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-11bfb0099f91",
-    "school": "中国科学技术大学",
-    "department": "环境科学与光电技术学院科教融合学院",
-    "region": "安徽",
-    "levels": [
-      "985"
-    ],
-    "title": "中国科学技术大学 · 环境科学与光电技术学院科教融合学院",
-    "tracks": [
-      "计算机/AI",
-      "材料能源化工"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2027,
-        "count": 4,
-        "stages": [
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "待确认",
-          "硕士"
-        ],
-        "firstPublishedAt": "2027-01-01",
-        "lastPublishedAt": "2027-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "2026-09-10",
-        "notices": [
-          {
-            "id": "college-c35372c38a98",
-            "title": "关于中国科学技术大学环境科学与光电技术学院2027年接收推免生的通知",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2026-09-10",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://env.ustc.edu.cn/2026/0902/c9558a751847/page.htm",
-            "sourceHost": "env.ustc.edu.cn",
-            "sourceHomepage": "https://env.ustc.edu.cn/",
-            "departmentHomepage": "https://qybx.ustc.edu.cn/"
-          },
-          {
-            "id": "college-04c3d0459802",
-            "title": "环境科学与光电技术学院 2027年硕士研究生招生考试初试科目调整通知",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "https://env.ustc.edu.cn/2026/0603/c9571a742465/page.htm",
-            "sourceHost": "env.ustc.edu.cn",
-            "sourceHomepage": "https://env.ustc.edu.cn/",
-            "departmentHomepage": "https://qybx.ustc.edu.cn/"
-          },
-          {
-            "id": "college-faf2bee5b5e3",
-            "title": "关于中国科学技术大学环境科学与光电技术学院2027年接收推免生的通知",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2026-09-10",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://env.ustc.edu.cn/2026/0902/c9571a751849/page.htm",
-            "sourceHost": "env.ustc.edu.cn",
-            "sourceHomepage": "https://env.ustc.edu.cn/",
-            "departmentHomepage": "https://qybx.ustc.edu.cn/"
-          },
-          {
-            "id": "college-b509a611055d",
-            "title": "环境科学与光电技术学院 2027年硕士研究生招生考试初试科目调整通知",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "https://env.ustc.edu.cn/2026/0603/c9558a742464/page.htm",
-            "sourceHost": "env.ustc.edu.cn",
-            "sourceHomepage": "https://env.ustc.edu.cn/",
-            "departmentHomepage": "https://qybx.ustc.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "已发现",
-    "currentSeasonCount": 4,
-    "latestPastYear": 2027,
-    "noticeCount": 4,
-    "llmStructuredCount": 0,
-    "years": [
-      2027
-    ],
-    "stages": [
-      "推免报名"
-    ],
-    "degreeTypes": [
-      "待确认",
-      "硕士"
-    ],
-    "majors": [
-      "人工智能",
-      "电子信息",
-      "数学"
-    ],
-    "sourceHosts": [
-      "env.ustc.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://env.ustc.edu.cn/"
-    ],
-    "departmentHomepages": [
       "https://qybx.ustc.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
