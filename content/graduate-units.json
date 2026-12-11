@@ -16367,6 +16367,19 @@
     "priority": 9455
   },
   {
+    "id": "315a8baca3",
+    "school": "兰州大学",
+    "department": "大气科学学院",
+    "aliases": [
+      "大气科学学院"
+    ],
+    "sourceName": "当前通知库自动归并",
+    "sourceUrl": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2096536626166620162.html",
+    "sourceStatus": "from_notices",
+    "schoolPriority": 38,
+    "priority": 9003
+  },
+  {
     "id": "9f2565be5a",
     "school": "兰州大学",
     "department": "马克思主义学院",

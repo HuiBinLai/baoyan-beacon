@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T15:12:23.411Z",
+  "generatedAt": "2026-12-11T16:27:53.549Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2521,
+    "notices": 2555,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -27,7 +27,7 @@
     {
       "school": "北京大学",
       "region": "北京",
-      "total": 499,
+      "total": 528,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 65,
@@ -38,7 +38,7 @@
     {
       "school": "清华大学",
       "region": "北京",
-      "total": 259,
+      "total": 261,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 57,
@@ -60,7 +60,7 @@
     {
       "school": "上海交通大学",
       "region": "上海",
-      "total": 367,
+      "total": 370,
       "currentYear": 1,
       "recentFiveYears": 1,
       "departments": 55,
@@ -471,7 +471,7 @@
       "id": "auto-be14dcbc0e21",
       "school": "北京大学",
       "department": "材料科学与工程学院",
-      "total": 21,
+      "total": 22,
       "years": [
         2027,
         2026,
@@ -499,7 +499,7 @@
       "id": "auto-c7fc6c80b87d",
       "school": "北京大学",
       "department": "地球与空间科学学院",
-      "total": 9,
+      "total": 10,
       "years": [
         2026,
         2025,
@@ -513,7 +513,7 @@
       "id": "auto-1cccc4c719c3",
       "school": "北京大学",
       "department": "电子学院",
-      "total": 25,
+      "total": 26,
       "years": [
         2027,
         2026,
@@ -527,7 +527,7 @@
       "id": "auto-a6e907aa138f",
       "school": "北京大学",
       "department": "对外汉语教育学院",
-      "total": 6,
+      "total": 8,
       "years": [
         2027,
         2026,
@@ -719,7 +719,7 @@
       "id": "auto-5766654a8aed",
       "school": "北京大学",
       "department": "集成电路学院",
-      "total": 11,
+      "total": 12,
       "years": [
         2027,
         2026,
@@ -745,7 +745,7 @@
       "id": "auto-241ae2d891dd",
       "school": "北京大学",
       "department": "教育学院",
-      "total": 19,
+      "total": 21,
       "years": [
         2027,
         2026,
@@ -758,7 +758,7 @@
       "id": "auto-ed3a080630c1",
       "school": "北京大学",
       "department": "经济学院",
-      "total": 4,
+      "total": 5,
       "years": [
         2026,
         2024,
@@ -835,7 +835,7 @@
       "id": "auto-48025b3163d6",
       "school": "北京大学",
       "department": "马克思主义学院",
-      "total": 8,
+      "total": 10,
       "years": [
         2027,
         2026,
@@ -850,7 +850,7 @@
       "id": "auto-809c9df6fb79",
       "school": "北京大学",
       "department": "前沿交叉学科研究院",
-      "total": 11,
+      "total": 12,
       "years": [
         2027,
         2026,
@@ -863,7 +863,7 @@
       "id": "auto-16873f93fce5",
       "school": "北京大学",
       "department": "区域与国别研究院",
-      "total": 15,
+      "total": 20,
       "years": [
         2027,
         2026,
@@ -881,7 +881,7 @@
       "id": "auto-107e7c6557e3",
       "school": "北京大学",
       "department": "人工智能研究院",
-      "total": 12,
+      "total": 13,
       "years": [
         2026,
         2025,
@@ -1005,7 +1005,7 @@
       "id": "auto-679583d27270",
       "school": "北京大学",
       "department": "碳中和研究院",
-      "total": 5,
+      "total": 12,
       "years": [
         2027,
         2026,
@@ -1042,7 +1042,7 @@
       "id": "auto-38b4c67e9e45",
       "school": "北京大学",
       "department": "王选计算机研究所软件与微电子学院",
-      "total": 8,
+      "total": 9,
       "years": [
         2026,
         2025,
@@ -1156,7 +1156,7 @@
       "id": "auto-099d6b1da66a",
       "school": "北京大学",
       "department": "信息科学技术学院",
-      "total": 13,
+      "total": 14,
       "years": [
         2026,
         2025,
@@ -1255,10 +1255,11 @@
       "id": "auto-a7cadbfe4fff",
       "school": "北京大学",
       "department": "元培学院",
-      "total": 3,
+      "total": 4,
       "years": [
         2025,
         2021,
+        2020,
         2015
       ],
       "latestDate": "2025-01-01",
@@ -1268,7 +1269,7 @@
       "id": "auto-33513dc1713b",
       "school": "北京大学",
       "department": "哲学系",
-      "total": 5,
+      "total": 10,
       "years": [
         2027,
         2026,
@@ -1281,12 +1282,13 @@
       "id": "auto-9ff57f12f149",
       "school": "北京大学",
       "department": "哲学系宗教学系",
-      "total": 3,
+      "total": 6,
       "years": [
+        2027,
         2026,
         2025
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -1449,7 +1451,7 @@
       "id": "auto-d3ad835c55a1",
       "school": "清华大学",
       "department": "工艺美术系",
-      "total": 42,
+      "total": 44,
       "years": [
         2027,
         2026,
@@ -1605,7 +1607,7 @@
       "id": "auto-e2bf126a21a7",
       "school": "清华大学",
       "department": "环境艺术设计系",
-      "total": 42,
+      "total": 44,
       "years": [
         2027,
         2026,
@@ -1620,11 +1622,12 @@
       "id": "auto-54c40ec397fd",
       "school": "清华大学",
       "department": "会计系",
-      "total": 2,
+      "total": 4,
       "years": [
+        2027,
         2026
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -1699,7 +1702,7 @@
       "id": "auto-e0050b4ec741",
       "school": "清华大学",
       "department": "建筑技术科学系",
-      "total": 42,
+      "total": 44,
       "years": [
         2027,
         2026,
@@ -1891,7 +1894,7 @@
       "id": "auto-1ac063963b25",
       "school": "清华大学",
       "department": "人工智能学院",
-      "total": 42,
+      "total": 44,
       "years": [
         2027,
         2026,
@@ -2053,7 +2056,7 @@
       "id": "auto-6e523fba3bb2",
       "school": "清华大学",
       "department": "信息艺术设计系",
-      "total": 42,
+      "total": 44,
       "years": [
         2027,
         2026,
@@ -2137,7 +2140,7 @@
       "id": "auto-cdcba6c3f5c5",
       "school": "清华大学",
       "department": "政治学系",
-      "total": 44,
+      "total": 46,
       "years": [
         2027,
         2026,
@@ -2221,7 +2224,7 @@
       "id": "auto-45d7ff8dd7de",
       "school": "上海交通大学",
       "department": "船舶海洋与建筑工程学院",
-      "total": 12,
+      "total": 15,
       "years": [
         2027,
         2026,
