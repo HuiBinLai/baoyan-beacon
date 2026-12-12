@@ -15132,6 +15132,19 @@
     "priority": 15
   },
   {
+    "id": "a9e0b460d3",
+    "school": "中山大学",
+    "department": "立体观测体系",
+    "aliases": [
+      "立体观测体系"
+    ],
+    "sourceName": "中山大学官方院系页面自动发现",
+    "sourceUrl": "https://sysu.edu.cn/info/2011/62152.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 31,
+    "priority": 16
+  },
+  {
     "id": "182d203f69",
     "school": "中山大学",
     "department": "视觉形象识别系",

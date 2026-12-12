@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:27:55.183Z",
+  "generatedAt": "2026-12-12T16:37:34.733Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -9,11 +9,11 @@
     2022
   ],
   "totals": {
-    "units": 1271,
+    "units": 1272,
     "covered": 798,
-    "stale": 11,
+    "stale": 12,
     "missing": 462,
-    "currentSeasonCovered": 149
+    "currentSeasonCovered": 150
   },
   "units": [
     {
@@ -863,7 +863,7 @@
       "department": "元培学院",
       "sourceName": "北京大学官方院系页面自动发现",
       "sourceUrl": "https://yuanpei.pku.edu.cn/",
-      "total": 4,
+      "total": 5,
       "recentFiveYears": 1,
       "currentSeason": 0,
       "years": [
@@ -10318,8 +10318,8 @@
       "department": "海洋学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "http://soo.sjtu.edu.cn/",
-      "total": 12,
-      "recentFiveYears": 12,
+      "total": 13,
+      "recentFiveYears": 13,
       "currentSeason": 0,
       "years": [
         2026,
@@ -10352,8 +10352,8 @@
       "department": "医学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://www.sjtu.edu.cn/yxsz/",
-      "total": 14,
-      "recentFiveYears": 14,
+      "total": 15,
+      "recentFiveYears": 15,
       "currentSeason": 0,
       "years": [
         2026,
@@ -10455,8 +10455,8 @@
       "department": "媒体与传播学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://smc.sjtu.edu.cn/",
-      "total": 6,
-      "recentFiveYears": 6,
+      "total": 7,
+      "recentFiveYears": 7,
       "currentSeason": 0,
       "years": [
         2026
@@ -10672,8 +10672,8 @@
       "department": "系统生物医学研究院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://scsb.sjtu.edu.cn/",
-      "total": 3,
-      "recentFiveYears": 3,
+      "total": 6,
+      "recentFiveYears": 6,
       "currentSeason": 0,
       "years": [
         2026,
@@ -11168,8 +11168,8 @@
       "department": "统生物医学研究院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://www.sjtu.edu.cn/yxsz/",
-      "total": 3,
-      "recentFiveYears": 3,
+      "total": 6,
+      "recentFiveYears": 6,
       "currentSeason": 0,
       "years": [
         2026,
@@ -16203,8 +16203,8 @@
       "department": "地球和空间科学学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://ess.ustc.edu.cn/",
-      "total": 23,
-      "recentFiveYears": 18,
+      "total": 24,
+      "recentFiveYears": 19,
       "currentSeason": 0,
       "years": [
         2026,
@@ -16240,8 +16240,8 @@
       "department": "地球化学与行星科学系",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://ess.ustc.edu.cn/",
-      "total": 7,
-      "recentFiveYears": 7,
+      "total": 8,
+      "recentFiveYears": 8,
       "currentSeason": 0,
       "years": [
         2026,
@@ -17481,11 +17481,12 @@
       "department": "应用经济学院",
       "sourceName": "人大研招网学院联系电话",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-      "total": 2,
-      "recentFiveYears": 2,
+      "total": 4,
+      "recentFiveYears": 3,
       "currentSeason": 0,
       "years": [
-        2026
+        2026,
+        2020
       ],
       "latestDate": "2026-01-01",
       "status": "covered"
@@ -17496,13 +17497,14 @@
       "department": "经济学院",
       "sourceName": "人大研招网学院联系电话",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-      "total": 5,
-      "recentFiveYears": 5,
+      "total": 7,
+      "recentFiveYears": 6,
       "currentSeason": 0,
       "years": [
         2026,
         2025,
-        2023
+        2023,
+        2020
       ],
       "latestDate": "2026-01-01",
       "status": "covered"
@@ -18078,9 +18080,9 @@
       "department": "我们学院",
       "sourceName": "中国人民大学官方院系页面自动发现",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-      "total": 45,
+      "total": 49,
       "recentFiveYears": 36,
-      "currentSeason": 7,
+      "currentSeason": 10,
       "years": [
         2027,
         2026,
@@ -18100,9 +18102,9 @@
       "department": "联系电话举报联系",
       "sourceName": "中国人民大学官方院系页面自动发现",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-      "total": 34,
+      "total": 38,
       "recentFiveYears": 26,
-      "currentSeason": 6,
+      "currentSeason": 9,
       "years": [
         2027,
         2026,
@@ -18135,12 +18137,15 @@
       "department": "电话学院",
       "sourceName": "中国人民大学官方院系页面自动发现",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/xylxdh.htm",
-      "total": 0,
+      "total": 4,
       "recentFiveYears": 0,
-      "currentSeason": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "currentSeason": 3,
+      "years": [
+        2027,
+        2021
+      ],
+      "latestDate": "2027-01-01",
+      "status": "stale"
     },
     {
       "id": "a7fdb3809e",
@@ -18178,9 +18183,9 @@
       "department": "举报联系",
       "sourceName": "中国人民大学官方院系页面自动发现",
       "sourceUrl": "https://pgs.ruc.edu.cn/lxwm/jblxfs.htm",
-      "total": 34,
+      "total": 38,
       "recentFiveYears": 26,
-      "currentSeason": 6,
+      "currentSeason": 9,
       "years": [
         2027,
         2026,
@@ -18668,6 +18673,19 @@
       "department": "中组部",
       "sourceName": "中山大学官方院系页面自动发现",
       "sourceUrl": "http://ceat.sysu.edu.cn/",
+      "total": 0,
+      "recentFiveYears": 0,
+      "currentSeason": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "a9e0b460d3",
+      "school": "中山大学",
+      "department": "立体观测体系",
+      "sourceName": "中山大学官方院系页面自动发现",
+      "sourceUrl": "https://sysu.edu.cn/info/2011/62152.htm",
       "total": 0,
       "recentFiveYears": 0,
       "currentSeason": 0,
@@ -19717,6 +19735,7 @@
     "中山大学党委理论学习中心 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中山大学在线学习中心 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中山大学中组部 最近五年暂无招生项目候选，需要补官网/公众号来源。",
+    "中山大学立体观测体系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中山大学视觉形象识别系 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中山大学中山眼科中心 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "中山大学肖鹏团队开发FOCUS系 最近五年暂无招生项目候选，需要补官网/公众号来源。",

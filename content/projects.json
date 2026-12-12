@@ -3000,6 +3000,158 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-a3bf9d0b0680",
+    "school": "中国人民大学",
+    "department": "电话学院",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "中国人民大学 · 电话学院",
+    "tracks": [
+      "经管金融",
+      "计算机/AI"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 3,
+        "stages": [
+          "招生简章",
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "直博",
+          "专业型硕士"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "2026-09-04",
+        "lastApplicationEnd": "2026-12-30",
+        "notices": [
+          {
+            "id": "college-b0f7cc66fe87",
+            "title": "中国人民银行金融研究所—中国人民大学2027年联合培养博士研究生招生简章",
+            "stage": "招生简章",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "2026-12-19",
+            "applicationEnd": "2026-12-30",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://pgs.ruc.edu.cn/info/1044/3689.htm",
+            "sourceHost": "pgs.ruc.edu.cn",
+            "sourceHomepage": "https://pgs.ruc.edu.cn/",
+            "departmentHomepage": "https://pgs.ruc.edu.cn/"
+          },
+          {
+            "id": "college-ae923fe6dc63",
+            "title": "中国人民大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://pgs.ruc.edu.cn/info/1055/3626.htm",
+            "sourceHost": "pgs.ruc.edu.cn",
+            "sourceHomepage": "https://pgs.ruc.edu.cn/",
+            "departmentHomepage": "https://pgs.ruc.edu.cn/"
+          },
+          {
+            "id": "college-a32d7f280e7f",
+            "title": "中国人民大学2027年工程硕博士培养改革专项推免研究生招生报名通知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "2026-09-04",
+            "applicationEnd": "2026-09-01",
+            "degreeTypes": [
+              "直博",
+              "专业型硕士"
+            ],
+            "sourceUrl": "https://pgs.ruc.edu.cn/info/1053/3621.htm",
+            "sourceHost": "pgs.ruc.edu.cn",
+            "sourceHomepage": "https://pgs.ruc.edu.cn/",
+            "departmentHomepage": "https://pgs.ruc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "直博"
+        ],
+        "firstPublishedAt": "2021-01-01",
+        "lastPublishedAt": "2021-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-70ebe4b9948c",
+            "title": "2021年各学院接收推免生工作办法及名单网址链接",
+            "stage": "推免报名",
+            "year": 2021,
+            "publishedAt": "2021-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://pgs.ruc.edu.cn/info/1053/2451.htm",
+            "sourceHost": "pgs.ruc.edu.cn",
+            "sourceHomepage": "https://pgs.ruc.edu.cn/",
+            "departmentHomepage": "https://pgs.ruc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 3,
+    "latestPastYear": 2021,
+    "noticeCount": 4,
+    "llmStructuredCount": 0,
+    "years": [
+      2027,
+      2021
+    ],
+    "stages": [
+      "招生简章",
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "直博",
+      "专业型硕士"
+    ],
+    "majors": [
+      "金融",
+      "人工智能",
+      "电子信息",
+      "智慧治理",
+      "哲学",
+      "应用经济学",
+      "心理学"
+    ],
+    "sourceHosts": [
+      "pgs.ruc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://pgs.ruc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://pgs.ruc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-167629967652",
     "school": "中国人民大学",
     "department": "国际关系学院",
@@ -3349,6 +3501,157 @@
     ],
     "departmentHomepages": [
       "https://www.rmbs.ruc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
+    "id": "project-2cd4b4da7c91",
+    "school": "中国人民大学",
+    "department": "应用经济学院",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "中国人民大学 · 应用经济学院",
+    "tracks": [
+      "经管金融"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 3,
+        "stages": [
+          "推免报名",
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "博士",
+          "直博"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2020-05-22",
+        "lastApplicationEnd": "2020-05-31",
+        "notices": [
+          {
+            "id": "college-c2820f39b48b",
+            "title": "中国人民大学应用经济学院",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2020-05-22",
+            "applicationEnd": "2020-05-31",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://aepx.ruc.edu.cn/tzgg/show_453.html",
+            "sourceHost": "aepx.ruc.edu.cn",
+            "sourceHomepage": "http://aepx.ruc.edu.cn/",
+            "departmentHomepage": "http://aepx.ruc.edu.cn/"
+          },
+          {
+            "id": "college-d365e5d02bd3",
+            "title": "中国人民大学应用经济学院",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://aepx.ruc.edu.cn/tzgg/show_455.html",
+            "sourceHost": "aepx.ruc.edu.cn",
+            "sourceHomepage": "http://aepx.ruc.edu.cn/",
+            "departmentHomepage": "http://aepx.ruc.edu.cn/"
+          },
+          {
+            "id": "college-f4f075607f4e",
+            "title": "中国人民大学应用经济学院夏令营招生简章",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "http://aepx.ruc.edu.cn/tzgg/show_457.html",
+            "sourceHost": "aepx.ruc.edu.cn",
+            "sourceHomepage": "http://aepx.ruc.edu.cn/",
+            "departmentHomepage": "http://aepx.ruc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "count": 1,
+        "stages": [
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "博士"
+        ],
+        "firstPublishedAt": "2020-01-01",
+        "lastPublishedAt": "2020-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-68668da9f45b",
+            "title": "应用经济学院2020年博士研究生招生考核办法",
+            "stage": "复试/考核",
+            "year": 2020,
+            "publishedAt": "2020-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://aepx.ruc.edu.cn/tzgg/show_455.html",
+            "sourceHost": "aepx.ruc.edu.cn",
+            "sourceHomepage": "http://aepx.ruc.edu.cn/",
+            "departmentHomepage": "http://aepx.ruc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 4,
+    "llmStructuredCount": 1,
+    "years": [
+      2026,
+      2020
+    ],
+    "stages": [
+      "推免报名",
+      "招生简章",
+      "复试/考核"
+    ],
+    "degreeTypes": [
+      "博士",
+      "直博"
+    ],
+    "majors": [
+      "应用经济学",
+      "法律",
+      "国民经济学",
+      "区域经济学",
+      "城市经济学",
+      "产业经济学",
+      "能源经济学"
+    ],
+    "sourceHosts": [
+      "aepx.ruc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "http://aepx.ruc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://aepx.ruc.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -5170,107 +5473,6 @@
     ],
     "departmentHomepages": [
       "https://irm.ruc.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-2cd4b4da7c91",
-    "school": "中国人民大学",
-    "department": "应用经济学院",
-    "region": "北京",
-    "levels": [
-      "985"
-    ],
-    "title": "中国人民大学 · 应用经济学院",
-    "tracks": [
-      "经管金融"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 2,
-        "stages": [
-          "推免报名",
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "博士",
-          "直博"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-d365e5d02bd3",
-            "title": "中国人民大学应用经济学院",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "http://aepx.ruc.edu.cn/tzgg/show_455.html",
-            "sourceHost": "aepx.ruc.edu.cn",
-            "sourceHomepage": "http://aepx.ruc.edu.cn/",
-            "departmentHomepage": "http://aepx.ruc.edu.cn/"
-          },
-          {
-            "id": "college-f4f075607f4e",
-            "title": "中国人民大学应用经济学院夏令营招生简章",
-            "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "http://aepx.ruc.edu.cn/tzgg/show_457.html",
-            "sourceHost": "aepx.ruc.edu.cn",
-            "sourceHomepage": "http://aepx.ruc.edu.cn/",
-            "departmentHomepage": "http://aepx.ruc.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 2,
-    "llmStructuredCount": 1,
-    "years": [
-      2026
-    ],
-    "stages": [
-      "推免报名",
-      "招生简章"
-    ],
-    "degreeTypes": [
-      "博士",
-      "直博"
-    ],
-    "majors": [
-      "应用经济学",
-      "法律",
-      "国民经济学",
-      "区域经济学",
-      "城市经济学",
-      "产业经济学",
-      "能源经济学"
-    ],
-    "sourceHosts": [
-      "aepx.ruc.edu.cn"
-    ],
-    "sourceHomepages": [
-      "http://aepx.ruc.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "http://aepx.ruc.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -22082,6 +22284,318 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-023a2049096b",
+    "school": "上海交通大学",
+    "department": "海洋学院",
+    "region": "上海",
+    "levels": [
+      "985"
+    ],
+    "title": "上海交通大学 · 海洋学院",
+    "tracks": [
+      "理工基础",
+      "计算机/AI",
+      "材料能源化工"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 7,
+        "stages": [
+          "复试/考核",
+          "夏令营/研学营",
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "硕士",
+          "待确认",
+          "直博",
+          "学术型硕士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2025-06-20",
+        "lastApplicationEnd": "2026-07-10",
+        "notices": [
+          {
+            "id": "college-284c9d286c7a",
+            "title": "2026/03/ 19 上海交通大学海洋学院2026年硕士研究生招生复试办法",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3522.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-ecd07bc53203",
+            "title": "2026/06/ 25 上海交通大学海洋学院2027年研究生优才夏令营通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-06-25",
+            "applicationEnd": "2026-07-09",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3660.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-cac722ff9f94",
+            "title": "2026/07/ 17 上海交通大学海洋学院2027夏令营入营通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3676.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-3d9489a19b26",
+            "title": "2026/09/ 17 2027年海洋学院招收推免生综合考核实施细则",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3735.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-51084d62f223",
+            "title": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3846.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-bbc83b32c218",
+            "title": "上海交通大学海洋学院2026年研究生优才夏令营一号通知",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2025-06-20",
+            "applicationEnd": "2026-07-10",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/notification/3068.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-aa03abd5348c",
+            "title": "上海交通大学硕士研究生招生复试办法",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "学术型硕士"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3522.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "count": 6,
+        "stages": [
+          "夏令营/研学营",
+          "推免报名",
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "待确认",
+          "直博"
+        ],
+        "firstPublishedAt": "2025-01-01",
+        "lastPublishedAt": "2025-01-01",
+        "firstApplicationStart": "2025-04-09",
+        "lastApplicationEnd": "2025-10-06",
+        "notices": [
+          {
+            "id": "college-f8443faf03c6",
+            "title": "2025/05/ 06 上海交通大学海洋学院2026年研究生优才夏令营一号通知",
+            "stage": "夏令营/研学营",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2025-06-20",
+            "applicationEnd": "2025-07-10",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3068.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-cc8ef063c146",
+            "title": "2025/06/ 05 上海交通大学海洋学院2026年研究生优才夏令营二号通知（关于恢复笔试的具体安排）",
+            "stage": "夏令营/研学营",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3116.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-16c3b4294d46",
+            "title": "2025/06/ 20 上海交通大学海洋学院2026年研究生优才夏令营三号通知 （关于夏令营报名截止时间及举办时间调整）",
+            "stage": "夏令营/研学营",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2025-06-20",
+            "applicationEnd": "2025-07-03",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3164.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-4472bc78c934",
+            "title": "2025/09/ 25 上海交大海洋学院2026年招收优秀应届本科毕业生免试攻读研究生报名通知（第二批推免选拔）",
+            "stage": "推免报名",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2025-09-26",
+            "applicationEnd": "2025-10-02",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3252.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-1a8d7d6d6ddf",
+            "title": "2025/10/ 02 上海交通大学海洋学院2026年第二批推免选拔报名延长通知",
+            "stage": "推免报名",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "",
+            "applicationEnd": "2025-10-06",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3262.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-afe6817da4d4",
+            "title": "上海交通大学海洋学院2025年“申请-考核制”/硕博连读（第二批）博士研究生招生办法",
+            "stage": "复试/考核",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2025-04-09",
+            "applicationEnd": "2025-04-20",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://soo.sjtu.edu.cn/notification/3046.html",
+            "sourceHost": "soo.sjtu.edu.cn",
+            "sourceHomepage": "https://soo.sjtu.edu.cn/",
+            "departmentHomepage": "https://soo.sjtu.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 13,
+    "llmStructuredCount": 7,
+    "years": [
+      2026,
+      2025
+    ],
+    "stages": [
+      "复试/考核",
+      "夏令营/研学营",
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "硕士",
+      "待确认",
+      "直博",
+      "学术型硕士"
+    ],
+    "majors": [
+      "计算机科学与技术",
+      "电子信息",
+      "数学",
+      "物理学",
+      "化学",
+      "生物学",
+      "建筑学",
+      "海洋科学（物理海洋学）",
+      "海洋科学（海洋化学）",
+      "海洋科学（生物海洋学与海洋生物学）",
+      "海洋科学（海洋地质学）",
+      "海洋科学（海洋技术（含海洋遥感））",
+      "人工智能",
+      "金融"
+    ],
+    "sourceHosts": [
+      "soo.sjtu.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://soo.sjtu.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://soo.sjtu.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-16c5088a7107",
     "school": "上海交通大学",
     "department": "智慧能源创新学院",
@@ -25112,300 +25626,6 @@
     "departmentHomepages": [
       "https://www.seiee.sjtu.edu.cn/",
       "https://yzb.sjtu.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-023a2049096b",
-    "school": "上海交通大学",
-    "department": "海洋学院",
-    "region": "上海",
-    "levels": [
-      "985"
-    ],
-    "title": "上海交通大学 · 海洋学院",
-    "tracks": [
-      "理工基础",
-      "计算机/AI",
-      "材料能源化工"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 6,
-        "stages": [
-          "夏令营/研学营",
-          "推免报名",
-          "复试/考核"
-        ],
-        "degreeTypes": [
-          "待确认",
-          "直博",
-          "学术型硕士"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "2025-06-20",
-        "lastApplicationEnd": "2026-07-10",
-        "notices": [
-          {
-            "id": "college-ecd07bc53203",
-            "title": "2026/06/ 25 上海交通大学海洋学院2027年研究生优才夏令营通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-06-25",
-            "applicationEnd": "2026-07-09",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3660.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-cac722ff9f94",
-            "title": "2026/07/ 17 上海交通大学海洋学院2027夏令营入营通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3676.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-3d9489a19b26",
-            "title": "2026/09/ 17 2027年海洋学院招收推免生综合考核实施细则",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3735.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-51084d62f223",
-            "title": "2026/12/ 03 上海交通大学海洋学院2027年“申请-考核制/硕博连读\"博士研究生招生报名通知（第一批）",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3846.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-bbc83b32c218",
-            "title": "上海交通大学海洋学院2026年研究生优才夏令营一号通知",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2025-06-20",
-            "applicationEnd": "2026-07-10",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/notification/3068.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-aa03abd5348c",
-            "title": "上海交通大学硕士研究生招生复试办法",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "学术型硕士"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3522.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2025,
-        "count": 6,
-        "stages": [
-          "夏令营/研学营",
-          "推免报名",
-          "复试/考核"
-        ],
-        "degreeTypes": [
-          "待确认",
-          "直博"
-        ],
-        "firstPublishedAt": "2025-01-01",
-        "lastPublishedAt": "2025-01-01",
-        "firstApplicationStart": "2025-04-09",
-        "lastApplicationEnd": "2025-10-06",
-        "notices": [
-          {
-            "id": "college-f8443faf03c6",
-            "title": "2025/05/ 06 上海交通大学海洋学院2026年研究生优才夏令营一号通知",
-            "stage": "夏令营/研学营",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2025-06-20",
-            "applicationEnd": "2025-07-10",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3068.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-cc8ef063c146",
-            "title": "2025/06/ 05 上海交通大学海洋学院2026年研究生优才夏令营二号通知（关于恢复笔试的具体安排）",
-            "stage": "夏令营/研学营",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3116.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-16c3b4294d46",
-            "title": "2025/06/ 20 上海交通大学海洋学院2026年研究生优才夏令营三号通知 （关于夏令营报名截止时间及举办时间调整）",
-            "stage": "夏令营/研学营",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2025-06-20",
-            "applicationEnd": "2025-07-03",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3164.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-4472bc78c934",
-            "title": "2025/09/ 25 上海交大海洋学院2026年招收优秀应届本科毕业生免试攻读研究生报名通知（第二批推免选拔）",
-            "stage": "推免报名",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2025-09-26",
-            "applicationEnd": "2025-10-02",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3252.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-1a8d7d6d6ddf",
-            "title": "2025/10/ 02 上海交通大学海洋学院2026年第二批推免选拔报名延长通知",
-            "stage": "推免报名",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "",
-            "applicationEnd": "2025-10-06",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/yjszs/3262.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-afe6817da4d4",
-            "title": "上海交通大学海洋学院2025年“申请-考核制”/硕博连读（第二批）博士研究生招生办法",
-            "stage": "复试/考核",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2025-04-09",
-            "applicationEnd": "2025-04-20",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "https://soo.sjtu.edu.cn/notification/3046.html",
-            "sourceHost": "soo.sjtu.edu.cn",
-            "sourceHomepage": "https://soo.sjtu.edu.cn/",
-            "departmentHomepage": "https://soo.sjtu.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 12,
-    "llmStructuredCount": 7,
-    "years": [
-      2026,
-      2025
-    ],
-    "stages": [
-      "夏令营/研学营",
-      "推免报名",
-      "复试/考核"
-    ],
-    "degreeTypes": [
-      "待确认",
-      "直博",
-      "学术型硕士"
-    ],
-    "majors": [
-      "计算机科学与技术",
-      "电子信息",
-      "数学",
-      "物理学",
-      "化学",
-      "生物学",
-      "建筑学",
-      "海洋科学（物理海洋学）",
-      "海洋科学（海洋化学）",
-      "海洋科学（生物海洋学与海洋生物学）",
-      "海洋科学（海洋地质学）",
-      "海洋科学（海洋技术（含海洋遥感））",
-      "人工智能",
-      "金融"
-    ],
-    "sourceHosts": [
-      "soo.sjtu.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://soo.sjtu.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://soo.sjtu.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -37048,6 +37268,288 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-25fcc32a9046",
+    "school": "中国科学技术大学",
+    "department": "地球化学与行星科学系",
+    "region": "安徽",
+    "levels": [
+      "985"
+    ],
+    "title": "中国科学技术大学 · 地球化学与行星科学系",
+    "tracks": [
+      "理工基础",
+      "计算机/AI",
+      "材料能源化工"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 4,
+        "stages": [
+          "推免",
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "博士",
+          "直博",
+          "硕士",
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2026-02-02",
+        "lastApplicationEnd": "2026-05-10",
+        "notices": [
+          {
+            "id": "college-76778a694807",
+            "title": "2026年地球和空间科学学院招收博士学位研究生报名通告",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://ess.ustc.edu.cn/2026/0201/c41218a721549/page.htm",
+            "sourceHost": "ess.ustc.edu.cn",
+            "sourceHomepage": "http://ess.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          },
+          {
+            "id": "college-6e0c646238f8",
+            "title": "2026年地球和空间科学学院招收博士学位研究生报名通告",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-02-02",
+            "applicationEnd": "2026-03-20",
+            "degreeTypes": [
+              "直博",
+              "硕士"
+            ],
+            "sourceUrl": "https://ess.ustc.edu.cn/2026/0201/c41218a721549/page.htm",
+            "sourceHost": "ess.ustc.edu.cn",
+            "sourceHomepage": "https://ess.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          },
+          {
+            "id": "college-7e7ebd5725ca",
+            "title": "地球和空间科学学院2026年博士“综合考核”工作安排",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://ess.ustc.edu.cn/2026/0506/c41218a736943/page.htm",
+            "sourceHost": "ess.ustc.edu.cn",
+            "sourceHomepage": "http://ess.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          },
+          {
+            "id": "college-0599f5ada72f",
+            "title": "中国科大地球化学与行星科学营报名通知",
+            "stage": "推免",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-04-27",
+            "applicationEnd": "2026-05-10",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://ess.ustc.edu.cn/2026/0425/c41218a735817/page.htm",
+            "sourceHost": "ess.ustc.edu.cn",
+            "sourceHomepage": "https://ess.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "硕士"
+        ],
+        "firstPublishedAt": "2025-01-01",
+        "lastPublishedAt": "2025-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-34be77bc4492",
+            "title": "2025硕士招生简章",
+            "stage": "招生简章",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2025/index.shtml",
+            "sourceHost": "yz1.ustc.edu.cn",
+            "sourceHomepage": "https://yz1.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "硕士"
+        ],
+        "firstPublishedAt": "2024-01-01",
+        "lastPublishedAt": "2024-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-5088a3639462",
+            "title": "2024硕士招生简章",
+            "stage": "招生简章",
+            "year": 2024,
+            "publishedAt": "2024-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2024/index.shtml",
+            "sourceHost": "yz1.ustc.edu.cn",
+            "sourceHomepage": "https://yz1.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2023-01-01",
+        "lastPublishedAt": "2023-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-19fe1e68b680",
+            "title": "2023硕士招生简章",
+            "stage": "招生简章",
+            "year": 2023,
+            "publishedAt": "2023-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2023/index.shtml",
+            "sourceHost": "yz1.ustc.edu.cn",
+            "sourceHomepage": "https://yz1.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "硕士"
+        ],
+        "firstPublishedAt": "2022-01-01",
+        "lastPublishedAt": "2022-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-5c6d30aa2949",
+            "title": "2022硕士招生简章",
+            "stage": "招生简章",
+            "year": 2022,
+            "publishedAt": "2022-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2022/index.shtml",
+            "sourceHost": "yz1.ustc.edu.cn",
+            "sourceHomepage": "https://yz1.ustc.edu.cn/",
+            "departmentHomepage": "https://ess.ustc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 8,
+    "llmStructuredCount": 1,
+    "years": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022
+    ],
+    "stages": [
+      "推免",
+      "复试/考核",
+      "招生简章"
+    ],
+    "degreeTypes": [
+      "博士",
+      "直博",
+      "硕士",
+      "待确认"
+    ],
+    "majors": [
+      "物理学",
+      "资源与环境",
+      "化学",
+      "地质学",
+      "地球化学",
+      "资源勘查工程",
+      "行星科学",
+      "环境科学",
+      "人工智能",
+      "计算机科学与技术",
+      "网络空间安全",
+      "数学",
+      "材料科学与工程"
+    ],
+    "sourceHosts": [
+      "ess.ustc.edu.cn",
+      "yz1.ustc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "http://ess.ustc.edu.cn/",
+      "https://ess.ustc.edu.cn/",
+      "https://yz1.ustc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://ess.ustc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-5ed4b9dd17d2",
     "school": "北京大学",
     "department": "北京大学校级/待分院",
@@ -40020,272 +40522,6 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
-    "id": "project-25fcc32a9046",
-    "school": "中国科学技术大学",
-    "department": "地球化学与行星科学系",
-    "region": "安徽",
-    "levels": [
-      "985"
-    ],
-    "title": "中国科学技术大学 · 地球化学与行星科学系",
-    "tracks": [
-      "理工基础",
-      "计算机/AI",
-      "材料能源化工"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 3,
-        "stages": [
-          "推免",
-          "复试/考核"
-        ],
-        "degreeTypes": [
-          "直博",
-          "硕士",
-          "博士",
-          "待确认"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "2026-02-02",
-        "lastApplicationEnd": "2026-05-10",
-        "notices": [
-          {
-            "id": "college-6e0c646238f8",
-            "title": "2026年地球和空间科学学院招收博士学位研究生报名通告",
-            "stage": "推免",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-02-02",
-            "applicationEnd": "2026-03-20",
-            "degreeTypes": [
-              "直博",
-              "硕士"
-            ],
-            "sourceUrl": "https://ess.ustc.edu.cn/2026/0201/c41218a721549/page.htm",
-            "sourceHost": "ess.ustc.edu.cn",
-            "sourceHomepage": "https://ess.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          },
-          {
-            "id": "college-7e7ebd5725ca",
-            "title": "地球和空间科学学院2026年博士“综合考核”工作安排",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "http://ess.ustc.edu.cn/2026/0506/c41218a736943/page.htm",
-            "sourceHost": "ess.ustc.edu.cn",
-            "sourceHomepage": "http://ess.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          },
-          {
-            "id": "college-0599f5ada72f",
-            "title": "中国科大地球化学与行星科学营报名通知",
-            "stage": "推免",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-04-27",
-            "applicationEnd": "2026-05-10",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://ess.ustc.edu.cn/2026/0425/c41218a735817/page.htm",
-            "sourceHost": "ess.ustc.edu.cn",
-            "sourceHomepage": "https://ess.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "硕士"
-        ],
-        "firstPublishedAt": "2025-01-01",
-        "lastPublishedAt": "2025-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-34be77bc4492",
-            "title": "2025硕士招生简章",
-            "stage": "招生简章",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2025/index.shtml",
-            "sourceHost": "yz1.ustc.edu.cn",
-            "sourceHomepage": "https://yz1.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "硕士"
-        ],
-        "firstPublishedAt": "2024-01-01",
-        "lastPublishedAt": "2024-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-5088a3639462",
-            "title": "2024硕士招生简章",
-            "stage": "招生简章",
-            "year": 2024,
-            "publishedAt": "2024-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2024/index.shtml",
-            "sourceHost": "yz1.ustc.edu.cn",
-            "sourceHomepage": "https://yz1.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2023,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2023-01-01",
-        "lastPublishedAt": "2023-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-19fe1e68b680",
-            "title": "2023硕士招生简章",
-            "stage": "招生简章",
-            "year": 2023,
-            "publishedAt": "2023-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2023/index.shtml",
-            "sourceHost": "yz1.ustc.edu.cn",
-            "sourceHomepage": "https://yz1.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2022,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "硕士"
-        ],
-        "firstPublishedAt": "2022-01-01",
-        "lastPublishedAt": "2022-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-5c6d30aa2949",
-            "title": "2022硕士招生简章",
-            "stage": "招生简章",
-            "year": 2022,
-            "publishedAt": "2022-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "https://yz1.ustc.edu.cn/sszs_2022/index.shtml",
-            "sourceHost": "yz1.ustc.edu.cn",
-            "sourceHomepage": "https://yz1.ustc.edu.cn/",
-            "departmentHomepage": "https://ess.ustc.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 7,
-    "llmStructuredCount": 1,
-    "years": [
-      2026,
-      2025,
-      2024,
-      2023,
-      2022
-    ],
-    "stages": [
-      "推免",
-      "复试/考核",
-      "招生简章"
-    ],
-    "degreeTypes": [
-      "直博",
-      "硕士",
-      "博士",
-      "待确认"
-    ],
-    "majors": [
-      "物理学",
-      "资源与环境",
-      "化学",
-      "地质学",
-      "地球化学",
-      "资源勘查工程",
-      "行星科学",
-      "环境科学",
-      "人工智能",
-      "计算机科学与技术",
-      "网络空间安全",
-      "数学",
-      "材料科学与工程"
-    ],
-    "sourceHosts": [
-      "ess.ustc.edu.cn",
-      "yz1.ustc.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://ess.ustc.edu.cn/",
-      "http://ess.ustc.edu.cn/",
-      "https://yz1.ustc.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://ess.ustc.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
     "id": "project-bb648483e298",
     "school": "中国科学技术大学",
     "department": "生物医学工程学院",
@@ -43065,6 +43301,169 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-07002bceaa66",
+    "school": "上海交通大学",
+    "department": "媒体与传播学院",
+    "region": "上海",
+    "levels": [
+      "985"
+    ],
+    "title": "上海交通大学 · 媒体与传播学院",
+    "tracks": [
+      "医学药学",
+      "建筑土木交通",
+      "新闻传播外语"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 6,
+        "stages": [
+          "招生简章",
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认",
+          "硕士",
+          "博士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-41248d9b43ba",
+            "title": "医学院博士生招生简章",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yzb.sjtu.edu.cn/xxgs/ytmgs#",
+            "sourceHost": "yzb.sjtu.edu.cn",
+            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-fc44e61c3e66",
+            "title": "08 2026.10 上海交通大学2027年硕士研究生招生章程",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3784",
+            "sourceHost": "yzb.sjtu.edu.cn",
+            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-58b14fb7563a",
+            "title": "21 2026.09 上海交通大学2027年硕士研究生招生专业目录（校本部）",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3772",
+            "sourceHost": "yzb.sjtu.edu.cn",
+            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-bd77cde55ece",
+            "title": "18 2026.11 上海交通大学2027年博士研究生招生专业目录",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3832",
+            "sourceHost": "yzb.sjtu.edu.cn",
+            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-ef834e67c9ae",
+            "title": "16 2026.11 上海交通大学2027年博士研究生招生简章 （校本部）",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3826",
+            "sourceHost": "yzb.sjtu.edu.cn",
+            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+          },
+          {
+            "id": "college-35362aebf07d",
+            "title": "06 2026.09 上海交通大学2027年“医工交叉平台”博士研究生招生简章",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3766",
+            "sourceHost": "yzb.sjtu.edu.cn",
+            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 6,
+    "llmStructuredCount": 0,
+    "years": [
+      2026
+    ],
+    "stages": [
+      "招生简章",
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "待确认",
+      "硕士",
+      "博士"
+    ],
+    "majors": [
+      "电子信息"
+    ],
+    "sourceHosts": [
+      "yzb.sjtu.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://yzb.sjtu.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://yzb.sjtu.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-5a08ab60bfda",
     "school": "上海交通大学",
     "department": "上海交通大学校级/待分院",
@@ -45742,6 +46141,203 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-c392220b9f41",
+    "school": "北京大学",
+    "department": "元培学院",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "北京大学 · 元培学院",
+    "tracks": [
+      "计算机/AI",
+      "人文社科"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2025,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2025-01-01",
+        "lastPublishedAt": "2025-01-01",
+        "firstApplicationStart": "2025-04-16",
+        "lastApplicationEnd": "2025-05-08",
+        "notices": [
+          {
+            "id": "college-336f8ed72e5d",
+            "title": "2025年“东亚研究”联合培养项目招生简章-北京大学元培学院",
+            "stage": "招生简章",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "2025-04-16",
+            "applicationEnd": "2025-05-08",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yuanpei.pku.edu.cn/hzjl/jhxm/lsehz/93yuanpei540702.htm",
+            "sourceHost": "yuanpei.pku.edu.cn",
+            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
+            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2021-01-01",
+        "lastPublishedAt": "2021-01-01",
+        "firstApplicationStart": "2021-09-15",
+        "lastApplicationEnd": "2021-09-23",
+        "notices": [
+          {
+            "id": "college-608a7afc045d",
+            "title": "北京大学通用人工智能实验班 (北大“通班”) 2021年招生简章",
+            "stage": "招生简章",
+            "year": 2021,
+            "publishedAt": "2021-01-01",
+            "applicationStart": "2021-09-15",
+            "applicationEnd": "2021-09-23",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yuanpei.pku.edu.cn/jyjx/jxxx/93yuanpei516434.htm",
+            "sourceHost": "yuanpei.pku.edu.cn",
+            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
+            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "count": 2,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2020-01-01",
+        "lastPublishedAt": "2020-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-51bbfaa2fc5a",
+            "title": "元培学院2020届享有推荐免试研究生初审名单-北京大学元培学院",
+            "stage": "推免报名",
+            "year": 2020,
+            "publishedAt": "2020-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yuanpei.pku.edu.cn/jyjx/gzzd/93yuanpei497241.htm",
+            "sourceHost": "yuanpei.pku.edu.cn",
+            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
+            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
+          },
+          {
+            "id": "college-8603a6049393",
+            "title": "元培学院2020届享有推荐免试研究生初审名单",
+            "stage": "推免报名",
+            "year": 2020,
+            "publishedAt": "2020-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yuanpei.pku.edu.cn/jyjx/gzzd/93yuanpei497241.htm",
+            "sourceHost": "yuanpei.pku.edu.cn",
+            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
+            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2015-01-01",
+        "lastPublishedAt": "2015-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-91f50d2e15b5",
+            "title": "元培学院2015招生简章-北京大学元培学院",
+            "stage": "招生简章",
+            "year": 2015,
+            "publishedAt": "2015-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://yuanpei.pku.edu.cn/xwgg/xw/93yuanpei488613.htm",
+            "sourceHost": "yuanpei.pku.edu.cn",
+            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
+            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2025,
+    "noticeCount": 5,
+    "llmStructuredCount": 3,
+    "years": [
+      2025,
+      2021,
+      2020,
+      2015
+    ],
+    "stages": [
+      "招生简章",
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "待确认"
+    ],
+    "majors": [
+      "整合科学",
+      "数据科学",
+      "政治",
+      "经济与哲学",
+      "古生物",
+      "外国语言与外国历史"
+    ],
+    "sourceHosts": [
+      "yuanpei.pku.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://yuanpei.pku.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://yuanpei.pku.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-e69432ba5a51",
     "school": "重庆大学",
     "department": "新闻学院",
@@ -47520,30 +48116,30 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
-    "id": "project-07002bceaa66",
+    "id": "project-d7b944c65b0d",
     "school": "上海交通大学",
-    "department": "媒体与传播学院",
+    "department": "系统生物医学研究院",
     "region": "上海",
     "levels": [
       "985"
     ],
-    "title": "上海交通大学 · 媒体与传播学院",
+    "title": "上海交通大学 · 系统生物医学研究院",
     "tracks": [
-      "建筑土木交通",
-      "新闻传播外语"
+      "医学药学",
+      "理工基础",
+      "建筑土木交通"
     ],
     "qualityFlags": [],
     "timeline": [
       {
         "year": 2026,
-        "count": 5,
+        "count": 4,
         "stages": [
-          "推免报名",
-          "招生简章"
+          "推免报名"
         ],
         "degreeTypes": [
-          "硕士",
-          "博士"
+          "待确认",
+          "直博"
         ],
         "firstPublishedAt": "2026-01-01",
         "lastPublishedAt": "2026-01-01",
@@ -47551,84 +48147,100 @@
         "lastApplicationEnd": "",
         "notices": [
           {
-            "id": "college-fc44e61c3e66",
-            "title": "08 2026.10 上海交通大学2027年硕士研究生招生章程",
+            "id": "college-e5bd55532501",
+            "title": "上海交通大学系统生物医学研究院全国优秀大学生学...",
             "stage": "推免报名",
             "year": 2026,
             "publishedAt": "2026-01-01",
             "applicationStart": "",
             "applicationEnd": "",
             "degreeTypes": [
-              "硕士"
+              "待确认"
             ],
-            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3784",
-            "sourceHost": "yzb.sjtu.edu.cn",
-            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12906.html",
+            "sourceHost": "scsb.sjtu.edu.cn",
+            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
           },
           {
-            "id": "college-58b14fb7563a",
-            "title": "21 2026.09 上海交通大学2027年硕士研究生招生专业目录（校本部）",
+            "id": "college-52e2290fb60b",
+            "title": "上海交通大学系统生物医学研究院全国优秀大学生学...",
             "stage": "推免报名",
             "year": 2026,
             "publishedAt": "2026-01-01",
             "applicationStart": "",
             "applicationEnd": "",
             "degreeTypes": [
-              "硕士"
+              "待确认"
             ],
-            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3772",
-            "sourceHost": "yzb.sjtu.edu.cn",
-            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12890.html",
+            "sourceHost": "scsb.sjtu.edu.cn",
+            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
           },
           {
-            "id": "college-bd77cde55ece",
-            "title": "18 2026.11 上海交通大学2027年博士研究生招生专业目录",
+            "id": "college-4de0fa6b3e1d",
+            "title": "系统生物医学研究院2026级推免研究生（直博生...",
             "stage": "推免报名",
             "year": 2026,
             "publishedAt": "2026-01-01",
             "applicationStart": "",
             "applicationEnd": "",
             "degreeTypes": [
-              "博士"
+              "直博"
             ],
-            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3832",
-            "sourceHost": "yzb.sjtu.edu.cn",
-            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12762.html",
+            "sourceHost": "scsb.sjtu.edu.cn",
+            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
           },
           {
-            "id": "college-ef834e67c9ae",
-            "title": "16 2026.11 上海交通大学2027年博士研究生招生简章 （校本部）",
+            "id": "college-78bffcf937ad",
+            "title": "2026研究生招生宣传及导师介绍",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12893.html",
+            "sourceHost": "scsb.sjtu.edu.cn",
+            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "直博"
+        ],
+        "firstPublishedAt": "2024-01-01",
+        "lastPublishedAt": "2024-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-8f403d5538e8",
+            "title": "> 2024级申请考核制/硕博连读博士研究生招生简章",
             "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
+            "year": 2024,
+            "publishedAt": "2024-01-01",
             "applicationStart": "",
             "applicationEnd": "",
             "degreeTypes": [
-              "博士"
+              "直博"
             ],
-            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3826",
-            "sourceHost": "yzb.sjtu.edu.cn",
-            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
-          },
-          {
-            "id": "college-35362aebf07d",
-            "title": "06 2026.09 上海交通大学2027年“医工交叉平台”博士研究生招生简章",
-            "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "https://yzb.sjtu.edu.cn/post/3766",
-            "sourceHost": "yzb.sjtu.edu.cn",
-            "sourceHomepage": "https://yzb.sjtu.edu.cn/",
-            "departmentHomepage": "https://yzb.sjtu.edu.cn/"
+            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12621.html",
+            "sourceHost": "scsb.sjtu.edu.cn",
+            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
           }
         ]
       }
@@ -47637,29 +48249,28 @@
     "currentSeasonCount": 0,
     "latestPastYear": 2026,
     "noticeCount": 5,
-    "llmStructuredCount": 0,
+    "llmStructuredCount": 1,
     "years": [
-      2026
+      2026,
+      2024
     ],
     "stages": [
       "推免报名",
       "招生简章"
     ],
     "degreeTypes": [
-      "硕士",
-      "博士"
+      "待确认",
+      "直博"
     ],
-    "majors": [
-      "电子信息"
-    ],
+    "majors": [],
     "sourceHosts": [
-      "yzb.sjtu.edu.cn"
+      "scsb.sjtu.edu.cn"
     ],
     "sourceHomepages": [
-      "https://yzb.sjtu.edu.cn/"
+      "https://scsb.sjtu.edu.cn/"
     ],
     "departmentHomepages": [
-      "https://yzb.sjtu.edu.cn/"
+      "https://scsb.sjtu.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -50548,187 +51159,6 @@
     ],
     "departmentHomepages": [
       "https://future.pku.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-c392220b9f41",
-    "school": "北京大学",
-    "department": "元培学院",
-    "region": "北京",
-    "levels": [
-      "985"
-    ],
-    "title": "北京大学 · 元培学院",
-    "tracks": [
-      "计算机/AI",
-      "人文社科"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2025,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2025-01-01",
-        "lastPublishedAt": "2025-01-01",
-        "firstApplicationStart": "2025-04-16",
-        "lastApplicationEnd": "2025-05-08",
-        "notices": [
-          {
-            "id": "college-336f8ed72e5d",
-            "title": "2025年“东亚研究”联合培养项目招生简章-北京大学元培学院",
-            "stage": "招生简章",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "2025-04-16",
-            "applicationEnd": "2025-05-08",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://yuanpei.pku.edu.cn/hzjl/jhxm/lsehz/93yuanpei540702.htm",
-            "sourceHost": "yuanpei.pku.edu.cn",
-            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
-            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2021,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2021-01-01",
-        "lastPublishedAt": "2021-01-01",
-        "firstApplicationStart": "2021-09-15",
-        "lastApplicationEnd": "2021-09-23",
-        "notices": [
-          {
-            "id": "college-608a7afc045d",
-            "title": "北京大学通用人工智能实验班 (北大“通班”) 2021年招生简章",
-            "stage": "招生简章",
-            "year": 2021,
-            "publishedAt": "2021-01-01",
-            "applicationStart": "2021-09-15",
-            "applicationEnd": "2021-09-23",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://yuanpei.pku.edu.cn/jyjx/jxxx/93yuanpei516434.htm",
-            "sourceHost": "yuanpei.pku.edu.cn",
-            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
-            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2020,
-        "count": 1,
-        "stages": [
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2020-01-01",
-        "lastPublishedAt": "2020-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-8603a6049393",
-            "title": "元培学院2020届享有推荐免试研究生初审名单",
-            "stage": "推免报名",
-            "year": 2020,
-            "publishedAt": "2020-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://yuanpei.pku.edu.cn/jyjx/gzzd/93yuanpei497241.htm",
-            "sourceHost": "yuanpei.pku.edu.cn",
-            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
-            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2015,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2015-01-01",
-        "lastPublishedAt": "2015-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-91f50d2e15b5",
-            "title": "元培学院2015招生简章-北京大学元培学院",
-            "stage": "招生简章",
-            "year": 2015,
-            "publishedAt": "2015-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://yuanpei.pku.edu.cn/xwgg/xw/93yuanpei488613.htm",
-            "sourceHost": "yuanpei.pku.edu.cn",
-            "sourceHomepage": "https://yuanpei.pku.edu.cn/",
-            "departmentHomepage": "https://yuanpei.pku.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2025,
-    "noticeCount": 4,
-    "llmStructuredCount": 3,
-    "years": [
-      2025,
-      2021,
-      2020,
-      2015
-    ],
-    "stages": [
-      "招生简章",
-      "推免报名"
-    ],
-    "degreeTypes": [
-      "待确认"
-    ],
-    "majors": [
-      "整合科学",
-      "数据科学",
-      "政治",
-      "经济与哲学",
-      "古生物",
-      "外国语言与外国历史"
-    ],
-    "sourceHosts": [
-      "yuanpei.pku.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://yuanpei.pku.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://yuanpei.pku.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -72000,115 +72430,6 @@
     ],
     "departmentHomepages": [
       "https://www.physics.sjtu.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-d7b944c65b0d",
-    "school": "上海交通大学",
-    "department": "系统生物医学研究院",
-    "region": "上海",
-    "levels": [
-      "985"
-    ],
-    "title": "上海交通大学 · 系统生物医学研究院",
-    "tracks": [
-      "医学药学",
-      "理工基础"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 1,
-        "stages": [
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-78bffcf937ad",
-            "title": "2026研究生招生宣传及导师介绍",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12893.html",
-            "sourceHost": "scsb.sjtu.edu.cn",
-            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
-            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "stages": [
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "直博"
-        ],
-        "firstPublishedAt": "2024-01-01",
-        "lastPublishedAt": "2024-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-8f403d5538e8",
-            "title": "> 2024级申请考核制/硕博连读博士研究生招生简章",
-            "stage": "招生简章",
-            "year": 2024,
-            "publishedAt": "2024-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12621.html",
-            "sourceHost": "scsb.sjtu.edu.cn",
-            "sourceHomepage": "https://scsb.sjtu.edu.cn/",
-            "departmentHomepage": "https://scsb.sjtu.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 2,
-    "llmStructuredCount": 1,
-    "years": [
-      2026,
-      2024
-    ],
-    "stages": [
-      "推免报名",
-      "招生简章"
-    ],
-    "degreeTypes": [
-      "待确认",
-      "直博"
-    ],
-    "majors": [],
-    "sourceHosts": [
-      "scsb.sjtu.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://scsb.sjtu.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://scsb.sjtu.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },

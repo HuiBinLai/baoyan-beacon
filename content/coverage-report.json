@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T16:27:53.549Z",
+  "generatedAt": "2026-12-12T16:37:33.565Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2555,
+    "notices": 2568,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
     "collegeSources": 332,
-    "missingCollegeSources": 86,
+    "missingCollegeSources": 85,
     "llmStructured": 1525,
     "unstructured": 0
   },
@@ -16,10 +16,10 @@
     {
       "school": "中国人民大学",
       "region": "北京",
-      "total": 158,
+      "total": 164,
       "currentYear": 0,
       "recentFiveYears": 0,
-      "departments": 36,
+      "departments": 37,
       "llmStructured": 120,
       "latestDate": "2027-01-01",
       "status": "stale"
@@ -27,7 +27,7 @@
     {
       "school": "北京大学",
       "region": "北京",
-      "total": 528,
+      "total": 529,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 65,
@@ -60,7 +60,7 @@
     {
       "school": "上海交通大学",
       "region": "上海",
-      "total": 370,
+      "total": 375,
       "currentYear": 1,
       "recentFiveYears": 1,
       "departments": 55,
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 253,
+      "total": 254,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -1255,7 +1255,7 @@
       "id": "auto-a7cadbfe4fff",
       "school": "北京大学",
       "department": "元培学院",
-      "total": 4,
+      "total": 5,
       "years": [
         2025,
         2021,
@@ -2295,7 +2295,7 @@
       "id": "auto-85bf429b6613",
       "school": "上海交通大学",
       "department": "海洋学院",
-      "total": 12,
+      "total": 13,
       "years": [
         2026,
         2025
@@ -2460,7 +2460,7 @@
       "id": "auto-fd16084a37e1",
       "school": "上海交通大学",
       "department": "媒体与传播学院",
-      "total": 6,
+      "total": 7,
       "years": [
         2026
       ],
@@ -2668,7 +2668,7 @@
       "id": "auto-e104caede43a",
       "school": "上海交通大学",
       "department": "系统生物医学研究院",
-      "total": 2,
+      "total": 5,
       "years": [
         2026,
         2024
@@ -3209,7 +3209,7 @@
       "id": "auto-ed425466a896",
       "school": "中国科学技术大学",
       "department": "地球化学与行星科学系",
-      "total": 7,
+      "total": 8,
       "years": [
         2026,
         2025,
@@ -4167,10 +4167,13 @@
       "id": "auto-307702a784d0",
       "school": "中国人民大学",
       "department": "电话学院",
-      "total": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "total": 4,
+      "years": [
+        2027,
+        2021
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
     },
     {
       "id": "auto-4ca19c11149e",
@@ -4393,9 +4396,10 @@
       "id": "auto-173f39eab2b3",
       "school": "中国人民大学",
       "department": "应用经济学院",
-      "total": 2,
+      "total": 4,
       "years": [
-        2026
+        2026,
+        2020
       ],
       "latestDate": "2026-01-01",
       "status": "covered"
@@ -4562,7 +4566,6 @@
     "中国科学技术大学天文与空间科学学院科教融合学院 已登记源但暂无候选，需要检查公告页。",
     "中国科学技术大学应用化学与工程学院科教融合学院 已登记源但暂无候选，需要检查公告页。",
     "中国科学技术大学语音及语言信息处理国家工程研究中心 已登记源但暂无候选，需要检查公告页。",
-    "中国人民大学电话学院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学方式联系 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学国际金融学院 已登记源但暂无候选，需要检查公告页。",
     "中国人民大学国际学院 已登记源但暂无候选，需要检查公告页。",
