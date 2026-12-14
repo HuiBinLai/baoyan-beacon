@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:39:28.316Z",
+  "generatedAt": "2026-12-14T14:55:50.279Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -9,11 +9,11 @@
     2022
   ],
   "totals": {
-    "units": 1272,
+    "units": 1274,
     "covered": 798,
     "stale": 12,
-    "missing": 462,
-    "currentSeasonCovered": 150
+    "missing": 464,
+    "currentSeasonCovered": 152
   },
   "units": [
     {
@@ -723,9 +723,9 @@
       "department": "经济学院",
       "sourceName": "北京大学官方院系页面自动发现",
       "sourceUrl": "http://econ.pku.edu.cn/",
-      "total": 7,
+      "total": 8,
       "recentFiveYears": 5,
-      "currentSeason": 1,
+      "currentSeason": 2,
       "years": [
         2027,
         2026,
@@ -733,7 +733,7 @@
         2022,
         2020
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -8126,8 +8126,8 @@
       "department": "车辆与运载学院",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "http://www.svm.tsinghua.edu.cn/",
-      "total": 36,
-      "recentFiveYears": 30,
+      "total": 37,
+      "recentFiveYears": 31,
       "currentSeason": 3,
       "years": [
         2027,
@@ -8188,8 +8188,8 @@
       "department": "工程力学系",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "https://www.tsinghua.edu.cn/yxsz.htm?s=103",
-      "total": 10,
-      "recentFiveYears": 4,
+      "total": 11,
+      "recentFiveYears": 5,
       "currentSeason": 1,
       "years": [
         2027,
@@ -8957,8 +8957,8 @@
       "department": "历史系",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "http://www.lsx.tsinghua.edu.cn/",
-      "total": 8,
-      "recentFiveYears": 8,
+      "total": 9,
+      "recentFiveYears": 9,
       "currentSeason": 0,
       "years": [
         2026,
@@ -10439,12 +10439,13 @@
       "department": "马克思主义学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "http://ma.sjtu.edu.cn/",
-      "total": 16,
-      "recentFiveYears": 12,
+      "total": 17,
+      "recentFiveYears": 13,
       "currentSeason": 4,
       "years": [
         2027,
-        2026
+        2026,
+        2022
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
@@ -10536,9 +10537,9 @@
       "department": "文化创意产业学院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "http://icci.sjtu.edu.cn/",
-      "total": 12,
-      "recentFiveYears": 9,
-      "currentSeason": 2,
+      "total": 17,
+      "recentFiveYears": 13,
+      "currentSeason": 3,
       "years": [
         2041,
         2027,
@@ -10672,14 +10673,16 @@
       "department": "系统生物医学研究院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://scsb.sjtu.edu.cn/",
-      "total": 6,
-      "recentFiveYears": 6,
-      "currentSeason": 0,
+      "total": 14,
+      "recentFiveYears": 12,
+      "currentSeason": 2,
       "years": [
+        2027,
         2026,
+        2025,
         2024
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -10766,11 +10769,12 @@
       "department": "能源研究院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://www.sjtu.edu.cn/yxsz/",
-      "total": 1,
-      "recentFiveYears": 1,
+      "total": 2,
+      "recentFiveYears": 2,
       "currentSeason": 0,
       "years": [
-        2026
+        2026,
+        2022
       ],
       "latestDate": "2026-01-01",
       "status": "covered"
@@ -11168,14 +11172,16 @@
       "department": "统生物医学研究院",
       "sourceName": "上海交通大学官方院系页面自动发现",
       "sourceUrl": "https://www.sjtu.edu.cn/yxsz/",
-      "total": 6,
-      "recentFiveYears": 6,
-      "currentSeason": 0,
+      "total": 14,
+      "recentFiveYears": 12,
+      "currentSeason": 2,
       "years": [
+        2027,
         2026,
+        2025,
         2024
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -12877,6 +12883,19 @@
       "status": "covered"
     },
     {
+      "id": "f4b92449c4",
+      "school": "西安交通大学",
+      "department": "智慧储能学院",
+      "sourceName": "西安交通大学官方院系页面自动发现",
+      "sourceUrl": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2292",
+      "total": 0,
+      "recentFiveYears": 0,
+      "currentSeason": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "69d98157f9",
       "school": "西安交通大学",
       "department": "材料学院",
@@ -13153,6 +13172,19 @@
       "department": "创新港研究院",
       "sourceName": "西安交通大学官方院系页面自动发现",
       "sourceUrl": "https://www.xjtu.edu.cn/zzjg/cxgyjy.htm",
+      "total": 0,
+      "recentFiveYears": 0,
+      "currentSeason": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "78d5827acd",
+      "school": "西安交通大学",
+      "department": "海南国际学院",
+      "sourceName": "西安交通大学官方院系页面自动发现",
+      "sourceUrl": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2291",
       "total": 0,
       "recentFiveYears": 0,
       "currentSeason": 0,
@@ -16259,9 +16291,9 @@
       "department": "生命科学学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://biox.ustc.edu.cn/",
-      "total": 14,
+      "total": 15,
       "recentFiveYears": 12,
-      "currentSeason": 1,
+      "currentSeason": 2,
       "years": [
         2027,
         2026,
@@ -16369,9 +16401,9 @@
       "department": "生物医学工程学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://bme.ustc.edu.cn/",
-      "total": 19,
+      "total": 20,
       "recentFiveYears": 16,
-      "currentSeason": 3,
+      "currentSeason": 4,
       "years": [
         2027,
         2026,
@@ -19548,6 +19580,7 @@
     "西安交通大学机械学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学电气学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学能动学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
+    "西安交通大学智慧储能学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学材料学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学人居学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学生命学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
@@ -19562,6 +19595,7 @@
     "西安交通大学西交米兰学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学国家卓越工程师学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学创新港研究院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
+    "西安交通大学海南国际学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学基础医学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学公共卫生学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",
     "西安交通大学药学院 最近五年暂无招生项目候选，需要补官网/公众号来源。",

@@ -1,5 +1,996 @@
 [
   {
+    "id": "college-3ff79cf9ce9b",
+    "title": "北京大学经济学院2027年“申请-考核制”博士研究生招生说明",
+    "school": "北京大学",
+    "department": "经济学院",
+    "majors": [
+      "应用经济学",
+      "金融",
+      "资源与环境"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "北京",
+    "deadline": "2026-12-25",
+    "publishedAt": "2027-01-01",
+    "sourceName": "北京大学经济学院官方站点",
+    "sourceUrl": "http://econ.pku.edu.cn/tzgg/727a211088ee4252925dc4c3ca20ce86.htm",
+    "sourceHost": "econ.pku.edu.cn",
+    "sourceHomepage": "http://econ.pku.edu.cn/",
+    "departmentHomepage": "http://econ.pku.edu.cn/",
+    "summary": "14 December",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-ed3a080630c1"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "北京大学经济学院2027年“申请-考核制”博士研究生招生说明。14 December。北京大学经济学院 您的浏览器版本过低，请升级到ie10以上或更换Chrome浏览器获得流畅的浏览效果！ 学院首页 学院概况 院长寄语 学院简介 历史沿革 学院架构 联系我们 师资队伍 专职教师 博士后 名誉教授 讲席教授 国富学者 特聘教授 荣退教工 教学培养 项目介绍 通知公告 教学动态 常用下载 联系我们 招生工作 信息公告 本科项目 硕士项目 博士项目 EDBA项目 双学位项目 优秀大学生夏令营 联系我们 科学研究 基础研究 智库建设 科研项目 成果奖励 学术论坛 财经时评 工作论文 研究机构 异地机构 学术刊物 金融工程实验室 国际交流 合作交流 学位项目 交换项目 假期学校 名家讲座 会议论坛 成果感受 学生培养 高端教育 校友中心 校友动态 校友风采 我与经院 校友会 校友卡办理 捐赠与发展 校友平台 校友服务中心 北大主页 | 诚聘英才 | 招生 | English 北大主页 | 诚聘英才 | 招生 | English | 学院概况 院长寄语 学院简介 历史沿革 学院架构 联系我们 师资",
+    "applicationStart": "2026-10-26",
+    "applicationEnd": "2026-12-25",
+    "registrationTime": "三、网上报名 申请人应在2026年10月26日09:00至12月25日17:00内登录北大研招网（网址：https://admission.pku.edu.cn/applications/）进行报名并上传相关材料",
+    "requirements": [
+      "“申请-考核制”申请人须按照《北京大学2027年博士研究生招生简章（校本部）》和经济学院相关要求报名并提交申请材料",
+      "二",
+      "报名基本条件 1.拥护中国共产党的领导",
+      "具有正确的政治方向",
+      "热爱祖国",
+      "品行端正",
+      "遵纪守法",
+      "③获得学士学位满6年（从获得学士学位之日算起到博士生入学之日）的人员，可按照同等学力身份报考（以同等学力身份报考者，须在报考学科、专业或相近研究领域的全国核心期刊上已发表2篇以上学术论文（以第一或第二作者），或已获得省、部级以上与报考学科相关的科研成果奖励（排名前5名）",
+      "3.身心健康状况符合北京大学研究生入学体检要求",
+      "四",
+      "提交报名材料 网上报名成功后",
+      "符合报名条件的人员须在2027年1月4日16:00前提交申请材料"
+    ],
+    "materials": [
+      "“申请-考核制”申请人须按照《北京大学2027年博士研究生招生简章（校本部）》和经济学院相关要求报名并提交申请材料",
+      "三",
+      "网上报名 申请人应在2026年10月26日09:00至12月25日17:00内登录北大研招网（网址：https://admission.pku.edu.cn/applications/）进行报名并上传相关材料",
+      "申请人应当如实填写个人学习情况等网上报名信息并提供真实材料",
+      "学院收到申请人报名材料或报名截止后",
+      "申请人的报名信息一律不作修改",
+      "四",
+      "提交报名材料 网上报名成功后",
+      "符合报名条件的人员须在2027年1月4日16:00前提交申请材料"
+    ],
+    "applicationMethod": "“申请-考核制”申请人须按照《北京大学2027年博士研究生招生简章（校本部）》和经济学院相关要求报名并提交申请材料",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "复试/考核",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-fa8af4e22d56",
+    "title": "上海交通大学国际文化创意产业学院2027年博士研究生招生办法 2026-12-01",
+    "school": "上海交通大学",
+    "department": "文化创意产业学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2027-01-01",
+    "sourceName": "上海交通大学文化创意产业学院官方站点",
+    "sourceUrl": "https://icci.sjtu.edu.cn/announcement/view/2279",
+    "sourceHost": "icci.sjtu.edu.cn",
+    "sourceHomepage": "https://icci.sjtu.edu.cn/",
+    "departmentHomepage": "https://icci.sjtu.edu.cn/",
+    "summary": "文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-4c3c7749c1d7"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交通大学国际文化创意产业学院2027年博士研究生招生办法 2026-12-01。文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "文化创意产业学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-0da315f78f44",
+    "title": "> 上海交通大学系统生物医学研究院2027级申请考核制、硕博连读博士研究生招生简章",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2027-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/13029.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 上海交通大学系统生物医学研究院2027级申请考核制、硕博连读博士研究生招生简章。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-b313c691697d",
+    "title": "> 系统生物医学研究院2027级推免研究生（仅直博生）选拔通知",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "直博",
+    "year": 2027,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2027-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12996.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 系统生物医学研究院2027级推免研究生（仅直博生）选拔通知。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-7e9665b7e854",
+    "title": "生物医学工程学院2027年 博士研究生招生实施办法 2026-12-14",
+    "school": "中国科学技术大学",
+    "department": "生命科学学院",
+    "majors": [
+      "电子信息",
+      "数学",
+      "生物学",
+      "生物医学工程",
+      "临床医学",
+      "生物与医药"
+    ],
+    "type": "推免",
+    "year": 2027,
+    "region": "安徽",
+    "deadline": "2026-12-31",
+    "publishedAt": "2027-01-01",
+    "sourceName": "中国科学技术大学生命科学学院官方站点",
+    "sourceUrl": "https://bme.ustc.edu.cn/2026/1214/c32642a762536/page.htm",
+    "sourceHost": "bme.ustc.edu.cn",
+    "sourceHomepage": "https://bme.ustc.edu.cn/",
+    "departmentHomepage": "https://yz1.ustc.edu.cn/",
+    "summary": "生命科学学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-f5ae471694ec"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "生物医学工程学院2027年 博士研究生招生实施办法 2026-12-14。生命科学学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。生物医学工程学院2027年 博士研究生招生实施办法 网站首页 学院概况 通知公告 教育培养 科学研究 师资队伍 融合发展 招生招聘 党群园地 学生工作 硕士研究生招生 博士研究生招生 人才招聘 首页 招生招聘 博士研究生招生 生物医学工程学院2027年 博士研究生招生实施办法 文章来源：生物医学工程 阅读次数： 10 次 2026-12-14 生物医学工程学院 2027 年 博士研究生招生实施办法 一、总则 为做好本单位 2027 年博士研究生招生工作，根据《中国科学技术大学 2027 年博士研究生招生简章》和《中国科学技术大学 2027 年博士研究生网上报名通告》，结合本单位实际，制定本办法。 本单位成立研究生招生工作领导小组，负责本单位博士招生录取工作，组长由主要负责人担任；组建材料审核小组，负责申请材料审核；组建综合考核小组，负责综合考核。 二、培养目标、招生专业、导师及招生计划 本单位 2027 年博士研究生招生学科（专",
+    "applicationStart": "2026-12-14",
+    "applicationEnd": "2026-12-31",
+    "registrationTime": "四、报名安排 （一）报名及缴费时间 硕博连读网上报名时间： 2026 年 12 月 14 日至 2026 年 12 月 31 日",
+    "requirements": [
+      "生命科学学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求",
+      "考生报考前须先联系招生导师",
+      "了解导师在相应招生方式中是否有招生计划和其他招生要求",
+      "须经导师同意后方可报考",
+      "考生须符合《中国科学技术大学 2027 年博士研究生招生简章》规定的基本条件及相应招生方式",
+      "学位类型",
+      "计划类型的报考条件",
+      "（三）申请材料及提交方式 考生须按报名系统要求上传学校规定的基本材料（材料清单详见学校招生简章）",
+      "系统要求上传的材料将用于材料审核",
+      "请尽量全部上传",
+      "未上传相应材料的",
+      "视为考生不具备相应的能力",
+      "资格或经历"
+    ],
+    "materials": [
+      "组建材料审核小组",
+      "负责申请材料审核",
+      "（三）申请材料及提交方式 考生须按报名系统要求上传学校规定的基本材料（材料清单详见学校招生简章）",
+      "系统要求上传的材料将用于材料审核",
+      "请尽量全部上传",
+      "未上传相应材料的",
+      "视为考生不具备相应的能力",
+      "资格或经历",
+      "请注意： 1. 《专家推荐信》须由申请学科或相近学科的两名正高职称专家通过报名系统所发邮件链接进行签署",
+      "2. 报考定向就业的考生须提供实际工作单位盖章的在职证明（必须至少包含姓名",
+      "性别",
+      "身份证号码",
+      "任职岗位",
+      "是否政府机关工作人员",
+      "单位联系人员及电话等内容）"
+    ],
+    "applicationMethod": "四、报名安排 （一）报名及缴费时间 硕博连读网上报名时间： 2026 年 12 月 14 日至 2026 年 12 月 31 日",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博",
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-377e447f2e52",
+    "title": "14 2026.12 2027年全国硕士研究生招生考试清华大学考点考生须知",
+    "school": "清华大学",
+    "department": "车辆与运载学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "北京",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "清华大学车辆与运载学院官方站点",
+    "sourceUrl": "https://yz.tsinghua.edu.cn/info/1024/3342.htm",
+    "sourceHost": "yz.tsinghua.edu.cn",
+    "sourceHomepage": "https://yz.tsinghua.edu.cn/",
+    "departmentHomepage": "https://www.svm.tsinghua.edu.cn/",
+    "summary": "车辆与运载学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-b69e89812abf"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "14 2026.12 2027年全国硕士研究生招生考试清华大学考点考生须知。车辆与运载学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。2027年全国硕士研究生招生考试清华大学考点考生须知-清华研究生招生网 招生综合信息平台 &#xe61e; EN 招生信息 Admissions 硕士招生 博士招生 港澳台招生 国际招生 政策法规 Policies 信息公开 Info 公开信息 院系信息 Departments Info 网上报名 Apply Now 中国（境内） 中国（港澳台） 国际 International 最新公告 Notice 联系我们 Contact Us 联系方式 监督申诉 招生综合信息平台 EN 最新公告 Notice 首页 → 最新公告 → 正文 14 2026.12 分享 &#xe61a; &#xe600; 2027年全国硕士研究生招生考试清华大学考点考生须知 2027年全国硕士研究生招生考试清华大学考点考生须知.pdf 附件：清华大学考点2027年考生存取包服务和安检须知.pdf 附件【 2027年全国硕士研究生招生考试清华大学考点.p",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "车辆与运载学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "EN 招生信息 Admissions 硕士招生 博士招生 港澳台招生 国际招生 政策法规 Policies 信息公开 Info 公开信息 院系信息 Departments Info 网上报名 Apply Now 中国（境内） 中国（港澳台） 国际 International 最新公告 Notice 联系我们 Contact Us 联系方式 监督申诉 招生综合信息平台 EN 最新公告 Notice 首页 → 最新公告 → 正文 14 2026.12 分享 &#xe61a",
+    "targetStudents": "",
+    "degreeTypes": [
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-58e6e87d71ed",
+    "title": "14 2026.12 2027年全国硕士研究生招生考试清华大学考点考生须知",
+    "school": "清华大学",
+    "department": "工程力学系",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "北京",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "清华大学工程力学系官方站点",
+    "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3342.htm",
+    "sourceHost": "yz.tsinghua.edu.cn",
+    "sourceHomepage": "http://yz.tsinghua.edu.cn/",
+    "departmentHomepage": "http://yz.tsinghua.edu.cn/",
+    "summary": "工程力学系学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-bb7614a9cb75"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "14 2026.12 2027年全国硕士研究生招生考试清华大学考点考生须知。工程力学系学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "工程力学系学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-3ee9ea4051b1",
+    "title": "30 2026.06 清华大学2027年各院系博士生招生简章（不断更新）",
+    "school": "清华大学",
+    "department": "历史系",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "北京",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "清华大学历史系官方站点",
+    "sourceUrl": "https://yz.tsinghua.edu.cn/info/1024/3244.htm",
+    "sourceHost": "yz.tsinghua.edu.cn",
+    "sourceHomepage": "https://yz.tsinghua.edu.cn/",
+    "departmentHomepage": "https://yz.tsinghua.edu.cn/",
+    "summary": "历史系学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-028fe9eefa89"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "30 2026.06 清华大学2027年各院系博士生招生简章（不断更新）。历史系学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。清华大学2027年各院系博士生招生简章（不断更新）-清华研究生招生网 招生综合信息平台 &#xe61e; EN 招生信息 Admissions 硕士招生 博士招生 港澳台招生 国际招生 政策法规 Policies 信息公开 Info 公开信息 院系信息 Departments Info 网上报名 Apply Now 中国（境内） 中国（港澳台） 国际 International 最新公告 Notice 联系我们 Contact Us 联系方式 监督申诉 招生综合信息平台 EN 最新公告 Notice 首页 → 最新公告 → 正文 30 2026.06 分享 &#xe61a; &#xe600; 清华大学2027年各院系博士生招生简章（不断更新） 清华大学2027年各院系博士生招生简章（不断更新） 清华大学2027年各院系博士生招生简章发布地址为： 清华大学研招网（yz.tsinghua.edu.cn）—— 院系信息 ———院系名称——博",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "历史系学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "EN 招生信息 Admissions 硕士招生 博士招生 港澳台招生 国际招生 政策法规 Policies 信息公开 Info 公开信息 院系信息 Departments Info 网上报名 Apply Now 中国（境内） 中国（港澳台） 国际 International 最新公告 Notice 联系我们 Contact Us 联系方式 监督申诉 招生综合信息平台 EN 最新公告 Notice 首页 → 最新公告 → 正文 30 2026.06 分享 &#xe61a",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_page",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-61c552ce3d4f",
+    "title": "通知公告 ｜ 上海交通大学国际文化创意产业学院",
+    "school": "上海交通大学",
+    "department": "文化创意产业学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学文化创意产业学院官方站点",
+    "sourceUrl": "https://icci.sjtu.edu.cn/announcement/view/1918",
+    "sourceHost": "icci.sjtu.edu.cn",
+    "sourceHomepage": "https://icci.sjtu.edu.cn/",
+    "departmentHomepage": "https://icci.sjtu.edu.cn/",
+    "summary": "文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-4c3c7749c1d7"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "通知公告 ｜ 上海交通大学国际文化创意产业学院。文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "文化创意产业学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-d0acf8feb546",
+    "title": "通知公告 ｜ 上海交通大学国际文化创意产业学院",
+    "school": "上海交通大学",
+    "department": "文化创意产业学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学文化创意产业学院官方站点",
+    "sourceUrl": "https://icci.sjtu.edu.cn/announcement/category/29",
+    "sourceHost": "icci.sjtu.edu.cn",
+    "sourceHomepage": "https://icci.sjtu.edu.cn/",
+    "departmentHomepage": "https://icci.sjtu.edu.cn/",
+    "summary": "文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-4c3c7749c1d7"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "通知公告 ｜ 上海交通大学国际文化创意产业学院。文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "文化创意产业学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-5f4d89e3f607",
+    "title": "上海交大-南加州大学文化创意产业学院2026年博士研究生招生办法",
+    "school": "上海交通大学",
+    "department": "文化创意产业学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学文化创意产业学院官方站点",
+    "sourceUrl": "https://icci.sjtu.edu.cn/announcement/view/2041",
+    "sourceHost": "icci.sjtu.edu.cn",
+    "sourceHomepage": "https://icci.sjtu.edu.cn/",
+    "departmentHomepage": "https://icci.sjtu.edu.cn/",
+    "summary": "2025-11-10",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-4c3c7749c1d7"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "上海交大-南加州大学文化创意产业学院2026年博士研究生招生办法。2025-11-10。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "博士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-b5d451f065b0",
+    "title": "通知公告 ｜ 上海交通大学国际文化创意产业学院",
+    "school": "上海交通大学",
+    "department": "文化创意产业学院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学文化创意产业学院官方站点",
+    "sourceUrl": "https://icci.sjtu.edu.cn/announcement",
+    "sourceHost": "icci.sjtu.edu.cn",
+    "sourceHomepage": "https://icci.sjtu.edu.cn/",
+    "departmentHomepage": "https://icci.sjtu.edu.cn/",
+    "summary": "文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-4c3c7749c1d7"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "通知公告 ｜ 上海交通大学国际文化创意产业学院。文化创意产业学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "文化创意产业学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-1a119bff3821",
+    "title": "> 上海交通大学系统生物医学研究院全国优秀大学生学术交流夏令营报名通知",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "夏令营",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12890.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 上海交通大学系统生物医学研究院全国优秀大学生学术交流夏令营报名通知。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "夏令营/研学营",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-fd0436e45404",
+    "title": "> 2026研究生招生宣传及导师介绍",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12893.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 2026研究生招生宣传及导师介绍。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "待确认"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-d7ee1db4c4fb",
+    "title": "> 上海交通大学系统生物医学研究院2026级申请考核制、硕博连读博士研究生招生简章",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12773.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 上海交通大学系统生物医学研究院2026级申请考核制、硕博连读博士研究生招生简章。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-06334b384061",
+    "title": "> 系统生物医学研究院2026级推免研究生（仅直博生）选拔通知",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "直博",
+    "year": 2026,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2026-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12759.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 系统生物医学研究院2026级推免研究生（仅直博生）选拔通知。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-fcf0e109803a",
+    "title": "> 上海交通大学系统生物医学研究院2025级申请考核制、硕博连读博士研究生招生简章",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2025,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2025-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12706.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 上海交通大学系统生物医学研究院2025级申请考核制、硕博连读博士研究生招生简章。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-9ae4485233aa",
+    "title": "> 系统生物医学研究院2024级第二批申请考核制/硕博连读博士研究生招生简章",
+    "school": "上海交通大学",
+    "department": "系统生物医学研究院",
+    "majors": [
+      "待确认"
+    ],
+    "type": "推免",
+    "year": 2024,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2024-01-01",
+    "sourceName": "上海交通大学系统生物医学研究院官方站点",
+    "sourceUrl": "https://scsb.sjtu.edu.cn/EnrolmentInformation/12644.html",
+    "sourceHost": "scsb.sjtu.edu.cn",
+    "sourceHomepage": "https://scsb.sjtu.edu.cn/",
+    "departmentHomepage": "https://scsb.sjtu.edu.cn/",
+    "summary": "系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-e104caede43a"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "> 系统生物医学研究院2024级第二批申请考核制/硕博连读博士研究生招生简章。系统生物医学研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "系统生物医学研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "直博"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "招生简章",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-a3e244608c57",
+    "title": "30 2022.11 关于上海市2023年全国硕士研究生招生考试部分考生考试地点调整等相关事项的通知",
+    "school": "上海交通大学",
+    "department": "马克思主义学院",
+    "majors": [
+      "人工智能"
+    ],
+    "type": "推免",
+    "year": 2022,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2022-01-01",
+    "sourceName": "上海交通大学马克思主义学院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/2949#",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://ma.sjtu.edu.cn/",
+    "summary": "马克思主义学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-b92dddbebf0e"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "30 2022.11 关于上海市2023年全国硕士研究生招生考试部分考生考试地点调整等相关事项的通知。马克思主义学院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "马克思主义学院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
+    "id": "college-c36b3e400fe7",
+    "title": "30 2022.11 关于上海市2023年全国硕士研究生招生考试部分考生考试地点调整等相关事项的通知",
+    "school": "上海交通大学",
+    "department": "能源研究院",
+    "majors": [
+      "人工智能"
+    ],
+    "type": "推免",
+    "year": 2022,
+    "region": "上海",
+    "deadline": "",
+    "publishedAt": "2022-01-01",
+    "sourceName": "上海交通大学能源研究院官方站点",
+    "sourceUrl": "https://yzb.sjtu.edu.cn/post/3300#",
+    "sourceHost": "yzb.sjtu.edu.cn",
+    "sourceHomepage": "https://yzb.sjtu.edu.cn/",
+    "departmentHomepage": "https://yzb.sjtu.edu.cn/",
+    "summary": "能源研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。",
+    "tags": [
+      "985",
+      "官方域名",
+      "学院官网",
+      "补漏",
+      "auto-c7a0a0d2fe64"
+    ],
+    "confidence": "auto",
+    "sourceExcerpt": "30 2022.11 关于上海市2023年全国硕士研究生招生考试部分考生考试地点调整等相关事项的通知。能源研究院学院官网补漏发现的推免相关官方信息，请复核报名时间、项目类型和申请要求。。",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "registrationTime": "",
+    "requirements": [
+      "能源研究院学院官网补漏发现的推免相关官方信息",
+      "请复核报名时间",
+      "项目类型和申请要求"
+    ],
+    "materials": [],
+    "applicationMethod": "",
+    "targetStudents": "",
+    "degreeTypes": [
+      "硕士"
+    ],
+    "structuredStatus": "heuristic_title",
+    "structuredAt": "2026-12-14",
+    "noticeStage": "推免报名",
+    "classifiedAt": "2026-12-14"
+  },
+  {
     "id": "college-b0f7cc66fe87",
     "title": "中国人民银行金融研究所—中国人民大学2027年联合培养博士研究生招生简章",
     "school": "中国人民大学",

@@ -7995,6 +7995,19 @@
     "priority": 8
   },
   {
+    "id": "f4b92449c4",
+    "school": "西安交通大学",
+    "department": "智慧储能学院",
+    "aliases": [
+      "智慧储能学院"
+    ],
+    "sourceName": "西安交通大学官方院系页面自动发现",
+    "sourceUrl": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2292",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 9,
+    "priority": 8
+  },
+  {
     "id": "69d98157f9",
     "school": "西安交通大学",
     "department": "材料学院",
@@ -8253,6 +8266,19 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 9,
     "priority": 36
+  },
+  {
+    "id": "78d5827acd",
+    "school": "西安交通大学",
+    "department": "海南国际学院",
+    "aliases": [
+      "海南国际学院"
+    ],
+    "sourceName": "西安交通大学官方院系页面自动发现",
+    "sourceUrl": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2291",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 9,
+    "priority": 37
   },
   {
     "id": "cd389b20ca",

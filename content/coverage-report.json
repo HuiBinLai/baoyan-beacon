@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T14:39:27.455Z",
+  "generatedAt": "2026-12-14T14:55:49.154Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2568,
+    "notices": 2588,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -27,7 +27,7 @@
     {
       "school": "北京大学",
       "region": "北京",
-      "total": 529,
+      "total": 530,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 65,
@@ -38,7 +38,7 @@
     {
       "school": "清华大学",
       "region": "北京",
-      "total": 261,
+      "total": 264,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 57,
@@ -60,7 +60,7 @@
     {
       "school": "上海交通大学",
       "region": "上海",
-      "total": 375,
+      "total": 390,
       "currentYear": 1,
       "recentFiveYears": 1,
       "departments": 55,
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 254,
+      "total": 255,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -758,13 +758,14 @@
       "id": "auto-ed3a080630c1",
       "school": "北京大学",
       "department": "经济学院",
-      "total": 5,
+      "total": 6,
       "years": [
+        2027,
         2026,
         2024,
         2022
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -1323,7 +1324,7 @@
       "id": "auto-b69e89812abf",
       "school": "清华大学",
       "department": "车辆与运载学院",
-      "total": 33,
+      "total": 34,
       "years": [
         2027,
         2026,
@@ -1342,7 +1343,7 @@
       "id": "auto-5cbcf2779070",
       "school": "清华大学",
       "department": "城市规划系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1372,7 +1373,7 @@
       "id": "auto-5109aead1d1f",
       "school": "清华大学",
       "department": "创新创业与战略系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1409,7 +1410,7 @@
       "id": "auto-bb7614a9cb75",
       "school": "清华大学",
       "department": "工程力学系",
-      "total": 10,
+      "total": 11,
       "years": [
         2027,
         2026,
@@ -1432,7 +1433,7 @@
       "id": "auto-8a1555af8482",
       "school": "清华大学",
       "department": "工业设计系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1533,7 +1534,7 @@
       "id": "auto-87c7396982c6",
       "school": "清华大学",
       "department": "海洋工程系",
-      "total": 7,
+      "total": 8,
       "years": [
         2026,
         2025,
@@ -1546,7 +1547,7 @@
       "id": "auto-efdb96c10431",
       "school": "清华大学",
       "department": "航天航空学院",
-      "total": 46,
+      "total": 48,
       "years": [
         2027,
         2026,
@@ -1588,7 +1589,7 @@
       "id": "auto-bf42dc3e4524",
       "school": "清华大学",
       "department": "环境可持续系统管理系",
-      "total": 47,
+      "total": 49,
       "years": [
         2027,
         2026,
@@ -1634,7 +1635,7 @@
       "id": "auto-65fa30f29b89",
       "school": "清华大学",
       "department": "绘画系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1653,7 +1654,7 @@
       "id": "auto-a3c948275aed",
       "school": "清华大学",
       "department": "机械工程系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1717,7 +1718,7 @@
       "id": "auto-953493a80c78",
       "school": "清华大学",
       "department": "建筑系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1736,7 +1737,7 @@
       "id": "auto-851f2806c378",
       "school": "清华大学",
       "department": "交通工程系",
-      "total": 7,
+      "total": 8,
       "years": [
         2026,
         2025,
@@ -1783,7 +1784,7 @@
       "id": "auto-bc1946012103",
       "school": "清华大学",
       "department": "景观学系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -1819,7 +1820,7 @@
       "id": "auto-028fe9eefa89",
       "school": "清华大学",
       "department": "历史系",
-      "total": 43,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -1851,7 +1852,7 @@
       "id": "auto-388aae5c16fb",
       "school": "清华大学",
       "department": "能源与动力工程系",
-      "total": 42,
+      "total": 44,
       "years": [
         2027,
         2026,
@@ -2023,7 +2024,7 @@
       "id": "auto-64e39c01d19b",
       "school": "清华大学",
       "department": "信息国家研究中心",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -2116,7 +2117,7 @@
       "id": "auto-227e1862dcde",
       "school": "清华大学",
       "department": "艺术史论系",
-      "total": 7,
+      "total": 8,
       "years": [
         2026,
         2025,
@@ -2166,7 +2167,7 @@
       "id": "auto-b8365efed3cc",
       "school": "清华大学",
       "department": "中国语言文学系",
-      "total": 40,
+      "total": 42,
       "years": [
         2027,
         2026,
@@ -2307,7 +2308,7 @@
       "id": "auto-a6176ddbcf96",
       "school": "上海交通大学",
       "department": "海洋研究院",
-      "total": 37,
+      "total": 38,
       "years": [
         2026,
         2025,
@@ -2448,10 +2449,11 @@
       "id": "auto-b92dddbebf0e",
       "school": "上海交通大学",
       "department": "马克思主义学院",
-      "total": 14,
+      "total": 15,
       "years": [
         2027,
-        2026
+        2026,
+        2022
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
@@ -2482,9 +2484,10 @@
       "id": "auto-c7a0a0d2fe64",
       "school": "上海交通大学",
       "department": "能源研究院",
-      "total": 2,
+      "total": 3,
       "years": [
-        2026
+        2026,
+        2022
       ],
       "latestDate": "2026-05-11",
       "status": "covered"
@@ -2653,7 +2656,7 @@
       "id": "auto-4c3c7749c1d7",
       "school": "上海交通大学",
       "department": "文化创意产业学院",
-      "total": 11,
+      "total": 16,
       "years": [
         2041,
         2027,
@@ -2668,12 +2671,14 @@
       "id": "auto-e104caede43a",
       "school": "上海交通大学",
       "department": "系统生物医学研究院",
-      "total": 5,
+      "total": 13,
       "years": [
+        2027,
         2026,
+        2025,
         2024
       ],
-      "latestDate": "2026-01-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -3869,7 +3874,7 @@
       "id": "auto-f5ae471694ec",
       "school": "中国科学技术大学",
       "department": "生命科学学院",
-      "total": 12,
+      "total": 13,
       "years": [
         2027,
         2026,
