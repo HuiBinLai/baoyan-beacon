@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:55:50.279Z",
+  "generatedAt": "2026-12-15T20:52:42.648Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -16401,9 +16401,9 @@
       "department": "生物医学工程学院",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://bme.ustc.edu.cn/",
-      "total": 20,
+      "total": 21,
       "recentFiveYears": 16,
-      "currentSeason": 4,
+      "currentSeason": 5,
       "years": [
         2027,
         2026,

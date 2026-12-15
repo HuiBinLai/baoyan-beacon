@@ -38024,6 +38024,252 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-bb648483e298",
+    "school": "中国科学技术大学",
+    "department": "生物医学工程学院",
+    "region": "安徽",
+    "levels": [
+      "985"
+    ],
+    "title": "中国科学技术大学 · 生物医学工程学院",
+    "tracks": [
+      "医学药学",
+      "理工基础"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 3,
+        "stages": [
+          "推免报名",
+          "预推免"
+        ],
+        "degreeTypes": [
+          "直博",
+          "硕士"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "2026-12-14",
+        "lastApplicationEnd": "2026-12-31",
+        "notices": [
+          {
+            "id": "college-912914f3f127",
+            "title": "生物医学工程学院2027年 博士研究生招生实施办法 2026-12-14",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "2026-12-14",
+            "applicationEnd": "2026-12-31",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "http://bme.ustc.edu.cn/2026/1214/c28110a762538/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "http://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://bme.ustc.edu.cn/"
+          },
+          {
+            "id": "college-78e9a49a722e",
+            "title": "2027年生物医学工程学院推免生（含直博生）预报名的通知 2026-09-02",
+            "stage": "预推免",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博",
+              "硕士"
+            ],
+            "sourceUrl": "https://bme.ustc.edu.cn/2026/0902/c28139a751858/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "https://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://bme.ustc.edu.cn/"
+          },
+          {
+            "id": "college-716a7bea2015",
+            "title": "2027年生物医学工程学院推免生（含直博生）预报名的通知 2026-09-02",
+            "stage": "预推免",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "http://bme.ustc.edu.cn/2026/0902/c28110a751858/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "http://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://bme.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "stages": [
+          "推免",
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "博士",
+          "硕士"
+        ],
+        "firstPublishedAt": "2024-01-01",
+        "lastPublishedAt": "2024-01-01",
+        "firstApplicationStart": "2024-04-01",
+        "lastApplicationEnd": "2024-04-03",
+        "notices": [
+          {
+            "id": "college-8deeddb624d8",
+            "title": "生命科学与医学部生物医学工程学院2024年硕士研究生招生调剂公告 2024-03-19",
+            "stage": "推免",
+            "year": 2024,
+            "publishedAt": "2024-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士",
+              "硕士"
+            ],
+            "sourceUrl": "https://bme.ustc.edu.cn/2024/0319/c28141a633013/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "https://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://yz1.ustc.edu.cn/"
+          },
+          {
+            "id": "college-223da60406b3",
+            "title": "生物医学工程学院2024年博士研究生招生考核工作方案 2024-04-23",
+            "stage": "复试/考核",
+            "year": 2024,
+            "publishedAt": "2024-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士",
+              "硕士"
+            ],
+            "sourceUrl": "https://bme.ustc.edu.cn/2024/0423/c32642a639152/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "https://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://yz1.ustc.edu.cn/"
+          },
+          {
+            "id": "college-907c39fdc47e",
+            "title": "生物医学工程学院2024年硕士研究生招生调剂简章 2024-03-28",
+            "stage": "推免",
+            "year": 2024,
+            "publishedAt": "2024-01-01",
+            "applicationStart": "2024-04-01",
+            "applicationEnd": "2024-04-03",
+            "degreeTypes": [
+              "博士",
+              "硕士"
+            ],
+            "sourceUrl": "https://bme.ustc.edu.cn/2024/0328/c28141a634299/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "https://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://yz1.ustc.edu.cn/"
+          },
+          {
+            "id": "college-3d77bb03e901",
+            "title": "生物医学工程学院2024年硕士研究生招生复试工作方案 2024-03-18",
+            "stage": "复试/考核",
+            "year": 2024,
+            "publishedAt": "2024-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士",
+              "硕士"
+            ],
+            "sourceUrl": "https://bme.ustc.edu.cn/2024/0318/c28141a632908/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "https://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://yz1.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "count": 1,
+        "stages": [
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "博士",
+          "硕士"
+        ],
+        "firstPublishedAt": "2023-01-01",
+        "lastPublishedAt": "2023-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-ee90bb67048f",
+            "title": "2023年生物医学工程学院博士研究生招生考核工作方案 2023-04-20",
+            "stage": "复试/考核",
+            "year": 2023,
+            "publishedAt": "2023-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士",
+              "硕士"
+            ],
+            "sourceUrl": "https://bme.ustc.edu.cn/2023/0420/c32642a599920/page.htm",
+            "sourceHost": "bme.ustc.edu.cn",
+            "sourceHomepage": "https://bme.ustc.edu.cn/",
+            "departmentHomepage": "https://yz1.ustc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 3,
+    "latestPastYear": 2024,
+    "noticeCount": 8,
+    "llmStructuredCount": 5,
+    "years": [
+      2027,
+      2024,
+      2023
+    ],
+    "stages": [
+      "推免报名",
+      "预推免",
+      "推免",
+      "复试/考核"
+    ],
+    "degreeTypes": [
+      "直博",
+      "硕士",
+      "博士"
+    ],
+    "majors": [
+      "电子信息",
+      "数学",
+      "生物学",
+      "生物医学工程",
+      "临床医学",
+      "生物与医药",
+      "仪器仪表工程"
+    ],
+    "sourceHosts": [
+      "bme.ustc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "http://bme.ustc.edu.cn/",
+      "https://bme.ustc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://bme.ustc.edu.cn/",
+      "https://yz1.ustc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-5ed4b9dd17d2",
     "school": "北京大学",
     "department": "北京大学校级/待分院",
@@ -41237,231 +41483,6 @@
       "https://bme.ustc.edu.cn/"
     ],
     "departmentHomepages": [
-      "https://yz1.ustc.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-bb648483e298",
-    "school": "中国科学技术大学",
-    "department": "生物医学工程学院",
-    "region": "安徽",
-    "levels": [
-      "985"
-    ],
-    "title": "中国科学技术大学 · 生物医学工程学院",
-    "tracks": [
-      "医学药学",
-      "理工基础"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2027,
-        "count": 2,
-        "stages": [
-          "预推免"
-        ],
-        "degreeTypes": [
-          "直博",
-          "硕士"
-        ],
-        "firstPublishedAt": "2027-01-01",
-        "lastPublishedAt": "2027-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-78e9a49a722e",
-            "title": "2027年生物医学工程学院推免生（含直博生）预报名的通知 2026-09-02",
-            "stage": "预推免",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "直博",
-              "硕士"
-            ],
-            "sourceUrl": "https://bme.ustc.edu.cn/2026/0902/c28139a751858/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "https://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://bme.ustc.edu.cn/"
-          },
-          {
-            "id": "college-716a7bea2015",
-            "title": "2027年生物医学工程学院推免生（含直博生）预报名的通知 2026-09-02",
-            "stage": "预推免",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "直博"
-            ],
-            "sourceUrl": "http://bme.ustc.edu.cn/2026/0902/c28110a751858/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "http://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://bme.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2024,
-        "count": 4,
-        "stages": [
-          "推免",
-          "复试/考核"
-        ],
-        "degreeTypes": [
-          "博士",
-          "硕士"
-        ],
-        "firstPublishedAt": "2024-01-01",
-        "lastPublishedAt": "2024-01-01",
-        "firstApplicationStart": "2024-04-01",
-        "lastApplicationEnd": "2024-04-03",
-        "notices": [
-          {
-            "id": "college-8deeddb624d8",
-            "title": "生命科学与医学部生物医学工程学院2024年硕士研究生招生调剂公告 2024-03-19",
-            "stage": "推免",
-            "year": 2024,
-            "publishedAt": "2024-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士",
-              "硕士"
-            ],
-            "sourceUrl": "https://bme.ustc.edu.cn/2024/0319/c28141a633013/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "https://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://yz1.ustc.edu.cn/"
-          },
-          {
-            "id": "college-223da60406b3",
-            "title": "生物医学工程学院2024年博士研究生招生考核工作方案 2024-04-23",
-            "stage": "复试/考核",
-            "year": 2024,
-            "publishedAt": "2024-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士",
-              "硕士"
-            ],
-            "sourceUrl": "https://bme.ustc.edu.cn/2024/0423/c32642a639152/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "https://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://yz1.ustc.edu.cn/"
-          },
-          {
-            "id": "college-907c39fdc47e",
-            "title": "生物医学工程学院2024年硕士研究生招生调剂简章 2024-03-28",
-            "stage": "推免",
-            "year": 2024,
-            "publishedAt": "2024-01-01",
-            "applicationStart": "2024-04-01",
-            "applicationEnd": "2024-04-03",
-            "degreeTypes": [
-              "博士",
-              "硕士"
-            ],
-            "sourceUrl": "https://bme.ustc.edu.cn/2024/0328/c28141a634299/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "https://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://yz1.ustc.edu.cn/"
-          },
-          {
-            "id": "college-3d77bb03e901",
-            "title": "生物医学工程学院2024年硕士研究生招生复试工作方案 2024-03-18",
-            "stage": "复试/考核",
-            "year": 2024,
-            "publishedAt": "2024-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士",
-              "硕士"
-            ],
-            "sourceUrl": "https://bme.ustc.edu.cn/2024/0318/c28141a632908/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "https://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://yz1.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2023,
-        "count": 1,
-        "stages": [
-          "复试/考核"
-        ],
-        "degreeTypes": [
-          "博士",
-          "硕士"
-        ],
-        "firstPublishedAt": "2023-01-01",
-        "lastPublishedAt": "2023-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-ee90bb67048f",
-            "title": "2023年生物医学工程学院博士研究生招生考核工作方案 2023-04-20",
-            "stage": "复试/考核",
-            "year": 2023,
-            "publishedAt": "2023-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "博士",
-              "硕士"
-            ],
-            "sourceUrl": "https://bme.ustc.edu.cn/2023/0420/c32642a599920/page.htm",
-            "sourceHost": "bme.ustc.edu.cn",
-            "sourceHomepage": "https://bme.ustc.edu.cn/",
-            "departmentHomepage": "https://yz1.ustc.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "已发现",
-    "currentSeasonCount": 2,
-    "latestPastYear": 2024,
-    "noticeCount": 7,
-    "llmStructuredCount": 5,
-    "years": [
-      2027,
-      2024,
-      2023
-    ],
-    "stages": [
-      "预推免",
-      "推免",
-      "复试/考核"
-    ],
-    "degreeTypes": [
-      "直博",
-      "硕士",
-      "博士"
-    ],
-    "majors": [
-      "生物医学工程",
-      "电子信息",
-      "仪器仪表工程",
-      "生物与医药"
-    ],
-    "sourceHosts": [
-      "bme.ustc.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://bme.ustc.edu.cn/",
-      "http://bme.ustc.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://bme.ustc.edu.cn/",
       "https://yz1.ustc.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
