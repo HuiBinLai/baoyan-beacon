@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T14:37:52.740Z",
+  "generatedAt": "2026-12-17T07:32:41.599Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2605,
+    "notices": 2607,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 258,
+      "total": 260,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -3202,7 +3202,7 @@
       "id": "auto-451c22be0d9d",
       "school": "中国科学技术大学",
       "department": "大尺度火灾国际联合研究中心",
-      "total": 8,
+      "total": 9,
       "years": [
         2026,
         2023,
@@ -3282,12 +3282,12 @@
       "id": "auto-fc7a42331490",
       "school": "中国科学技术大学",
       "department": "分子生物学与细胞生物学系",
-      "total": 2,
+      "total": 3,
       "years": [
         2026,
         2025
       ],
-      "latestDate": "2026-01-04",
+      "latestDate": "2026-05-01",
       "status": "covered"
     },
     {

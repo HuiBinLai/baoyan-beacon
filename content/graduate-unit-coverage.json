@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:37:53.896Z",
+  "generatedAt": "2026-12-17T07:32:43.182Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -17350,13 +17350,13 @@
       "department": "分子生物学与细胞生物学系",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://biox.ustc.edu.cn/",
-      "total": 1,
-      "recentFiveYears": 1,
+      "total": 2,
+      "recentFiveYears": 2,
       "currentSeason": 0,
       "years": [
         2026
       ],
-      "latestDate": "2026-01-04",
+      "latestDate": "2026-05-01",
       "status": "covered"
     },
     {
@@ -17912,8 +17912,8 @@
       "department": "大尺度火灾国际联合研究中心",
       "sourceName": "中国科学技术大学官方院系页面自动发现",
       "sourceUrl": "https://www.ustc.edu.cn/yxjs.htm",
-      "total": 4,
-      "recentFiveYears": 4,
+      "total": 5,
+      "recentFiveYears": 5,
       "currentSeason": 0,
       "years": [
         2026
