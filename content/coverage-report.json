@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T06:12:23.231Z",
+  "generatedAt": "2026-12-20T06:17:21.876Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2607,
+    "notices": 2801,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
-    "collegeSources": 334,
-    "missingCollegeSources": 87,
+    "collegeSources": 375,
+    "missingCollegeSources": 110,
     "llmStructured": 1525,
     "unstructured": 0
   },
@@ -38,7 +38,7 @@
     {
       "school": "清华大学",
       "region": "北京",
-      "total": 264,
+      "total": 266,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 57,
@@ -49,21 +49,21 @@
     {
       "school": "复旦大学",
       "region": "上海",
-      "total": 36,
+      "total": 220,
       "currentYear": 0,
       "recentFiveYears": 0,
-      "departments": 18,
+      "departments": 36,
       "llmStructured": 30,
-      "latestDate": "2026-09-22",
+      "latestDate": "2027-01-01",
       "status": "stale"
     },
     {
       "school": "上海交通大学",
       "region": "上海",
-      "total": 401,
+      "total": 406,
       "currentYear": 1,
       "recentFiveYears": 1,
-      "departments": 55,
+      "departments": 56,
       "llmStructured": 159,
       "latestDate": "2041-01-01",
       "status": "covered"
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 260,
+      "total": 263,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -1321,10 +1321,436 @@
       "status": "covered"
     },
     {
+      "id": "auto-1d39440d60c4",
+      "school": "复旦大学",
+      "department": "大气与海洋科学系",
+      "total": 42,
+      "years": [
+        2027,
+        2026,
+        2025,
+        2024,
+        2023
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-c289af8c15da",
+      "school": "复旦大学",
+      "department": "党委教师工作部",
+      "total": 16,
+      "years": [
+        2027,
+        2026,
+        2019
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-7874c5c19a98",
+      "school": "复旦大学",
+      "department": "党委统战部",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-9fbf2ee1afa0",
+      "school": "复旦大学",
+      "department": "党委宣传部",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-7871370f7f2b",
+      "school": "复旦大学",
+      "department": "党委组织部",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-123647a3c2d5",
+      "school": "复旦大学",
+      "department": "法学院",
+      "total": 22,
+      "years": [
+        2027,
+        2026,
+        2025,
+        2024
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-5b617cf7f25f",
+      "school": "复旦大学",
+      "department": "法医学与法庭科学学院",
+      "total": 1,
+      "years": [
+        2026
+      ],
+      "latestDate": "2026-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-679f6070241a",
+      "school": "复旦大学",
+      "department": "高分子科学系",
+      "total": 3,
+      "years": [
+        2027
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-c9ecc1b2a166",
+      "school": "复旦大学",
+      "department": "管理学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-2db4d76c8687",
+      "school": "复旦大学",
+      "department": "国际传播与全球领导力学院",
+      "total": 1,
+      "years": [
+        2027
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-e11a3cb5911d",
+      "school": "复旦大学",
+      "department": "国际金融学院",
+      "total": 2,
+      "years": [
+        2026
+      ],
+      "latestDate": "2026-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-35195e66990f",
+      "school": "复旦大学",
+      "department": "国际文化交流学院",
+      "total": 5,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-d6ff1e68fa92",
+      "school": "复旦大学",
+      "department": "国家临床医学研究中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-576e75a74a2d",
+      "school": "复旦大学",
+      "department": "国家数学中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-3bcae3e270ae",
+      "school": "复旦大学",
+      "department": "国家制造业创新中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-3f0d6e20ccdc",
+      "school": "复旦大学",
+      "department": "航空航天系",
+      "total": 14,
+      "years": [
+        2025,
+        2024
+      ],
+      "latestDate": "2025-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-ab5454b01913",
+      "school": "复旦大学",
+      "department": "华山临床医学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-1945c86b0517",
+      "school": "复旦大学",
+      "department": "化学系",
+      "total": 2,
+      "years": [
+        2027
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-c8351938615f",
+      "school": "复旦大学",
+      "department": "集成电路与微纳电子创新学院",
+      "total": 10,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-060f794462e7",
+      "school": "复旦大学",
+      "department": "教育部工程研究中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-9624af597119",
+      "school": "复旦大学",
+      "department": "教育部前沿科学中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-2fa7a79592e8",
+      "school": "复旦大学",
+      "department": "科学技术研究院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-0ab0e5ffc9be",
+      "school": "复旦大学",
+      "department": "口腔医学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-5d8c6d313b9e",
+      "school": "复旦大学",
+      "department": "旅游学系",
+      "total": 8,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-113534e7bcd5",
+      "school": "复旦大学",
+      "department": "上海高校E-研究院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-f25e956f557e",
+      "school": "复旦大学",
+      "department": "上海工程技术研究中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-c3293e915145",
+      "school": "复旦大学",
+      "department": "上海全球南方学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-5b92aaa46b6d",
+      "school": "复旦大学",
+      "department": "上海医学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-0b3e5065e623",
+      "school": "复旦大学",
+      "department": "社会发展与公共政策学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-e489d3f1ea8f",
+      "school": "复旦大学",
+      "department": "生命科学学院",
+      "total": 3,
+      "years": [
+        2027
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-00d9ea619970",
+      "school": "复旦大学",
+      "department": "生物医学工程与技术创新学院",
+      "total": 4,
+      "years": [
+        2026
+      ],
+      "latestDate": "2026-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-1f12112dff29",
+      "school": "复旦大学",
+      "department": "省部共建协同创新中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-40d3242c13e0",
+      "school": "复旦大学",
+      "department": "实验示范中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-2e6b78486517",
+      "school": "复旦大学",
+      "department": "体育教学部",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-63cc0ce0b780",
+      "school": "复旦大学",
+      "department": "微电子学院",
+      "total": 17,
+      "years": [
+        2026,
+        2025,
+        2024
+      ],
+      "latestDate": "2026-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-816c4d5a2287",
+      "school": "复旦大学",
+      "department": "文物与博物馆学系",
+      "total": 9,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-e2827c090409",
+      "school": "复旦大学",
+      "department": "现代物理研究所/核科学与技术系",
+      "total": 13,
+      "years": [
+        2027,
+        2026,
+        2025,
+        2021,
+        2019
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-f736aac3c9fa",
+      "school": "复旦大学",
+      "department": "新农村发展研究院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-cf9397ac4ce3",
+      "school": "复旦大学",
+      "department": "智能机器人与先进制造创新学院",
+      "total": 12,
+      "years": [
+        2027,
+        2026
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "auto-add2d5bf3afe",
+      "school": "复旦大学",
+      "department": "中山临床医学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-ee3fca149747",
+      "school": "复旦大学",
+      "department": "卓越工程师学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-b69e89812abf",
       "school": "清华大学",
       "department": "车辆与运载学院",
-      "total": 34,
+      "total": 35,
       "years": [
         2027,
         2026,
@@ -1343,7 +1769,7 @@
       "id": "auto-5cbcf2779070",
       "school": "清华大学",
       "department": "城市规划系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1373,7 +1799,7 @@
       "id": "auto-5109aead1d1f",
       "school": "清华大学",
       "department": "创新创业与战略系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1410,7 +1836,7 @@
       "id": "auto-bb7614a9cb75",
       "school": "清华大学",
       "department": "工程力学系",
-      "total": 11,
+      "total": 12,
       "years": [
         2027,
         2026,
@@ -1433,7 +1859,7 @@
       "id": "auto-8a1555af8482",
       "school": "清华大学",
       "department": "工业设计系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1534,7 +1960,7 @@
       "id": "auto-87c7396982c6",
       "school": "清华大学",
       "department": "海洋工程系",
-      "total": 8,
+      "total": 9,
       "years": [
         2026,
         2025,
@@ -1547,7 +1973,7 @@
       "id": "auto-efdb96c10431",
       "school": "清华大学",
       "department": "航天航空学院",
-      "total": 48,
+      "total": 49,
       "years": [
         2027,
         2026,
@@ -1589,7 +2015,7 @@
       "id": "auto-bf42dc3e4524",
       "school": "清华大学",
       "department": "环境可持续系统管理系",
-      "total": 49,
+      "total": 50,
       "years": [
         2027,
         2026,
@@ -1635,7 +2061,7 @@
       "id": "auto-65fa30f29b89",
       "school": "清华大学",
       "department": "绘画系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1654,7 +2080,7 @@
       "id": "auto-a3c948275aed",
       "school": "清华大学",
       "department": "机械工程系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1718,7 +2144,7 @@
       "id": "auto-953493a80c78",
       "school": "清华大学",
       "department": "建筑系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1737,7 +2163,7 @@
       "id": "auto-851f2806c378",
       "school": "清华大学",
       "department": "交通工程系",
-      "total": 8,
+      "total": 9,
       "years": [
         2026,
         2025,
@@ -1784,7 +2210,7 @@
       "id": "auto-bc1946012103",
       "school": "清华大学",
       "department": "景观学系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -1820,7 +2246,7 @@
       "id": "auto-028fe9eefa89",
       "school": "清华大学",
       "department": "历史系",
-      "total": 45,
+      "total": 46,
       "years": [
         2027,
         2026,
@@ -1852,7 +2278,7 @@
       "id": "auto-388aae5c16fb",
       "school": "清华大学",
       "department": "能源与动力工程系",
-      "total": 44,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -2024,7 +2450,7 @@
       "id": "auto-64e39c01d19b",
       "school": "清华大学",
       "department": "信息国家研究中心",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -2117,7 +2543,7 @@
       "id": "auto-227e1862dcde",
       "school": "清华大学",
       "department": "艺术史论系",
-      "total": 8,
+      "total": 9,
       "years": [
         2026,
         2025,
@@ -2167,7 +2593,7 @@
       "id": "auto-b8365efed3cc",
       "school": "清华大学",
       "department": "中国语言文学系",
-      "total": 42,
+      "total": 43,
       "years": [
         2027,
         2026,
@@ -2238,7 +2664,7 @@
       "id": "auto-a33482cdb1bf",
       "school": "上海交通大学",
       "department": "电气工程学院",
-      "total": 17,
+      "total": 19,
       "years": [
         2027,
         2026,
@@ -2420,9 +2846,10 @@
       "id": "auto-0cdf797feff4",
       "school": "上海交通大学",
       "department": "空天科学技术研究院",
-      "total": 1,
+      "total": 3,
       "years": [
-        2026
+        2026,
+        2022
       ],
       "latestDate": "2026-05-11",
       "status": "covered"
@@ -2674,7 +3101,7 @@
       "id": "auto-4c3c7749c1d7",
       "school": "上海交通大学",
       "department": "文化创意产业学院",
-      "total": 18,
+      "total": 19,
       "years": [
         2041,
         2027,
@@ -3738,7 +4165,7 @@
       "id": "auto-d70adc3312c0",
       "school": "中国科学技术大学",
       "department": "纳米技术与纳米仿生学院",
-      "total": 6,
+      "total": 9,
       "years": [
         2027,
         2026,
@@ -3752,9 +4179,10 @@
       "id": "auto-34aac3c8b044",
       "school": "中国科学技术大学",
       "department": "纳米技术与纳米仿生学院科教融合学院",
-      "total": 3,
+      "total": 6,
       "years": [
         2027,
+        2026,
         2024
       ],
       "latestDate": "2027-01-01",
@@ -4520,6 +4948,29 @@
     "北京大学医学部 已登记源但暂无候选，需要检查公告页。",
     "北京大学医学人文学院 已登记源但暂无候选，需要检查公告页。",
     "北京大学艺术学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学党委统战部 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学党委宣传部 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学党委组织部 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学管理学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学国家临床医学研究中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学国家数学中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学国家制造业创新中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学华山临床医学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学教育部工程研究中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学教育部前沿科学中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学科学技术研究院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学口腔医学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学上海高校E-研究院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学上海工程技术研究中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学上海全球南方学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学上海医学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学社会发展与公共政策学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学省部共建协同创新中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学实验示范中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学体育教学部 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学新农村发展研究院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学中山临床医学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学卓越工程师学院 已登记源但暂无候选，需要检查公告页。",
     "清华大学工业工程系 已登记源但暂无候选，需要检查公告页。",
     "清华大学机械工程学院 已登记源但暂无候选，需要检查公告页。",
     "清华大学建设管理系 已登记源但暂无候选，需要检查公告页。",

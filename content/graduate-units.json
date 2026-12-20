@@ -3184,6 +3184,1189 @@
     "priority": 9037
   },
   {
+    "id": "2b9c1bab6f",
+    "school": "复旦大学",
+    "department": "中国语言文学系",
+    "aliases": [
+      "中国语言文学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://chinese.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 1
+  },
+  {
+    "id": "c70fb215ff",
+    "school": "复旦大学",
+    "department": "外国语言文学学院",
+    "aliases": [
+      "外国语言文学学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://dfll.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 2
+  },
+  {
+    "id": "8d8989affb",
+    "school": "复旦大学",
+    "department": "历史学系",
+    "aliases": [
+      "历史学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://history.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 3
+  },
+  {
+    "id": "5d8c6d313b",
+    "school": "复旦大学",
+    "department": "旅游学系",
+    "aliases": [
+      "旅游学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://tourism.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 4
+  },
+  {
+    "id": "816c4d5a22",
+    "school": "复旦大学",
+    "department": "文物与博物馆学系",
+    "aliases": [
+      "文物与博物馆学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.chm.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 5
+  },
+  {
+    "id": "19cd6c6693",
+    "school": "复旦大学",
+    "department": "哲学学院",
+    "aliases": [
+      "哲学学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://philosophy.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 6
+  },
+  {
+    "id": "123647a3c2",
+    "school": "复旦大学",
+    "department": "法学院",
+    "aliases": [
+      "法学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.law.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 7
+  },
+  {
+    "id": "b6d5687160",
+    "school": "复旦大学",
+    "department": "国际关系与公共事务学院",
+    "aliases": [
+      "国际关系与公共事务学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.sirpa.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 8
+  },
+  {
+    "id": "0b3e5065e6",
+    "school": "复旦大学",
+    "department": "社会发展与公共政策学院",
+    "aliases": [
+      "社会发展与公共政策学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.ssdpp.fudan.edu.cn/portal",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 9
+  },
+  {
+    "id": "e11a3cb591",
+    "school": "复旦大学",
+    "department": "国际金融学院",
+    "aliases": [
+      "国际金融学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://fisf.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 11
+  },
+  {
+    "id": "c9ecc1b2a1",
+    "school": "复旦大学",
+    "department": "管理学院",
+    "aliases": [
+      "管理学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fdsm.fudan.edu.cn/AboutUs/index.aspx",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 12
+  },
+  {
+    "id": "472baf260d",
+    "school": "复旦大学",
+    "department": "马克思主义学院",
+    "aliases": [
+      "马克思主义学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://som.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 13
+  },
+  {
+    "id": "35195e6699",
+    "school": "复旦大学",
+    "department": "国际文化交流学院",
+    "aliases": [
+      "国际文化交流学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.ices.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 14
+  },
+  {
+    "id": "b665815c0f",
+    "school": "复旦大学",
+    "department": "物理学系",
+    "aliases": [
+      "物理学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://phys.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 16
+  },
+  {
+    "id": "e2827c0904",
+    "school": "复旦大学",
+    "department": "现代物理研究所/核科学与技术系",
+    "aliases": [
+      "现代物理研究所/核科学与技术系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://imp.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 17
+  },
+  {
+    "id": "1945c86b05",
+    "school": "复旦大学",
+    "department": "化学系",
+    "aliases": [
+      "化学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.chemistry.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 18
+  },
+  {
+    "id": "679f607024",
+    "school": "复旦大学",
+    "department": "高分子科学系",
+    "aliases": [
+      "高分子科学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://polymer.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 19
+  },
+  {
+    "id": "1d39440d60",
+    "school": "复旦大学",
+    "department": "大气与海洋科学系",
+    "aliases": [
+      "大气与海洋科学系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://aos.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 21
+  },
+  {
+    "id": "63cc0ce0b7",
+    "school": "复旦大学",
+    "department": "微电子学院",
+    "aliases": [
+      "微电子学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://sme.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 22
+  },
+  {
+    "id": "3f0d6e20cc",
+    "school": "复旦大学",
+    "department": "航空航天系",
+    "aliases": [
+      "航空航天系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://aero-mech.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 23
+  },
+  {
+    "id": "e489d3f1ea",
+    "school": "复旦大学",
+    "department": "生命科学学院",
+    "aliases": [
+      "生命科学学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://life.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 24
+  },
+  {
+    "id": "c835193861",
+    "school": "复旦大学",
+    "department": "集成电路与微纳电子创新学院",
+    "aliases": [
+      "集成电路与微纳电子创新学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://icmne.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 26
+  },
+  {
+    "id": "1784edc668",
+    "school": "复旦大学",
+    "department": "计算与智能创新学院",
+    "aliases": [
+      "计算与智能创新学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://ai.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 27
+  },
+  {
+    "id": "00d9ea6199",
+    "school": "复旦大学",
+    "department": "生物医学工程与技术创新学院",
+    "aliases": [
+      "生物医学工程与技术创新学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://bme-college.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 28
+  },
+  {
+    "id": "cf9397ac4c",
+    "school": "复旦大学",
+    "department": "智能机器人与先进制造创新学院",
+    "aliases": [
+      "智能机器人与先进制造创新学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://ciram.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 29
+  },
+  {
+    "id": "39a896239a",
+    "school": "复旦大学",
+    "department": "智能材料与未来能源创新学院",
+    "aliases": [
+      "智能材料与未来能源创新学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://icome.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 30
+  },
+  {
+    "id": "9949a5ebd1",
+    "school": "复旦大学",
+    "department": "未来信息创新学院",
+    "aliases": [
+      "未来信息创新学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://fit.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 31
+  },
+  {
+    "id": "d014670f6d",
+    "school": "复旦大学",
+    "department": "基础医学院",
+    "aliases": [
+      "基础医学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://medicine.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 32
+  },
+  {
+    "id": "add2d5bf3a",
+    "school": "复旦大学",
+    "department": "中山临床医学院",
+    "aliases": [
+      "中山临床医学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 33
+  },
+  {
+    "id": "ab5454b019",
+    "school": "复旦大学",
+    "department": "华山临床医学院",
+    "aliases": [
+      "华山临床医学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 34
+  },
+  {
+    "id": "bdb95e908e",
+    "school": "复旦大学",
+    "department": "公共卫生学院",
+    "aliases": [
+      "公共卫生学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://sph.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 35
+  },
+  {
+    "id": "fa28ae2948",
+    "school": "复旦大学",
+    "department": "护理学院",
+    "aliases": [
+      "护理学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://nursing.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 37
+  },
+  {
+    "id": "0ab0e5ffc9",
+    "school": "复旦大学",
+    "department": "口腔医学院",
+    "aliases": [
+      "口腔医学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 38
+  },
+  {
+    "id": "5b617cf7f2",
+    "school": "复旦大学",
+    "department": "法医学与法庭科学学院",
+    "aliases": [
+      "法医学与法庭科学学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 39
+  },
+  {
+    "id": "ee3fca1497",
+    "school": "复旦大学",
+    "department": "卓越工程师学院",
+    "aliases": [
+      "卓越工程师学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 40
+  },
+  {
+    "id": "2db4d76c86",
+    "school": "复旦大学",
+    "department": "国际传播与全球领导力学院",
+    "aliases": [
+      "国际传播与全球领导力学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 41
+  },
+  {
+    "id": "c3293e9151",
+    "school": "复旦大学",
+    "department": "上海全球南方学院",
+    "aliases": [
+      "上海全球南方学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 43
+  },
+  {
+    "id": "2e6b784865",
+    "school": "复旦大学",
+    "department": "体育教学部",
+    "aliases": [
+      "体育教学部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://fdty.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 45
+  },
+  {
+    "id": "5b92aaa46b",
+    "school": "复旦大学",
+    "department": "上海医学院",
+    "aliases": [
+      "上海医学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://shmc.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 47
+  },
+  {
+    "id": "d6ff1e68fa",
+    "school": "复旦大学",
+    "department": "国家临床医学研究中心",
+    "aliases": [
+      "国家临床医学研究中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/gjlcyxyjzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 48
+  },
+  {
+    "id": "576e75a74a",
+    "school": "复旦大学",
+    "department": "国家数学中心",
+    "aliases": [
+      "国家数学中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/gjsxzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 49
+  },
+  {
+    "id": "3bcae3e270",
+    "school": "复旦大学",
+    "department": "国家制造业创新中心",
+    "aliases": [
+      "国家制造业创新中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/gjzzycxzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 50
+  },
+  {
+    "id": "9624af5971",
+    "school": "复旦大学",
+    "department": "教育部前沿科学中心",
+    "aliases": [
+      "教育部前沿科学中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/qykxzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 51
+  },
+  {
+    "id": "060f794462",
+    "school": "复旦大学",
+    "department": "教育部工程研究中心",
+    "aliases": [
+      "教育部工程研究中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/jybgcyjzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 52
+  },
+  {
+    "id": "f736aac3c9",
+    "school": "复旦大学",
+    "department": "新农村发展研究院",
+    "aliases": [
+      "新农村发展研究院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/xncyjy/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 53
+  },
+  {
+    "id": "f25e956f55",
+    "school": "复旦大学",
+    "department": "上海工程技术研究中心",
+    "aliases": [
+      "上海工程技术研究中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/shgcjsyjzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 54
+  },
+  {
+    "id": "1f12112dff",
+    "school": "复旦大学",
+    "department": "省部共建协同创新中心",
+    "aliases": [
+      "省部共建协同创新中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/sbgjcxxtzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 55
+  },
+  {
+    "id": "113534e7bc",
+    "school": "复旦大学",
+    "department": "上海高校E-研究院",
+    "aliases": [
+      "上海高校E-研究院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/shgxEwyjy/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 56
+  },
+  {
+    "id": "40d3242c13",
+    "school": "复旦大学",
+    "department": "实验示范中心",
+    "aliases": [
+      "实验示范中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/432/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 57
+  },
+  {
+    "id": "7871370f7f",
+    "school": "复旦大学",
+    "department": "党委组织部",
+    "aliases": [
+      "党委组织部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://zzb.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 58
+  },
+  {
+    "id": "9fbf2ee1af",
+    "school": "复旦大学",
+    "department": "党委宣传部",
+    "aliases": [
+      "党委宣传部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103168/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 59
+  },
+  {
+    "id": "c289af8c15",
+    "school": "复旦大学",
+    "department": "党委教师工作部",
+    "aliases": [
+      "党委教师工作部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103169/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 60
+  },
+  {
+    "id": "7874c5c19a",
+    "school": "复旦大学",
+    "department": "党委统战部",
+    "aliases": [
+      "党委统战部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103170/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 61
+  },
+  {
+    "id": "2fa7a79592",
+    "school": "复旦大学",
+    "department": "科学技术研究院",
+    "aliases": [
+      "科学技术研究院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103187/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 63
+  },
+  {
+    "id": "345b240976",
+    "school": "复旦大学",
+    "department": "采购与招标管理中心",
+    "aliases": [
+      "采购与招标管理中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://czzx.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 64
+  },
+  {
+    "id": "9270fa7ad6",
+    "school": "复旦大学",
+    "department": "相辉研究院",
+    "aliases": [
+      "相辉研究院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 65
+  },
+  {
+    "id": "8d0142d2cd",
+    "school": "复旦大学",
+    "department": "全球合作促进中心",
+    "aliases": [
+      "全球合作促进中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2025/0314/c431a144502/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 66
+  },
+  {
+    "id": "28aa174d2e",
+    "school": "复旦大学",
+    "department": "实验动物中心",
+    "aliases": [
+      "实验动物中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://labanimal.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 67
+  },
+  {
+    "id": "9c4347af81",
+    "school": "复旦大学",
+    "department": "分析测试中心",
+    "aliases": [
+      "分析测试中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 68
+  },
+  {
+    "id": "5be62e7ae3",
+    "school": "复旦大学",
+    "department": "教材建设服务中心",
+    "aliases": [
+      "教材建设服务中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 69
+  },
+  {
+    "id": "153336cf46",
+    "school": "复旦大学",
+    "department": "创新创业学院",
+    "aliases": [
+      "创新创业学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 70
+  },
+  {
+    "id": "1b8e998e9b",
+    "school": "复旦大学",
+    "department": "化学教学实验示范中心",
+    "aliases": [
+      "化学教学实验示范中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.ecce.fudan.edu.cn/main.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 74
+  },
+  {
+    "id": "47a18c8978",
+    "school": "复旦大学",
+    "department": "物理教学实验中心",
+    "aliases": [
+      "物理教学实验中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://phylab.fudan.edu.cn/doku.php",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 75
+  },
+  {
+    "id": "d4b01685e3",
+    "school": "复旦大学",
+    "department": "附属公共卫生临床中心",
+    "aliases": [
+      "附属公共卫生临床中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 76
+  },
+  {
+    "id": "11cd6f1098",
+    "school": "复旦大学",
+    "department": "色彩系",
+    "aliases": [
+      "色彩系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2405/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 78
+  },
+  {
+    "id": "3bcc3f260b",
+    "school": "复旦大学",
+    "department": "中国科学院",
+    "aliases": [
+      "中国科学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/570/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 79
+  },
+  {
+    "id": "ce520e9360",
+    "school": "复旦大学",
+    "department": "国际关系",
+    "aliases": [
+      "国际关系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.sirpa.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 80
+  },
+  {
+    "id": "36ff934f28",
+    "school": "复旦大学",
+    "department": "与公共事务学院",
+    "aliases": [
+      "与公共事务学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.sirpa.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 81
+  },
+  {
+    "id": "8505308b39",
+    "school": "复旦大学",
+    "department": "核科学与技术系",
+    "aliases": [
+      "核科学与技术系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://imp.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 82
+  },
+  {
+    "id": "6c2fb1d97c",
+    "school": "复旦大学",
+    "department": "党群部",
+    "aliases": [
+      "党群部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/dqbmwxzbm/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 83
+  },
+  {
+    "id": "43e2af9a4c",
+    "school": "复旦大学",
+    "department": "行政部",
+    "aliases": [
+      "行政部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/dqbmwxzbm/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 84
+  },
+  {
+    "id": "caf22a7216",
+    "school": "复旦大学",
+    "department": "教育部",
+    "aliases": [
+      "教育部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/jybgcyjzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 85
+  },
+  {
+    "id": "438526644f",
+    "school": "复旦大学",
+    "department": "前沿科学中心",
+    "aliases": [
+      "前沿科学中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/qykxzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 86
+  },
+  {
+    "id": "ce0ec84349",
+    "school": "复旦大学",
+    "department": "工程研究中心",
+    "aliases": [
+      "工程研究中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/jybgcyjzx/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 87
+  },
+  {
+    "id": "18d9eb411b",
+    "school": "复旦大学",
+    "department": "科技部",
+    "aliases": [
+      "科技部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/gjgjkjhzjdwkjbw/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 88
+  },
+  {
+    "id": "57e5b7a654",
+    "school": "复旦大学",
+    "department": "国家林草局陆地生态系",
+    "aliases": [
+      "国家林草局陆地生态系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/ywtzwgjlyjw/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 89
+  },
+  {
+    "id": "4e2e053c92",
+    "school": "复旦大学",
+    "department": "专业上海医学院",
+    "aliases": [
+      "专业上海医学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 90
+  },
+  {
+    "id": "478a3bbbd9",
+    "school": "复旦大学",
+    "department": "专业院系",
+    "aliases": [
+      "专业院系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 91
+  },
+  {
+    "id": "fac97ae47c",
+    "school": "复旦大学",
+    "department": "专业机关部",
+    "aliases": [
+      "专业机关部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 92
+  },
+  {
+    "id": "0f2fef32b3",
+    "school": "复旦大学",
+    "department": "处实验示范中心",
+    "aliases": [
+      "处实验示范中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 93
+  },
+  {
+    "id": "a36d41ed5c",
+    "school": "复旦大学",
+    "department": "法学院国际关系",
+    "aliases": [
+      "法学院国际关系"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 94
+  },
+  {
+    "id": "5ec5892f83",
+    "school": "复旦大学",
+    "department": "药学院护理学院",
+    "aliases": [
+      "药学院护理学院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 95
+  },
+  {
+    "id": "b97cd8de7f",
+    "school": "复旦大学",
+    "department": "纪检监察工作部",
+    "aliases": [
+      "纪检监察工作部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "https://jwjc.fudan.edu.cn/",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 96
+  },
+  {
+    "id": "4f75e87cac",
+    "school": "复旦大学",
+    "department": "门党委组织部",
+    "aliases": [
+      "门党委组织部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 97
+  },
+  {
+    "id": "31217ad04a",
+    "school": "复旦大学",
+    "department": "党委学生工作部",
+    "aliases": [
+      "党委学生工作部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103171/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 98
+  },
+  {
+    "id": "1395a33dab",
+    "school": "复旦大学",
+    "department": "老干部",
+    "aliases": [
+      "老干部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103173/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 100
+  },
+  {
+    "id": "8653b6dc8e",
+    "school": "复旦大学",
+    "department": "总务处采购与招标管理中心",
+    "aliases": [
+      "总务处采购与招标管理中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 101
+  },
+  {
+    "id": "e3d8118146",
+    "school": "复旦大学",
+    "department": "附属复兴中学相辉研究院",
+    "aliases": [
+      "附属复兴中学相辉研究院"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/489/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 102
+  },
+  {
+    "id": "69eebf5d78",
+    "school": "复旦大学",
+    "department": "附属青浦区中心",
+    "aliases": [
+      "附属青浦区中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0508/c433a96487/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 103
+  },
+  {
+    "id": "2b9072dfcc",
+    "school": "复旦大学",
+    "department": "机关部",
+    "aliases": [
+      "机关部"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/492/list.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 104
+  },
+  {
+    "id": "1d67f80f11",
+    "school": "复旦大学",
+    "department": "附属静安区中心",
+    "aliases": [
+      "附属静安区中心"
+    ],
+    "sourceName": "复旦大学官方院系页面自动发现",
+    "sourceUrl": "http://www.fudan.edu.cn/2019/0508/c433a96490/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 4,
+    "priority": 105
+  },
+  {
     "id": "2db78be7cc",
     "school": "复旦大学",
     "department": "部分院系",
@@ -14664,6 +15847,19 @@
     "priority": 49
   },
   {
+    "id": "0ac1a5c277",
+    "school": "中国海洋大学",
+    "department": "李明主持召开马克思主义学院",
+    "aliases": [
+      "李明主持召开马克思主义学院"
+    ],
+    "sourceName": "中国海洋大学官方院系页面自动发现",
+    "sourceUrl": "http://news.ouc.edu.cn/2026/1214/c554a123427/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 26,
+    "priority": 49
+  },
+  {
     "id": "8624b3d421",
     "school": "中国海洋大学",
     "department": "学校党委理论学习中心",
@@ -14698,6 +15894,19 @@
     ],
     "sourceName": "中国海洋大学官方院系页面自动发现",
     "sourceUrl": "http://news.ouc.edu.cn/2026/0430/c554a121764/page.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 26,
+    "priority": 50
+  },
+  {
+    "id": "00cbbde130",
+    "school": "中国海洋大学",
+    "department": "张峻峰赴中国科学院",
+    "aliases": [
+      "张峻峰赴中国科学院"
+    ],
+    "sourceName": "中国海洋大学官方院系页面自动发现",
+    "sourceUrl": "http://news.ouc.edu.cn/2026/1209/c554a123397/page.htm",
     "sourceStatus": "auto_discovered",
     "schoolPriority": 26,
     "priority": 50
@@ -14937,6 +16146,19 @@
     "priority": 2
   },
   {
+    "id": "800630a981",
+    "school": "武汉大学",
+    "department": "扎扎实实建设现代化产业体系",
+    "aliases": [
+      "扎扎实实建设现代化产业体系"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "https://whu.edu.cn/department.html",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 3
+  },
+  {
     "id": "b840495003",
     "school": "武汉大学",
     "department": "多支柱养老保险体系",
@@ -15028,6 +16250,19 @@
     "priority": 9
   },
   {
+    "id": "5aa55a5c79",
+    "school": "武汉大学",
+    "department": "干部",
+    "aliases": [
+      "干部"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1002/509777.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 10
+  },
+  {
     "id": "37496daf64",
     "school": "武汉大学",
     "department": "和科学中心",
@@ -15067,6 +16302,19 @@
     "priority": 11
   },
   {
+    "id": "6e718e82b8",
+    "school": "武汉大学",
+    "department": "广大干部",
+    "aliases": [
+      "广大干部"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1002/509777.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 11
+  },
+  {
     "id": "6f51152568",
     "school": "武汉大学",
     "department": "中国科学院",
@@ -15091,6 +16339,32 @@
     "sourceStatus": "auto_discovered",
     "schoolPriority": 27,
     "priority": 12
+  },
+  {
+    "id": "22b4929bfa",
+    "school": "武汉大学",
+    "department": "与水利部",
+    "aliases": [
+      "与水利部"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/2291/509517.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 13
+  },
+  {
+    "id": "ab069bdebf",
+    "school": "武汉大学",
+    "department": "2026年信息学部",
+    "aliases": [
+      "2026年信息学部"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1015/509837.htm",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 14
   },
   {
     "id": "aff2fc6be4",
@@ -15140,6 +16414,19 @@
     ],
     "sourceName": "武汉大学官方院系页面自动发现",
     "sourceUrl": "https://whu.edu.cn/new2024/tzggnr.jsp?urltype=news.NewsContentUrl&wbtreeid=5231&wbnewsid=262684",
+    "sourceStatus": "auto_discovered",
+    "schoolPriority": 27,
+    "priority": 16
+  },
+  {
+    "id": "91201b7050",
+    "school": "武汉大学",
+    "department": "教授朱联东团队联合土木建筑工程学院",
+    "aliases": [
+      "教授朱联东团队联合土木建筑工程学院"
+    ],
+    "sourceName": "武汉大学官方院系页面自动发现",
+    "sourceUrl": "http://news.whu.edu.cn/info/1015/509857.htm",
     "sourceStatus": "auto_discovered",
     "schoolPriority": 27,
     "priority": 16
