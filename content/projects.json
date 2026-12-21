@@ -15799,6 +15799,453 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-506426f12c8f",
+    "school": "复旦大学",
+    "department": "党委教师工作部",
+    "region": "上海",
+    "levels": [
+      "985"
+    ],
+    "title": "复旦大学 · 党委教师工作部",
+    "tracks": [
+      "人文社科",
+      "理工基础",
+      "计算机/AI"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 14,
+        "stages": [
+          "招生简章",
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认",
+          "硕士",
+          "博士"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "2026-12-01",
+        "lastApplicationEnd": "2027-01-31",
+        "notices": [
+          {
+            "id": "college-5326531deb80",
+            "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+            "stage": "招生简章",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+            "sourceHost": "iso.fudan.edu.cn",
+            "sourceHomepage": "https://iso.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-fdb8e0e63df2",
+            "title": "复旦大学2027年外国留学生中文授课硕士研究生招生专业目录",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://iso.fudan.edu.cn/46/cb/c51270a804555/page.htm",
+            "sourceHost": "iso.fudan.edu.cn",
+            "sourceHomepage": "https://iso.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-1c1293ce71dd",
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "sourceHost": "iso.fudan.edu.cn",
+            "sourceHomepage": "https://iso.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-bb4cc4980986",
+            "title": "复旦大学2027年外国留学生研究生招生院系联系方式",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://iso.fudan.edu.cn/2f/28/c51270a798504/page.htm",
+            "sourceHost": "iso.fudan.edu.cn",
+            "sourceHomepage": "https://iso.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-67f70c64db6c",
+            "title": "2027年全国硕士研究生招生考试复旦大学考点考前提醒",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/4f/c6/c15014a806854/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-1679fb496022",
+            "title": "复旦大学2027年博士研究生招生网上报名须知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "2026-12-25",
+            "applicationEnd": "2027-01-31",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/48/80/c15014a804992/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-4a1acbca1582",
+            "title": "2027年全国硕士研究生招生考试复旦大学报考点（代码3102）考生材料审核须知",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/26/84/c15014a796292/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-4af46ae3bf4b",
+            "title": "关于核对2027年全国硕士研究生招生考试网报信息的提醒",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/21/17/c15014a794903/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-e7432388dc68",
+            "title": "复旦大学2027年全国硕士研究生招生考试网上报名公告",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/1b/b8/c15014a793528/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-3d9d1227e5ca",
+            "title": "2027年全国硕士研究生招生考试复旦大学报考点（代码3102）网上报名公告",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/1b/b7/c15014a793527/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-3428e5c51ea0",
+            "title": "复旦大学2027年少数民族高层次骨干人才计划硕士研究生招生说明",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/1c/69/c15015a793705/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-ed0cbfdc5133",
+            "title": "复旦大学2027年各院系研究生招生咨询联系方式",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/1a/1b/c15015a793115/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-bedc3a7f3aec",
+            "title": "2027年全国硕士研究生招生复旦大学考点考试将于12月19日、20日举行。每天上午场考试时间为8:30-11:30，下午...",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://news.fudan.edu.cn/2026/1214/c45a151564/page.htm",
+            "sourceHost": "news.fudan.edu.cn",
+            "sourceHomepage": "https://news.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-dc43a9a3bc6e",
+            "title": "复旦大学2027年香港中学文凭考试学生招生简章",
+            "stage": "招生简章",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "2026-12-01",
+            "applicationEnd": "2026-12-31",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://ao.fudan.edu.cn/3f/ef/c36330a802799/page.htm",
+            "sourceHost": "ao.fudan.edu.cn",
+            "sourceHomepage": "https://ao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "stages": [
+          "推免报名",
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "待确认",
+          "博士",
+          "硕士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2026-05-13",
+        "lastApplicationEnd": "2027-05-27",
+        "notices": [
+          {
+            "id": "college-9d5e99f4df55",
+            "title": "研究生招生管理系统",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://gsam.fudan.edu.cn/",
+            "sourceHost": "gsam.fudan.edu.cn",
+            "sourceHomepage": "http://gsam.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-7eef1e63abb3",
+            "title": "复旦大学研究生招生",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.gsao.fudan.edu.cn/60/42/c15031a155714/page.htm",
+            "sourceHost": "www.gsao.fudan.edu.cn",
+            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-92bcdc27b0f9",
+            "title": "复旦大学2026年浙江省综合评价录取改革试点暨“三位一体”综合评价招生简章",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-05-14",
+            "applicationEnd": "2026-05-21",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://ao.fudan.edu.cn/e5/4c/c36330a779596/page.htm",
+            "sourceHost": "ao.fudan.edu.cn",
+            "sourceHomepage": "https://ao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-d939552acc8c",
+            "title": "复旦大学2026年上海市综合评价录取改革试点招生简章",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-05-13",
+            "applicationEnd": "2026-05-30",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://ao.fudan.edu.cn/e4/9b/c36330a779419/page.htm",
+            "sourceHost": "ao.fudan.edu.cn",
+            "sourceHomepage": "https://ao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-061d9d95504d",
+            "title": "复旦大学研究生招生网",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-05-22",
+            "applicationEnd": "2027-05-27",
+            "degreeTypes": [
+              "博士",
+              "硕士"
+            ],
+            "sourceUrl": "https://gsao.fudan.edu.cn/",
+            "sourceHost": "gsao.fudan.edu.cn",
+            "sourceHomepage": "https://gsao.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2019-01-01",
+        "lastPublishedAt": "2019-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-cf1b6766b641",
+            "title": "招生选拔 复旦大学研究生招生工作以选拔优秀人才理念为核心，以培养创新型人才为宗旨，在招生规模和生源质量上都积极...",
+            "stage": "推免报名",
+            "year": 2019,
+            "publishedAt": "2019-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.fudan.edu.cn/2019/0424/c516a96014/page.htm",
+            "sourceHost": "www.fudan.edu.cn",
+            "sourceHomepage": "http://www.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 14,
+    "latestPastYear": 2026,
+    "noticeCount": 20,
+    "llmStructuredCount": 0,
+    "years": [
+      2027,
+      2026,
+      2019
+    ],
+    "stages": [
+      "招生简章",
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "待确认",
+      "硕士",
+      "博士"
+    ],
+    "majors": [
+      "人工智能",
+      "智能科学与技术",
+      "哲学",
+      "金融",
+      "中国语言文学",
+      "外国语言文学",
+      "生物医学工程",
+      "历史学",
+      "数学",
+      "艺术学",
+      "化学"
+    ],
+    "sourceHosts": [
+      "iso.fudan.edu.cn",
+      "www.gsao.fudan.edu.cn",
+      "news.fudan.edu.cn",
+      "ao.fudan.edu.cn",
+      "gsam.fudan.edu.cn",
+      "gsao.fudan.edu.cn",
+      "www.fudan.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://iso.fudan.edu.cn/",
+      "http://www.gsao.fudan.edu.cn/",
+      "https://news.fudan.edu.cn/",
+      "https://ao.fudan.edu.cn/",
+      "http://gsam.fudan.edu.cn/",
+      "https://gsao.fudan.edu.cn/",
+      "http://www.fudan.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://www.fudan.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-d3261839f82c",
     "school": "北京大学",
     "department": "光华管理学院",
@@ -20182,387 +20629,6 @@
     ],
     "departmentHomepages": [
       "https://masters.sem.tsinghua.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-506426f12c8f",
-    "school": "复旦大学",
-    "department": "党委教师工作部",
-    "region": "上海",
-    "levels": [
-      "985"
-    ],
-    "title": "复旦大学 · 党委教师工作部",
-    "tracks": [
-      "人文社科",
-      "理工基础",
-      "计算机/AI"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2027,
-        "count": 10,
-        "stages": [
-          "推免报名",
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "硕士",
-          "博士",
-          "待确认"
-        ],
-        "firstPublishedAt": "2027-01-01",
-        "lastPublishedAt": "2027-01-01",
-        "firstApplicationStart": "2026-12-01",
-        "lastApplicationEnd": "2027-01-31",
-        "notices": [
-          {
-            "id": "college-67f70c64db6c",
-            "title": "2027年全国硕士研究生招生考试复旦大学考点考前提醒",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/4f/c6/c15014a806854/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-1679fb496022",
-            "title": "复旦大学2027年博士研究生招生网上报名须知",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "2026-12-25",
-            "applicationEnd": "2027-01-31",
-            "degreeTypes": [
-              "博士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/48/80/c15014a804992/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-4a1acbca1582",
-            "title": "2027年全国硕士研究生招生考试复旦大学报考点（代码3102）考生材料审核须知",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/26/84/c15014a796292/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-4af46ae3bf4b",
-            "title": "关于核对2027年全国硕士研究生招生考试网报信息的提醒",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/21/17/c15014a794903/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-e7432388dc68",
-            "title": "复旦大学2027年全国硕士研究生招生考试网上报名公告",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/1b/b8/c15014a793528/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-3d9d1227e5ca",
-            "title": "2027年全国硕士研究生招生考试复旦大学报考点（代码3102）网上报名公告",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/1b/b7/c15014a793527/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-3428e5c51ea0",
-            "title": "复旦大学2027年少数民族高层次骨干人才计划硕士研究生招生说明",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/1c/69/c15015a793705/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-ed0cbfdc5133",
-            "title": "复旦大学2027年各院系研究生招生咨询联系方式",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/1a/1b/c15015a793115/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-bedc3a7f3aec",
-            "title": "2027年全国硕士研究生招生复旦大学考点考试将于12月19日、20日举行。每天上午场考试时间为8:30-11:30，下午...",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "https://news.fudan.edu.cn/2026/1214/c45a151564/page.htm",
-            "sourceHost": "news.fudan.edu.cn",
-            "sourceHomepage": "https://news.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-dc43a9a3bc6e",
-            "title": "复旦大学2027年香港中学文凭考试学生招生简章",
-            "stage": "招生简章",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "2026-12-01",
-            "applicationEnd": "2026-12-31",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://ao.fudan.edu.cn/3f/ef/c36330a802799/page.htm",
-            "sourceHost": "ao.fudan.edu.cn",
-            "sourceHomepage": "https://ao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2026,
-        "count": 5,
-        "stages": [
-          "推免报名",
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "待确认",
-          "博士",
-          "硕士"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "2026-05-13",
-        "lastApplicationEnd": "2027-05-27",
-        "notices": [
-          {
-            "id": "college-9d5e99f4df55",
-            "title": "研究生招生管理系统",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://gsam.fudan.edu.cn/",
-            "sourceHost": "gsam.fudan.edu.cn",
-            "sourceHomepage": "http://gsam.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-7eef1e63abb3",
-            "title": "复旦大学研究生招生",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.gsao.fudan.edu.cn/60/42/c15031a155714/page.htm",
-            "sourceHost": "www.gsao.fudan.edu.cn",
-            "sourceHomepage": "http://www.gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-92bcdc27b0f9",
-            "title": "复旦大学2026年浙江省综合评价录取改革试点暨“三位一体”综合评价招生简章",
-            "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-05-14",
-            "applicationEnd": "2026-05-21",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://ao.fudan.edu.cn/e5/4c/c36330a779596/page.htm",
-            "sourceHost": "ao.fudan.edu.cn",
-            "sourceHomepage": "https://ao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-d939552acc8c",
-            "title": "复旦大学2026年上海市综合评价录取改革试点招生简章",
-            "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-05-13",
-            "applicationEnd": "2026-05-30",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://ao.fudan.edu.cn/e4/9b/c36330a779419/page.htm",
-            "sourceHost": "ao.fudan.edu.cn",
-            "sourceHomepage": "https://ao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          },
-          {
-            "id": "college-061d9d95504d",
-            "title": "复旦大学研究生招生网",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-05-22",
-            "applicationEnd": "2027-05-27",
-            "degreeTypes": [
-              "博士",
-              "硕士"
-            ],
-            "sourceUrl": "https://gsao.fudan.edu.cn/",
-            "sourceHost": "gsao.fudan.edu.cn",
-            "sourceHomepage": "https://gsao.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2019,
-        "count": 1,
-        "stages": [
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2019-01-01",
-        "lastPublishedAt": "2019-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-cf1b6766b641",
-            "title": "招生选拔 复旦大学研究生招生工作以选拔优秀人才理念为核心，以培养创新型人才为宗旨，在招生规模和生源质量上都积极...",
-            "stage": "推免报名",
-            "year": 2019,
-            "publishedAt": "2019-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.fudan.edu.cn/2019/0424/c516a96014/page.htm",
-            "sourceHost": "www.fudan.edu.cn",
-            "sourceHomepage": "http://www.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "已发现",
-    "currentSeasonCount": 10,
-    "latestPastYear": 2026,
-    "noticeCount": 16,
-    "llmStructuredCount": 0,
-    "years": [
-      2027,
-      2026,
-      2019
-    ],
-    "stages": [
-      "推免报名",
-      "招生简章"
-    ],
-    "degreeTypes": [
-      "硕士",
-      "博士",
-      "待确认"
-    ],
-    "majors": [
-      "人工智能",
-      "智能科学与技术",
-      "哲学",
-      "金融",
-      "中国语言文学",
-      "外国语言文学",
-      "生物医学工程",
-      "历史学",
-      "数学",
-      "艺术学",
-      "化学"
-    ],
-    "sourceHosts": [
-      "www.gsao.fudan.edu.cn",
-      "news.fudan.edu.cn",
-      "ao.fudan.edu.cn",
-      "gsam.fudan.edu.cn",
-      "gsao.fudan.edu.cn",
-      "www.fudan.edu.cn"
-    ],
-    "sourceHomepages": [
-      "http://www.gsao.fudan.edu.cn/",
-      "https://news.fudan.edu.cn/",
-      "https://ao.fudan.edu.cn/",
-      "http://gsam.fudan.edu.cn/",
-      "https://gsao.fudan.edu.cn/",
-      "http://www.fudan.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "http://www.fudan.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },

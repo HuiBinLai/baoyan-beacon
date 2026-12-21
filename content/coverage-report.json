@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T06:17:21.876Z",
+  "generatedAt": "2026-12-21T06:06:24.329Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2801,
+    "notices": 2805,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
-    "collegeSources": 375,
-    "missingCollegeSources": 110,
+    "collegeSources": 391,
+    "missingCollegeSources": 126,
     "llmStructured": 1525,
     "unstructured": 0
   },
@@ -49,7 +49,7 @@
     {
       "school": "复旦大学",
       "region": "上海",
-      "total": 220,
+      "total": 224,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 36,
@@ -1321,6 +1321,24 @@
       "status": "covered"
     },
     {
+      "id": "auto-345b2409765a",
+      "school": "复旦大学",
+      "department": "采购与招标管理中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-153336cf46d3",
+      "school": "复旦大学",
+      "department": "创新创业学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-1d39440d60c4",
       "school": "复旦大学",
       "department": "大气与海洋科学系",
@@ -1336,10 +1354,19 @@
       "status": "covered"
     },
     {
+      "id": "auto-6c2fb1d97c50",
+      "school": "复旦大学",
+      "department": "党群部",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-c289af8c15da",
       "school": "复旦大学",
       "department": "党委教师工作部",
-      "total": 16,
+      "total": 20,
       "years": [
         2027,
         2026,
@@ -1401,6 +1428,24 @@
       "status": "covered"
     },
     {
+      "id": "auto-9c4347af81d6",
+      "school": "复旦大学",
+      "department": "分析测试中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-d4b01685e38c",
+      "school": "复旦大学",
+      "department": "附属公共卫生临床中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-679f6070241a",
       "school": "复旦大学",
       "department": "高分子科学系",
@@ -1410,6 +1455,15 @@
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-ce0ec8434936",
+      "school": "复旦大学",
+      "department": "工程研究中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-c9ecc1b2a166",
@@ -1503,6 +1557,15 @@
       "status": "missing"
     },
     {
+      "id": "auto-1b8e998e9b39",
+      "school": "复旦大学",
+      "department": "化学教学实验示范中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-1945c86b0517",
       "school": "复旦大学",
       "department": "化学系",
@@ -1526,6 +1589,15 @@
       "status": "covered"
     },
     {
+      "id": "auto-5be62e7ae392",
+      "school": "复旦大学",
+      "department": "教材建设服务中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-060f794462e7",
       "school": "复旦大学",
       "department": "教育部工程研究中心",
@@ -1538,6 +1610,15 @@
       "id": "auto-9624af597119",
       "school": "复旦大学",
       "department": "教育部前沿科学中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-18d9eb411b7b",
+      "school": "复旦大学",
+      "department": "科技部",
       "total": 0,
       "years": [],
       "latestDate": "",
@@ -1572,6 +1653,33 @@
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-438526644fd0",
+      "school": "复旦大学",
+      "department": "前沿科学中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-8d0142d2cd34",
+      "school": "复旦大学",
+      "department": "全球合作促进中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
+      "id": "auto-11cd6f1098fb",
+      "school": "复旦大学",
+      "department": "色彩系",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-113534e7bcd5",
@@ -1650,6 +1758,15 @@
       "status": "missing"
     },
     {
+      "id": "auto-28aa174d2e04",
+      "school": "复旦大学",
+      "department": "实验动物中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-40d3242c13e0",
       "school": "复旦大学",
       "department": "实验示范中心",
@@ -1693,6 +1810,15 @@
       "status": "covered"
     },
     {
+      "id": "auto-47a18c8978de",
+      "school": "复旦大学",
+      "department": "物理教学实验中心",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
+    },
+    {
       "id": "auto-e2827c090409",
       "school": "复旦大学",
       "department": "现代物理研究所/核科学与技术系",
@@ -1706,6 +1832,15 @@
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-9270fa7ad67f",
+      "school": "复旦大学",
+      "department": "相辉研究院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-f736aac3c9fa",
@@ -1727,6 +1862,15 @@
       ],
       "latestDate": "2027-01-01",
       "status": "covered"
+    },
+    {
+      "id": "auto-3bcc3f260ba9",
+      "school": "复旦大学",
+      "department": "中国科学院",
+      "total": 0,
+      "years": [],
+      "latestDate": "",
+      "status": "missing"
     },
     {
       "id": "auto-add2d5bf3afe",
@@ -4948,27 +5092,43 @@
     "北京大学医学部 已登记源但暂无候选，需要检查公告页。",
     "北京大学医学人文学院 已登记源但暂无候选，需要检查公告页。",
     "北京大学艺术学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学采购与招标管理中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学创新创业学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学党群部 已登记源但暂无候选，需要检查公告页。",
     "复旦大学党委统战部 已登记源但暂无候选，需要检查公告页。",
     "复旦大学党委宣传部 已登记源但暂无候选，需要检查公告页。",
     "复旦大学党委组织部 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学分析测试中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学附属公共卫生临床中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学工程研究中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学管理学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学国家临床医学研究中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学国家数学中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学国家制造业创新中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学华山临床医学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学化学教学实验示范中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学教材建设服务中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学教育部工程研究中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学教育部前沿科学中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学科技部 已登记源但暂无候选，需要检查公告页。",
     "复旦大学科学技术研究院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学口腔医学院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学前沿科学中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学全球合作促进中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学色彩系 已登记源但暂无候选，需要检查公告页。",
     "复旦大学上海高校E-研究院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学上海工程技术研究中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学上海全球南方学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学上海医学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学社会发展与公共政策学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学省部共建协同创新中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学实验动物中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学实验示范中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学体育教学部 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学物理教学实验中心 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学相辉研究院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学新农村发展研究院 已登记源但暂无候选，需要检查公告页。",
+    "复旦大学中国科学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学中山临床医学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学卓越工程师学院 已登记源但暂无候选，需要检查公告页。",
     "清华大学工业工程系 已登记源但暂无候选，需要检查公告页。",

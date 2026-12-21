@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:17:23.229Z",
+  "generatedAt": "2026-12-21T06:06:26.127Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -5133,9 +5133,9 @@
       "department": "党委教师工作部",
       "sourceName": "复旦大学官方院系页面自动发现",
       "sourceUrl": "http://www.fudan.edu.cn/2019/0506/c431a103169/page.htm",
-      "total": 16,
+      "total": 20,
       "recentFiveYears": 5,
-      "currentSeason": 10,
+      "currentSeason": 14,
       "years": [
         2027,
         2026,
