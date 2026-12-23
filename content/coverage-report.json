@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T07:22:07.656Z",
+  "generatedAt": "2026-12-23T06:28:43.908Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2805,
+    "notices": 2809,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -93,7 +93,7 @@
     {
       "school": "中国科学技术大学",
       "region": "安徽",
-      "total": 263,
+      "total": 267,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 52,
@@ -3853,12 +3853,13 @@
       "id": "auto-fc7a42331490",
       "school": "中国科学技术大学",
       "department": "分子生物学与细胞生物学系",
-      "total": 3,
+      "total": 4,
       "years": [
+        2027,
         2026,
         2025
       ],
-      "latestDate": "2026-05-01",
+      "latestDate": "2027-01-01",
       "status": "covered"
     },
     {
@@ -4019,7 +4020,7 @@
       "id": "auto-ad5dca14be09",
       "school": "中国科学技术大学",
       "department": "核科学技术学院",
-      "total": 5,
+      "total": 8,
       "years": [
         2026,
         2025

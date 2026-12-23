@@ -42614,6 +42614,222 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-0e0296b0bf98",
+    "school": "中国科学技术大学",
+    "department": "核科学技术学院",
+    "region": "安徽",
+    "levels": [
+      "985"
+    ],
+    "title": "中国科学技术大学 · 核科学技术学院",
+    "tracks": [
+      "理工基础"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 6,
+        "stages": [
+          "推免报名",
+          "复试/考核"
+        ],
+        "degreeTypes": [
+          "直博",
+          "硕士"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "2026-03-20",
+        "lastApplicationEnd": "2026-04-06",
+        "notices": [
+          {
+            "id": "college-415d4fc625ba",
+            "title": "中国科学技术大学核科学技术学院2026年博士研究生招生公告",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-03-20",
+            "applicationEnd": "2026-04-06",
+            "degreeTypes": [
+              "直博",
+              "硕士"
+            ],
+            "sourceUrl": "https://www.snst.ustc.edu.cn/2026/0320/c23668a723700/page.htm",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "https://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          },
+          {
+            "id": "college-d665823d539d",
+            "title": "核科学技术学院2026年硕士研究生招生复试办法",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "https://www.snst.ustc.edu.cn/2026/0319/c23668a723594/page.htm",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "https://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          },
+          {
+            "id": "college-aa261dcd502c",
+            "title": "关于成立核科学技术学院硕士研究生招生复试工作领导小组的决定.docx",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.snst.ustc.edu.cn/_upload/article/files/f4/2c/bfd920cf41f1947dc717867084b2/f6a0ad3c-4cf5-4d70-8998-61f7b63c6b31.docx",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          },
+          {
+            "id": "college-27effcea3e82",
+            "title": "关于成立核科学技术学院硕士研究生招生复试工作领导小组的决定.docx",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.snst.ustc.edu.cn/_upload/article/files/f0/87/2623249341008cb36a855773c603/ce92c2ab-c497-4ed9-a2cc-f786cf09d267.docx",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          },
+          {
+            "id": "college-96149d4711d7",
+            "title": "核科学技术学院2026年硕士研究生招生复试办法",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-03-24",
+            "applicationEnd": "2026-03-23",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://www.snst.ustc.edu.cn/2026/0319/c23668a723594/page.htm",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          },
+          {
+            "id": "college-477c500a31c8",
+            "title": "中国科学技术大学核科学技术学院2026年博士研究生招生公告",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "2026-03-20",
+            "applicationEnd": "2026-04-06",
+            "degreeTypes": [
+              "直博",
+              "硕士"
+            ],
+            "sourceUrl": "http://www.snst.ustc.edu.cn/2026/0320/c23668a723700/page.htm",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "stages": [
+          "夏令营/研学营"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2025-01-01",
+        "lastPublishedAt": "2025-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-cd04abb4d743",
+            "title": "2025年第十一届核科学与技术夏令营通知",
+            "stage": "夏令营/研学营",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://www.snst.ustc.edu.cn/2025/0619/c23668a688194/page.htm",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "https://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          },
+          {
+            "id": "college-02b15581cf1c",
+            "title": "2025年第十一届核科学与技术夏令营通知",
+            "stage": "夏令营/研学营",
+            "year": 2025,
+            "publishedAt": "2025-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.snst.ustc.edu.cn/2025/0619/c23668a688194/page.htm",
+            "sourceHost": "www.snst.ustc.edu.cn",
+            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
+            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 8,
+    "llmStructuredCount": 0,
+    "years": [
+      2026,
+      2025
+    ],
+    "stages": [
+      "推免报名",
+      "复试/考核",
+      "夏令营/研学营"
+    ],
+    "degreeTypes": [
+      "直博",
+      "硕士",
+      "待确认"
+    ],
+    "majors": [
+      "数学",
+      "翻译",
+      "物理学",
+      "化学"
+    ],
+    "sourceHosts": [
+      "www.snst.ustc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://www.snst.ustc.edu.cn/",
+      "http://www.snst.ustc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://www.snst.ustc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-bb648483e298",
     "school": "中国科学技术大学",
     "department": "生物医学工程学院",
@@ -54494,172 +54710,6 @@
     ],
     "departmentHomepages": [
       "http://news.ustc.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-0e0296b0bf98",
-    "school": "中国科学技术大学",
-    "department": "核科学技术学院",
-    "region": "安徽",
-    "levels": [
-      "985"
-    ],
-    "title": "中国科学技术大学 · 核科学技术学院",
-    "tracks": [
-      "理工基础"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 4,
-        "stages": [
-          "复试/考核",
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "硕士",
-          "直博"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "2026-03-20",
-        "lastApplicationEnd": "2026-04-06",
-        "notices": [
-          {
-            "id": "college-aa261dcd502c",
-            "title": "关于成立核科学技术学院硕士研究生招生复试工作领导小组的决定.docx",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.snst.ustc.edu.cn/_upload/article/files/f4/2c/bfd920cf41f1947dc717867084b2/f6a0ad3c-4cf5-4d70-8998-61f7b63c6b31.docx",
-            "sourceHost": "www.snst.ustc.edu.cn",
-            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
-            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
-          },
-          {
-            "id": "college-27effcea3e82",
-            "title": "关于成立核科学技术学院硕士研究生招生复试工作领导小组的决定.docx",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.snst.ustc.edu.cn/_upload/article/files/f0/87/2623249341008cb36a855773c603/ce92c2ab-c497-4ed9-a2cc-f786cf09d267.docx",
-            "sourceHost": "www.snst.ustc.edu.cn",
-            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
-            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
-          },
-          {
-            "id": "college-96149d4711d7",
-            "title": "核科学技术学院2026年硕士研究生招生复试办法",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-03-24",
-            "applicationEnd": "2026-03-23",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://www.snst.ustc.edu.cn/2026/0319/c23668a723594/page.htm",
-            "sourceHost": "www.snst.ustc.edu.cn",
-            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
-            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
-          },
-          {
-            "id": "college-477c500a31c8",
-            "title": "中国科学技术大学核科学技术学院2026年博士研究生招生公告",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "2026-03-20",
-            "applicationEnd": "2026-04-06",
-            "degreeTypes": [
-              "直博",
-              "硕士"
-            ],
-            "sourceUrl": "http://www.snst.ustc.edu.cn/2026/0320/c23668a723700/page.htm",
-            "sourceHost": "www.snst.ustc.edu.cn",
-            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
-            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "stages": [
-          "夏令营/研学营"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2025-01-01",
-        "lastPublishedAt": "2025-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-02b15581cf1c",
-            "title": "2025年第十一届核科学与技术夏令营通知",
-            "stage": "夏令营/研学营",
-            "year": 2025,
-            "publishedAt": "2025-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://www.snst.ustc.edu.cn/2025/0619/c23668a688194/page.htm",
-            "sourceHost": "www.snst.ustc.edu.cn",
-            "sourceHomepage": "http://www.snst.ustc.edu.cn/",
-            "departmentHomepage": "http://www.snst.ustc.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 5,
-    "llmStructuredCount": 0,
-    "years": [
-      2026,
-      2025
-    ],
-    "stages": [
-      "复试/考核",
-      "推免报名",
-      "夏令营/研学营"
-    ],
-    "degreeTypes": [
-      "硕士",
-      "直博",
-      "待确认"
-    ],
-    "majors": [
-      "数学",
-      "翻译",
-      "物理学",
-      "化学"
-    ],
-    "sourceHosts": [
-      "www.snst.ustc.edu.cn"
-    ],
-    "sourceHomepages": [
-      "http://www.snst.ustc.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "http://www.snst.ustc.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -68427,6 +68477,139 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-eb59311abd86",
+    "school": "中国科学技术大学",
+    "department": "分子生物学与细胞生物学系",
+    "region": "安徽",
+    "levels": [
+      "985"
+    ],
+    "title": "中国科学技术大学 · 分子生物学与细胞生物学系",
+    "tracks": [
+      "医学药学",
+      "理工基础",
+      "教育心理"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "直博"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-b30c0eeab464",
+            "title": "生命科学与医学部2027年博士研究生招生实施办法",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "直博"
+            ],
+            "sourceUrl": "https://biomed.ustc.edu.cn/2026/1223/c34088a763365/page.htm",
+            "sourceHost": "biomed.ustc.edu.cn",
+            "sourceHomepage": "https://biomed.ustc.edu.cn/",
+            "departmentHomepage": "https://biomed.ustc.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "stages": [
+          "推免报名",
+          "夏令营/研学营"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-04",
+        "lastPublishedAt": "2026-05-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-f5fbe0b398c2",
+            "title": "推免生教育加速的生成逻辑、现实隐忧与优化路径",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-05-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://journal.ustc.edu.cn/reader/view_abstract.aspx?file_no=20260501&flag=1",
+            "sourceHost": "journal.ustc.edu.cn",
+            "sourceHomepage": "http://journal.ustc.edu.cn/",
+            "departmentHomepage": "https://biomed.ustc.edu.cn/"
+          },
+          {
+            "id": "college-2a8fb1765fe7",
+            "title": "优秀大学生夏令营制度的内生演进逻辑与发展反思",
+            "stage": "夏令营/研学营",
+            "year": 2026,
+            "publishedAt": "2026-01-04",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://journal.ustc.edu.cn/reader/view_abstract.aspx?file_no=20260104&flag=1",
+            "sourceHost": "journal.ustc.edu.cn",
+            "sourceHomepage": "http://journal.ustc.edu.cn/",
+            "departmentHomepage": "https://biomed.ustc.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 1,
+    "latestPastYear": 2026,
+    "noticeCount": 3,
+    "llmStructuredCount": 1,
+    "years": [
+      2027,
+      2026
+    ],
+    "stages": [
+      "推免报名",
+      "夏令营/研学营"
+    ],
+    "degreeTypes": [
+      "直博",
+      "待确认"
+    ],
+    "majors": [
+      "生物学",
+      "临床医学",
+      "生物与医药"
+    ],
+    "sourceHosts": [
+      "biomed.ustc.edu.cn",
+      "journal.ustc.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://biomed.ustc.edu.cn/",
+      "http://journal.ustc.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "https://biomed.ustc.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-493be7837873",
     "school": "中国科学技术大学",
     "department": "科技史与科技考古系",
@@ -81203,98 +81386,6 @@
     ],
     "departmentHomepages": [
       "http://scxy.ouc.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-eb59311abd86",
-    "school": "中国科学技术大学",
-    "department": "分子生物学与细胞生物学系",
-    "region": "安徽",
-    "levels": [
-      "985"
-    ],
-    "title": "中国科学技术大学 · 分子生物学与细胞生物学系",
-    "tracks": [
-      "理工基础",
-      "教育心理"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 2,
-        "stages": [
-          "推免报名",
-          "夏令营/研学营"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2026-01-04",
-        "lastPublishedAt": "2026-05-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-f5fbe0b398c2",
-            "title": "推免生教育加速的生成逻辑、现实隐忧与优化路径",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-05-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://journal.ustc.edu.cn/reader/view_abstract.aspx?file_no=20260501&flag=1",
-            "sourceHost": "journal.ustc.edu.cn",
-            "sourceHomepage": "http://journal.ustc.edu.cn/",
-            "departmentHomepage": "https://biomed.ustc.edu.cn/"
-          },
-          {
-            "id": "college-2a8fb1765fe7",
-            "title": "优秀大学生夏令营制度的内生演进逻辑与发展反思",
-            "stage": "夏令营/研学营",
-            "year": 2026,
-            "publishedAt": "2026-01-04",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "http://journal.ustc.edu.cn/reader/view_abstract.aspx?file_no=20260104&flag=1",
-            "sourceHost": "journal.ustc.edu.cn",
-            "sourceHomepage": "http://journal.ustc.edu.cn/",
-            "departmentHomepage": "https://biomed.ustc.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 2,
-    "llmStructuredCount": 1,
-    "years": [
-      2026
-    ],
-    "stages": [
-      "推免报名",
-      "夏令营/研学营"
-    ],
-    "degreeTypes": [
-      "待确认"
-    ],
-    "majors": [],
-    "sourceHosts": [
-      "journal.ustc.edu.cn"
-    ],
-    "sourceHomepages": [
-      "http://journal.ustc.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "https://biomed.ustc.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
