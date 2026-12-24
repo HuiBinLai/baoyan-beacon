@@ -73384,6 +73384,99 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-31379f134e5d",
+    "school": "复旦大学",
+    "department": "法医学与法庭科学学院",
+    "region": "上海",
+    "levels": [
+      "985"
+    ],
+    "title": "复旦大学 · 法医学与法庭科学学院",
+    "tracks": [
+      "医学药学"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2026,
+        "count": 2,
+        "stages": [
+          "复试/考核",
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "博士",
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-eef421f37245",
+            "title": "2026 12 - 23 复旦大学法医学与法庭科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://sfms.fudan.edu.cn/5b/fa/c51779a809978/page.htm",
+            "sourceHost": "sfms.fudan.edu.cn",
+            "sourceHomepage": "https://sfms.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          },
+          {
+            "id": "college-c17e0b5b6270",
+            "title": "2026 09 - 02 2027推免生遴选实施方法-法医学与法庭科学学院",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://sfms.fudan.edu.cn/0b/ca/c51779a789450/page.htm",
+            "sourceHost": "sfms.fudan.edu.cn",
+            "sourceHomepage": "https://sfms.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fudan.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "监控中，暂未发现官方通知",
+    "currentSeasonCount": 0,
+    "latestPastYear": 2026,
+    "noticeCount": 2,
+    "llmStructuredCount": 0,
+    "years": [
+      2026
+    ],
+    "stages": [
+      "复试/考核",
+      "推免报名"
+    ],
+    "degreeTypes": [
+      "博士",
+      "待确认"
+    ],
+    "majors": [],
+    "sourceHosts": [
+      "sfms.fudan.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://sfms.fudan.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://www.fudan.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-19228bdf7b26",
     "school": "复旦大学",
     "department": "国际金融学院",
@@ -87724,79 +87817,6 @@
     ],
     "departmentHomepages": [
       "https://sds.fudan.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-31379f134e5d",
-    "school": "复旦大学",
-    "department": "法医学与法庭科学学院",
-    "region": "上海",
-    "levels": [
-      "985"
-    ],
-    "title": "复旦大学 · 法医学与法庭科学学院",
-    "tracks": [
-      "医学药学"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2026,
-        "count": 1,
-        "stages": [
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-c17e0b5b6270",
-            "title": "2026 09 - 02 2027推免生遴选实施方法-法医学与法庭科学学院",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://sfms.fudan.edu.cn/0b/ca/c51779a789450/page.htm",
-            "sourceHost": "sfms.fudan.edu.cn",
-            "sourceHomepage": "https://sfms.fudan.edu.cn/",
-            "departmentHomepage": "http://www.fudan.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "监控中，暂未发现官方通知",
-    "currentSeasonCount": 0,
-    "latestPastYear": 2026,
-    "noticeCount": 1,
-    "llmStructuredCount": 0,
-    "years": [
-      2026
-    ],
-    "stages": [
-      "推免报名"
-    ],
-    "degreeTypes": [
-      "待确认"
-    ],
-    "majors": [],
-    "sourceHosts": [
-      "sfms.fudan.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://sfms.fudan.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "http://www.fudan.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },

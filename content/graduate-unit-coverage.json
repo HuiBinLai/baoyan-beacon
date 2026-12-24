@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:28:45.075Z",
+  "generatedAt": "2026-12-24T07:37:11.470Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -4891,8 +4891,8 @@
       "department": "法医学与法庭科学学院",
       "sourceName": "复旦大学官方院系页面自动发现",
       "sourceUrl": "http://www.fudan.edu.cn/489/list.htm#",
-      "total": 1,
-      "recentFiveYears": 1,
+      "total": 2,
+      "recentFiveYears": 2,
       "currentSeason": 0,
       "years": [
         2026

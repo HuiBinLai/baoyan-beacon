@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T06:28:43.908Z",
+  "generatedAt": "2026-12-24T07:37:10.220Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2809,
+    "notices": 2810,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
@@ -49,7 +49,7 @@
     {
       "school": "复旦大学",
       "region": "上海",
-      "total": 224,
+      "total": 225,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 36,
@@ -1420,7 +1420,7 @@
       "id": "auto-5b617cf7f25f",
       "school": "复旦大学",
       "department": "法医学与法庭科学学院",
-      "total": 1,
+      "total": 2,
       "years": [
         2026
       ],
