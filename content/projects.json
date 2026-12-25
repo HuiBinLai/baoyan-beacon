@@ -43955,6 +43955,206 @@
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
   {
+    "id": "project-8ae7e5a1d774",
+    "school": "清华大学",
+    "department": "工程力学系",
+    "region": "北京",
+    "levels": [
+      "985"
+    ],
+    "title": "清华大学 · 工程力学系",
+    "tracks": [
+      "理工基础"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 1,
+        "stages": [
+          "推免报名"
+        ],
+        "degreeTypes": [
+          "待确认"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-581d633edd49",
+            "title": "清华大学研究生招生宣传周——2027年度研究生招生宣讲活动",
+            "stage": "推免报名",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://www.tsinghua.edu.cn/info/1002/126671.htm",
+            "sourceHost": "www.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "count": 6,
+        "stages": [
+          "推免报名",
+          "复试/考核",
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "博士",
+          "硕士",
+          "待确认"
+        ],
+        "firstPublishedAt": "2026-01-01",
+        "lastPublishedAt": "2026-01-01",
+        "firstApplicationStart": "",
+        "lastApplicationEnd": "",
+        "notices": [
+          {
+            "id": "college-edf29c708621",
+            "title": "23 2026.12 清华大学社会科学学院社会治理领军人才（非全日制）专业博士项目2027年博士研究生招生...",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/6ee6fea5-935d-4ebc-a140-3cca57ffd487?yxsdm=070",
+            "sourceHost": "yzbm.tsinghua.edu.cn",
+            "sourceHomepage": "https://yzbm.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-2cdf931fa8d1",
+            "title": "13 2026.12 清华大学2027年硕士研究生招生考试自命题科目答题纸条形码粘贴说明",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3346.htm",
+            "sourceHost": "yz.tsinghua.edu.cn",
+            "sourceHomepage": "http://yz.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-58e6e87d71ed",
+            "title": "14 2026.12 2027年全国硕士研究生招生考试清华大学考点考生须知",
+            "stage": "推免报名",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3342.htm",
+            "sourceHost": "yz.tsinghua.edu.cn",
+            "sourceHomepage": "http://yz.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-155bb1288516",
+            "title": "13 2026.03 清华大学2026年硕士研究生招生复试基本分数线",
+            "stage": "复试/考核",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "硕士"
+            ],
+            "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3195.htm",
+            "sourceHost": "yz.tsinghua.edu.cn",
+            "sourceHomepage": "http://yz.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-1d1b199c0b70",
+            "title": "国际研究生招生简章及招生目录",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://www.hy.tsinghua.edu.cn/info/1232/2159.htm",
+            "sourceHost": "www.hy.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.hy.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          },
+          {
+            "id": "college-0a3c95ff4f47",
+            "title": "招生简章及招生目录",
+            "stage": "招生简章",
+            "year": 2026,
+            "publishedAt": "2026-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "https://www.hy.tsinghua.edu.cn/zhaosheng/zsxx/yjszs/zsjzjzsml.htm",
+            "sourceHost": "www.hy.tsinghua.edu.cn",
+            "sourceHomepage": "https://www.hy.tsinghua.edu.cn/",
+            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 1,
+    "latestPastYear": 2026,
+    "noticeCount": 7,
+    "llmStructuredCount": 2,
+    "years": [
+      2027,
+      2026
+    ],
+    "stages": [
+      "推免报名",
+      "复试/考核",
+      "招生简章"
+    ],
+    "degreeTypes": [
+      "待确认",
+      "博士",
+      "硕士"
+    ],
+    "majors": [],
+    "sourceHosts": [
+      "www.tsinghua.edu.cn",
+      "yzbm.tsinghua.edu.cn",
+      "yz.tsinghua.edu.cn",
+      "www.hy.tsinghua.edu.cn"
+    ],
+    "sourceHomepages": [
+      "https://www.tsinghua.edu.cn/",
+      "https://yzbm.tsinghua.edu.cn/",
+      "http://yz.tsinghua.edu.cn/",
+      "https://www.hy.tsinghua.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://yz.tsinghua.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
     "id": "project-7b09ba7a2654",
     "school": "清华大学",
     "department": "环境可持续系统管理系",
@@ -47368,186 +47568,6 @@
     "departmentHomepages": [
       "https://xxgk.seu.edu.cn/",
       "https://yzb.seu.edu.cn/"
-    ],
-    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
-  },
-  {
-    "id": "project-8ae7e5a1d774",
-    "school": "清华大学",
-    "department": "工程力学系",
-    "region": "北京",
-    "levels": [
-      "985"
-    ],
-    "title": "清华大学 · 工程力学系",
-    "tracks": [
-      "理工基础"
-    ],
-    "qualityFlags": [],
-    "timeline": [
-      {
-        "year": 2027,
-        "count": 1,
-        "stages": [
-          "推免报名"
-        ],
-        "degreeTypes": [
-          "待确认"
-        ],
-        "firstPublishedAt": "2027-01-01",
-        "lastPublishedAt": "2027-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-581d633edd49",
-            "title": "清华大学研究生招生宣传周——2027年度研究生招生宣讲活动",
-            "stage": "推免报名",
-            "year": 2027,
-            "publishedAt": "2027-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://www.tsinghua.edu.cn/info/1002/126671.htm",
-            "sourceHost": "www.tsinghua.edu.cn",
-            "sourceHomepage": "https://www.tsinghua.edu.cn/",
-            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
-          }
-        ]
-      },
-      {
-        "year": 2026,
-        "count": 5,
-        "stages": [
-          "推免报名",
-          "复试/考核",
-          "招生简章"
-        ],
-        "degreeTypes": [
-          "硕士",
-          "待确认"
-        ],
-        "firstPublishedAt": "2026-01-01",
-        "lastPublishedAt": "2026-01-01",
-        "firstApplicationStart": "",
-        "lastApplicationEnd": "",
-        "notices": [
-          {
-            "id": "college-2cdf931fa8d1",
-            "title": "13 2026.12 清华大学2027年硕士研究生招生考试自命题科目答题纸条形码粘贴说明",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3346.htm",
-            "sourceHost": "yz.tsinghua.edu.cn",
-            "sourceHomepage": "http://yz.tsinghua.edu.cn/",
-            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-58e6e87d71ed",
-            "title": "14 2026.12 2027年全国硕士研究生招生考试清华大学考点考生须知",
-            "stage": "推免报名",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3342.htm",
-            "sourceHost": "yz.tsinghua.edu.cn",
-            "sourceHomepage": "http://yz.tsinghua.edu.cn/",
-            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-155bb1288516",
-            "title": "13 2026.03 清华大学2026年硕士研究生招生复试基本分数线",
-            "stage": "复试/考核",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "硕士"
-            ],
-            "sourceUrl": "http://yz.tsinghua.edu.cn/info/1024/3195.htm",
-            "sourceHost": "yz.tsinghua.edu.cn",
-            "sourceHomepage": "http://yz.tsinghua.edu.cn/",
-            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-1d1b199c0b70",
-            "title": "国际研究生招生简章及招生目录",
-            "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://www.hy.tsinghua.edu.cn/info/1232/2159.htm",
-            "sourceHost": "www.hy.tsinghua.edu.cn",
-            "sourceHomepage": "https://www.hy.tsinghua.edu.cn/",
-            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
-          },
-          {
-            "id": "college-0a3c95ff4f47",
-            "title": "招生简章及招生目录",
-            "stage": "招生简章",
-            "year": 2026,
-            "publishedAt": "2026-01-01",
-            "applicationStart": "",
-            "applicationEnd": "",
-            "degreeTypes": [
-              "待确认"
-            ],
-            "sourceUrl": "https://www.hy.tsinghua.edu.cn/zhaosheng/zsxx/yjszs/zsjzjzsml.htm",
-            "sourceHost": "www.hy.tsinghua.edu.cn",
-            "sourceHomepage": "https://www.hy.tsinghua.edu.cn/",
-            "departmentHomepage": "http://yz.tsinghua.edu.cn/"
-          }
-        ]
-      }
-    ],
-    "currentSeasonStatus": "已发现",
-    "currentSeasonCount": 1,
-    "latestPastYear": 2026,
-    "noticeCount": 6,
-    "llmStructuredCount": 2,
-    "years": [
-      2027,
-      2026
-    ],
-    "stages": [
-      "推免报名",
-      "复试/考核",
-      "招生简章"
-    ],
-    "degreeTypes": [
-      "待确认",
-      "硕士"
-    ],
-    "majors": [],
-    "sourceHosts": [
-      "www.tsinghua.edu.cn",
-      "yz.tsinghua.edu.cn",
-      "www.hy.tsinghua.edu.cn"
-    ],
-    "sourceHomepages": [
-      "https://www.tsinghua.edu.cn/",
-      "http://yz.tsinghua.edu.cn/",
-      "https://www.hy.tsinghua.edu.cn/"
-    ],
-    "departmentHomepages": [
-      "http://yz.tsinghua.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },
@@ -73473,6 +73493,100 @@
     ],
     "departmentHomepages": [
       "http://www.fudan.edu.cn/"
+    ],
+    "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
+  },
+  {
+    "id": "project-81645de0b1de",
+    "school": "复旦大学",
+    "department": "管理学院",
+    "region": "上海",
+    "levels": [
+      "985"
+    ],
+    "title": "复旦大学 · 管理学院",
+    "tracks": [
+      "经管金融"
+    ],
+    "qualityFlags": [],
+    "timeline": [
+      {
+        "year": 2027,
+        "count": 2,
+        "stages": [
+          "招生简章"
+        ],
+        "degreeTypes": [
+          "博士",
+          "待确认"
+        ],
+        "firstPublishedAt": "2027-01-01",
+        "lastPublishedAt": "2027-01-01",
+        "firstApplicationStart": "2026-12-10",
+        "lastApplicationEnd": "2027-01-20",
+        "notices": [
+          {
+            "id": "college-1b7b9dbb3e68",
+            "title": "复旦大学2027年招收攻读会计博士专业学位（非全日制）研究生招生简章 2026-12-23",
+            "stage": "招生简章",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "2026-12-10",
+            "applicationEnd": "2027-01-20",
+            "degreeTypes": [
+              "博士"
+            ],
+            "sourceUrl": "http://www.fdsm.fudan.edu.cn/admissions-news/fu-dan-da-xue-2027-nian-zhao-shou-gong-du-kuai-ji-bo-shi-zhuan-ye-xue-wei-fei-quan-ri-zhi-yan-jiu-sheng-zhao-sheng-jian-zhang/page.htm",
+            "sourceHost": "www.fdsm.fudan.edu.cn",
+            "sourceHomepage": "http://www.fdsm.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fdsm.fudan.edu.cn/"
+          },
+          {
+            "id": "college-2ec4c8457a65",
+            "title": "复旦大学2027年招收攻读会计博士专业学位（非全日制）研究生招生简章",
+            "stage": "招生简章",
+            "year": 2027,
+            "publishedAt": "2027-01-01",
+            "applicationStart": "",
+            "applicationEnd": "",
+            "degreeTypes": [
+              "待确认"
+            ],
+            "sourceUrl": "http://www.fdsm.fudan.edu.cn/admissions-news/fu-dan-da-xue-2027-nian-zhao-shou-gong-du-kuai-ji-bo-shi-zhuan-ye-xue-wei-fei-quan-ri-zhi-yan-jiu-sheng-zhao-sheng-jian-zhang/page.htm",
+            "sourceHost": "www.fdsm.fudan.edu.cn",
+            "sourceHomepage": "http://www.fdsm.fudan.edu.cn/",
+            "departmentHomepage": "http://www.fdsm.fudan.edu.cn/"
+          }
+        ]
+      }
+    ],
+    "currentSeasonStatus": "已发现",
+    "currentSeasonCount": 2,
+    "latestPastYear": 2027,
+    "noticeCount": 2,
+    "llmStructuredCount": 0,
+    "years": [
+      2027
+    ],
+    "stages": [
+      "招生简章"
+    ],
+    "degreeTypes": [
+      "博士",
+      "待确认"
+    ],
+    "majors": [
+      "人工智能",
+      "会计"
+    ],
+    "sourceHosts": [
+      "www.fdsm.fudan.edu.cn"
+    ],
+    "sourceHomepages": [
+      "http://www.fdsm.fudan.edu.cn/"
+    ],
+    "departmentHomepages": [
+      "http://www.fdsm.fudan.edu.cn/"
     ],
     "referenceNote": "往期时间仅供参考，具体以当年官方通知为准。"
   },

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T07:37:10.220Z",
+  "generatedAt": "2026-12-25T07:27:43.618Z",
   "currentYear": 2041,
   "totals": {
-    "notices": 2810,
+    "notices": 2813,
     "schools": 39,
     "coveredSchools": 1,
     "staleSchools": 38,
     "missingSchools": 0,
     "collegeSources": 391,
-    "missingCollegeSources": 126,
+    "missingCollegeSources": 125,
     "llmStructured": 1525,
     "unstructured": 0
   },
@@ -38,7 +38,7 @@
     {
       "school": "清华大学",
       "region": "北京",
-      "total": 266,
+      "total": 267,
       "currentYear": 0,
       "recentFiveYears": 0,
       "departments": 57,
@@ -49,10 +49,10 @@
     {
       "school": "复旦大学",
       "region": "上海",
-      "total": 225,
+      "total": 227,
       "currentYear": 0,
       "recentFiveYears": 0,
-      "departments": 36,
+      "departments": 37,
       "llmStructured": 30,
       "latestDate": "2027-01-01",
       "status": "stale"
@@ -1469,10 +1469,12 @@
       "id": "auto-c9ecc1b2a166",
       "school": "复旦大学",
       "department": "管理学院",
-      "total": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "total": 2,
+      "years": [
+        2027
+      ],
+      "latestDate": "2027-01-01",
+      "status": "covered"
     },
     {
       "id": "auto-2db4d76c8687",
@@ -1980,7 +1982,7 @@
       "id": "auto-bb7614a9cb75",
       "school": "清华大学",
       "department": "工程力学系",
-      "total": 12,
+      "total": 13,
       "years": [
         2027,
         2026,
@@ -2022,7 +2024,7 @@
       "id": "auto-d3ad835c55a1",
       "school": "清华大学",
       "department": "工艺美术系",
-      "total": 44,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -2178,7 +2180,7 @@
       "id": "auto-e2bf126a21a7",
       "school": "清华大学",
       "department": "环境艺术设计系",
-      "total": 44,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -2273,7 +2275,7 @@
       "id": "auto-e0050b4ec741",
       "school": "清华大学",
       "department": "建筑技术科学系",
-      "total": 44,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -2465,7 +2467,7 @@
       "id": "auto-1ac063963b25",
       "school": "清华大学",
       "department": "人工智能学院",
-      "total": 44,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -2627,7 +2629,7 @@
       "id": "auto-6e523fba3bb2",
       "school": "清华大学",
       "department": "信息艺术设计系",
-      "total": 44,
+      "total": 45,
       "years": [
         2027,
         2026,
@@ -2711,7 +2713,7 @@
       "id": "auto-cdcba6c3f5c5",
       "school": "清华大学",
       "department": "政治学系",
-      "total": 46,
+      "total": 47,
       "years": [
         2027,
         2026,
@@ -5102,7 +5104,6 @@
     "复旦大学分析测试中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学附属公共卫生临床中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学工程研究中心 已登记源但暂无候选，需要检查公告页。",
-    "复旦大学管理学院 已登记源但暂无候选，需要检查公告页。",
     "复旦大学国家临床医学研究中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学国家数学中心 已登记源但暂无候选，需要检查公告页。",
     "复旦大学国家制造业创新中心 已登记源但暂无候选，需要检查公告页。",

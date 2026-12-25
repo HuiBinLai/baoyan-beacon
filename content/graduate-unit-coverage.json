@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:37:11.470Z",
+  "generatedAt": "2026-12-25T07:27:45.049Z",
   "currentSeasonAdmissionYear": 2027,
   "recentReferenceYears": [
     2026,
@@ -11,9 +11,9 @@
   "totals": {
     "units": 1452,
     "covered": 837,
-    "stale": 20,
-    "missing": 595,
-    "currentSeasonCovered": 183
+    "stale": 21,
+    "missing": 594,
+    "currentSeasonCovered": 184
   },
   "units": [
     {
@@ -4532,12 +4532,14 @@
       "department": "管理学院",
       "sourceName": "复旦大学官方院系页面自动发现",
       "sourceUrl": "http://www.fdsm.fudan.edu.cn/AboutUs/index.aspx",
-      "total": 0,
+      "total": 2,
       "recentFiveYears": 0,
-      "currentSeason": 0,
-      "years": [],
-      "latestDate": "",
-      "status": "missing"
+      "currentSeason": 2,
+      "years": [
+        2027
+      ],
+      "latestDate": "2027-01-01",
+      "status": "stale"
     },
     {
       "id": "472baf260d",
@@ -10492,8 +10494,8 @@
       "department": "工程力学系",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "https://www.tsinghua.edu.cn/yxsz.htm?s=103",
-      "total": 12,
-      "recentFiveYears": 6,
+      "total": 13,
+      "recentFiveYears": 7,
       "currentSeason": 1,
       "years": [
         2027,
@@ -11329,8 +11331,8 @@
       "department": "社会科学学院",
       "sourceName": "清华大学官方院系页面自动发现",
       "sourceUrl": "http://www.sss.tsinghua.edu.cn/",
-      "total": 13,
-      "recentFiveYears": 13,
+      "total": 14,
+      "recentFiveYears": 14,
       "currentSeason": 0,
       "years": [
         2026,
