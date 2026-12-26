@@ -4467,7 +4467,14 @@
     "sourceHost": "www.fdsm.fudan.edu.cn",
     "baseUrl": "http://www.fdsm.fudan.edu.cn/AboutUs/index.aspx",
     "listUrls": [
-      "http://www.fdsm.fudan.edu.cn/AboutUs/index.aspx"
+      "http://www.fdsm.fudan.edu.cn/AboutUs/index.aspx",
+      "http://www.fdsm.fudan.edu.cn/admissions-news/fu-dan-da-xue-2027-nian-zhao-shou-gong-du-kuai-ji-bo-shi-zhuan-ye-xue-wei-fei-quan-ri-zhi-yan-jiu-sheng-zhao-sheng-jian-zhang/page.htm",
+      "http://www.fdsm.fudan.edu.cn/news/ou-zhou-gong-shang-guan-li-xue-yuan-insead-ou-zhou-xiao-qu-yuan-zhang-jian-xue-wei-xiang-mu-yuan-zhang-fang-wen-fu-dan-da-xue-guan-li-xue-yuan/page.htm",
+      "http://www.fdsm.fudan.edu.cn/news/shou-er-guo-li-da-xue-shang-xue-yuan-yuan-zhang-yi-hang-fang-wen-fu-dan-da-xue-guan-li-xue-yuan/page.htm",
+      "http://www.fdsm.fudan.edu.cn/2026/0916/c2695a38135/page.htm",
+      "http://www.fdsm.fudan.edu.cn/2026/0916/c2695a38143/page.htm",
+      "http://www.fdsm.fudan.edu.cn/2026/1021/c2695a56846/page.htm",
+      "http://www.fdsm.fudan.edu.cn/2026/1109/c2695a74734/page.htm"
     ],
     "includeKeywords": [
       "推免",
